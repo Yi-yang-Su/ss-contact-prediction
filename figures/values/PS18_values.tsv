@@ -1,0 +1,14 @@
+panel	endpoint_or_stratum	series	estimate	lower_display	upper_display	support	axis	source_field
+A	complete	Archive status	130			136	Registered IDs	status
+A	partial	Archive status	2			136	Registered IDs	status
+A	config_only	Archive status	4			136	Registered IDs	status
+B	SS5 accuracy	Finite fields	1170			1170	Finite rows	accuracy
+B	SS5 historical F1	Finite fields	1170			1170	Finite rows	macro_f1
+B	SS3 accuracy	Finite fields	1170			1170	Finite rows	3class_accuracy
+B	SS3 historical F1	Finite fields	1170			1170	Finite rows	macro_f1_3class
+B	Long-contact AP	Finite fields	963			1170	Finite rows	contact_ap_long_range
+B	Contact proxy	Finite fields	981			1170	Finite rows	contact_score
+B	Joint composite	Finite fields	806			1170	Finite rows	joint_score
+B	Information index	Finite fields	0			1170	Finite rows	information_index
+B	Qseg	Finite fields	0			1170	Finite rows	qseg
+B	MCC	Finite fields	0			1170	Finite rows	mcc

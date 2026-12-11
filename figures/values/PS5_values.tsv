@@ -1,0 +1,7 @@
+panel	endpoint_or_stratum	series	estimate	lower_display	upper_display	support	axis
+PDB · historical SS5 H	D01-E11	Contrast	-0.0001923653990645588	-0.0025719497067093087	0.0021035058599908458	369	Accession-cluster difference (95% CI)
+PDB · historical SS5 H	D01-I02	Contrast	-0.000251423144658709	-0.0022947346267784973	0.001775956144113227	369	Accession-cluster difference (95% CI)
+PDB · historical SS5 H	E11-I02	Contrast	-5.9057745594150073e-05	-0.0011744055069638564	0.0010763695245762026	369	Accession-cluster difference (95% CI)
+CAMEO · historical SS5 H	D01-E11	Contrast	0.0012308985000545212	0.00038430829059392255	0.0021121921010247968	2482	Accession-cluster difference (95% CI)
+CAMEO · historical SS5 H	D01-I02	Contrast	0.0013891197253222643	0.0005816108427586818	0.0022002973615216793	2482	Accession-cluster difference (95% CI)
+CAMEO · historical SS5 H	E11-I02	Contrast	0.00015822122526774343	-0.00033292055665332955	0.0006259036246654771	2482	Accession-cluster difference (95% CI)

@@ -1,0 +1,586 @@
+panel	endpoint_or_stratum	series	estimate	lower_display	upper_display	support	axis	source_field	experiment	source	dataset_group	result_source	ss_total_residues
+A	A066	internal_test					Long-contact AP [0,1]	contact_ap_long_range	next_h10_ss_a05_highdrop_dora_seed2024	internal	internal	checkpoint_final_results	249134.0
+A	A066	cameo					Long-contact AP [0,1]	contact_ap_long_range	next_h10_ss_a05_highdrop_dora_seed2024	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A066	cb513					Long-contact AP [0,1]	contact_ap_long_range	next_h10_ss_a05_highdrop_dora_seed2024	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A066	ts115					Long-contact AP [0,1]	contact_ap_long_range	next_h10_ss_a05_highdrop_dora_seed2024	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A066	casp13_full					Long-contact AP [0,1]	contact_ap_long_range	next_h10_ss_a05_highdrop_dora_seed2024	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A066	casp14_full					Long-contact AP [0,1]	contact_ap_long_range	next_h10_ss_a05_highdrop_dora_seed2024	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A066	casp15					Long-contact AP [0,1]	contact_ap_long_range	next_h10_ss_a05_highdrop_dora_seed2024	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A066	casp16					Long-contact AP [0,1]	contact_ap_long_range	next_h10_ss_a05_highdrop_dora_seed2024	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A066	pdb_timesplit_nr25					Long-contact AP [0,1]	contact_ap_long_range	next_h10_ss_a05_highdrop_dora_seed2024	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A067	internal_test					Long-contact AP [0,1]	contact_ap_long_range	next_h11_ss_g05_qv_upper28_32_nocontact_seed123	internal	internal	checkpoint_final_results	246134.0
+A	A067	cameo					Long-contact AP [0,1]	contact_ap_long_range	next_h11_ss_g05_qv_upper28_32_nocontact_seed123	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A067	cb513					Long-contact AP [0,1]	contact_ap_long_range	next_h11_ss_g05_qv_upper28_32_nocontact_seed123	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A067	ts115					Long-contact AP [0,1]	contact_ap_long_range	next_h11_ss_g05_qv_upper28_32_nocontact_seed123	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A067	casp13_full					Long-contact AP [0,1]	contact_ap_long_range	next_h11_ss_g05_qv_upper28_32_nocontact_seed123	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A067	casp14_full					Long-contact AP [0,1]	contact_ap_long_range	next_h11_ss_g05_qv_upper28_32_nocontact_seed123	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A067	casp15					Long-contact AP [0,1]	contact_ap_long_range	next_h11_ss_g05_qv_upper28_32_nocontact_seed123	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A067	casp16					Long-contact AP [0,1]	contact_ap_long_range	next_h11_ss_g05_qv_upper28_32_nocontact_seed123	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A067	pdb_timesplit_nr25					Long-contact AP [0,1]	contact_ap_long_range	next_h11_ss_g05_qv_upper28_32_nocontact_seed123	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A068	internal_test					Long-contact AP [0,1]	contact_ap_long_range	next_h11_ss_g05_qv_upper28_32_nocontact_seed2024	internal	internal	checkpoint_final_results	249134.0
+A	A068	cameo					Long-contact AP [0,1]	contact_ap_long_range	next_h11_ss_g05_qv_upper28_32_nocontact_seed2024	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A068	cb513					Long-contact AP [0,1]	contact_ap_long_range	next_h11_ss_g05_qv_upper28_32_nocontact_seed2024	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A068	ts115					Long-contact AP [0,1]	contact_ap_long_range	next_h11_ss_g05_qv_upper28_32_nocontact_seed2024	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A068	casp13_full					Long-contact AP [0,1]	contact_ap_long_range	next_h11_ss_g05_qv_upper28_32_nocontact_seed2024	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A068	casp14_full					Long-contact AP [0,1]	contact_ap_long_range	next_h11_ss_g05_qv_upper28_32_nocontact_seed2024	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A068	casp15					Long-contact AP [0,1]	contact_ap_long_range	next_h11_ss_g05_qv_upper28_32_nocontact_seed2024	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A068	casp16					Long-contact AP [0,1]	contact_ap_long_range	next_h11_ss_g05_qv_upper28_32_nocontact_seed2024	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A068	pdb_timesplit_nr25					Long-contact AP [0,1]	contact_ap_long_range	next_h11_ss_g05_qv_upper28_32_nocontact_seed2024	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A069	internal_test	0.607655706331855				Long-contact AP [0,1]	contact_ap_long_range	next_i01_contact_embedding_pair_res2d_triangle_c64_b4	internal	internal	checkpoint_final_results	248935.0
+A	A069	cameo	0.5678511095049289				Long-contact AP [0,1]	contact_ap_long_range	next_i01_contact_embedding_pair_res2d_triangle_c64_b4	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A069	cb513	0.5658964349365332				Long-contact AP [0,1]	contact_ap_long_range	next_i01_contact_embedding_pair_res2d_triangle_c64_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A069	ts115	0.49928316861579675				Long-contact AP [0,1]	contact_ap_long_range	next_i01_contact_embedding_pair_res2d_triangle_c64_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A069	casp13_full	0.47300543376170623				Long-contact AP [0,1]	contact_ap_long_range	next_i01_contact_embedding_pair_res2d_triangle_c64_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A069	casp14_full	0.36720387033871427				Long-contact AP [0,1]	contact_ap_long_range	next_i01_contact_embedding_pair_res2d_triangle_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A069	casp15	0.45858605776738487				Long-contact AP [0,1]	contact_ap_long_range	next_i01_contact_embedding_pair_res2d_triangle_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A069	casp16	0.4241642702593135				Long-contact AP [0,1]	contact_ap_long_range	next_i01_contact_embedding_pair_res2d_triangle_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A069	pdb_timesplit_nr25	0.5524586854559445				Long-contact AP [0,1]	contact_ap_long_range	next_i01_contact_embedding_pair_res2d_triangle_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A070	internal_test	0.6227277690302129				Long-contact AP [0,1]	contact_ap_long_range	next_i02_contact_esm_attention_res2d_triangle_c64_b4	internal	internal	checkpoint_final_results	248935.0
+A	A070	cameo	0.5934625468498379				Long-contact AP [0,1]	contact_ap_long_range	next_i02_contact_esm_attention_res2d_triangle_c64_b4	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A070	cb513	0.6028403181568378				Long-contact AP [0,1]	contact_ap_long_range	next_i02_contact_esm_attention_res2d_triangle_c64_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A070	ts115	0.5267981070547325				Long-contact AP [0,1]	contact_ap_long_range	next_i02_contact_esm_attention_res2d_triangle_c64_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A070	casp13_full	0.5236655609017248				Long-contact AP [0,1]	contact_ap_long_range	next_i02_contact_esm_attention_res2d_triangle_c64_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A070	casp14_full	0.39800921600328903				Long-contact AP [0,1]	contact_ap_long_range	next_i02_contact_esm_attention_res2d_triangle_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A070	casp15	0.5023506475142142				Long-contact AP [0,1]	contact_ap_long_range	next_i02_contact_esm_attention_res2d_triangle_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A070	casp16	0.47704641253944263				Long-contact AP [0,1]	contact_ap_long_range	next_i02_contact_esm_attention_res2d_triangle_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A070	pdb_timesplit_nr25	0.5975119886751352				Long-contact AP [0,1]	contact_ap_long_range	next_i02_contact_esm_attention_res2d_triangle_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A071	internal_test	0.5914832698061656				Long-contact AP [0,1]	contact_ap_long_range	next_i03_contact_esm_return_contacts_res2d_triangle_c64_b4	internal	internal	checkpoint_final_results	248935.0
+A	A071	cameo	0.555590483368984				Long-contact AP [0,1]	contact_ap_long_range	next_i03_contact_esm_return_contacts_res2d_triangle_c64_b4	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A071	cb513	0.5708186865874985				Long-contact AP [0,1]	contact_ap_long_range	next_i03_contact_esm_return_contacts_res2d_triangle_c64_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A071	ts115	0.4927317083085222				Long-contact AP [0,1]	contact_ap_long_range	next_i03_contact_esm_return_contacts_res2d_triangle_c64_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A071	casp13_full	0.4984843443835745				Long-contact AP [0,1]	contact_ap_long_range	next_i03_contact_esm_return_contacts_res2d_triangle_c64_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A071	casp14_full	0.3700430765770712				Long-contact AP [0,1]	contact_ap_long_range	next_i03_contact_esm_return_contacts_res2d_triangle_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A071	casp15	0.46486158530291966				Long-contact AP [0,1]	contact_ap_long_range	next_i03_contact_esm_return_contacts_res2d_triangle_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A071	casp16	0.44886565876213774				Long-contact AP [0,1]	contact_ap_long_range	next_i03_contact_esm_return_contacts_res2d_triangle_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A071	pdb_timesplit_nr25	0.55956293136785				Long-contact AP [0,1]	contact_ap_long_range	next_i03_contact_esm_return_contacts_res2d_triangle_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A072	internal_test	0.48839667490720673				Long-contact AP [0,1]	contact_ap_long_range	next_i04_contact_embedding_pair_triangle_lite_c64_b4	internal	internal	checkpoint_final_results	248935.0
+A	A072	cameo	0.408457521672492				Long-contact AP [0,1]	contact_ap_long_range	next_i04_contact_embedding_pair_triangle_lite_c64_b4	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A072	cb513	0.4267108323421884				Long-contact AP [0,1]	contact_ap_long_range	next_i04_contact_embedding_pair_triangle_lite_c64_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A072	ts115	0.36037708734834123				Long-contact AP [0,1]	contact_ap_long_range	next_i04_contact_embedding_pair_triangle_lite_c64_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A072	casp13_full	0.3527665251186101				Long-contact AP [0,1]	contact_ap_long_range	next_i04_contact_embedding_pair_triangle_lite_c64_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A072	casp14_full	0.2410273228231974				Long-contact AP [0,1]	contact_ap_long_range	next_i04_contact_embedding_pair_triangle_lite_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A072	casp15	0.34033984126515743				Long-contact AP [0,1]	contact_ap_long_range	next_i04_contact_embedding_pair_triangle_lite_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A072	casp16	0.3065795672928732				Long-contact AP [0,1]	contact_ap_long_range	next_i04_contact_embedding_pair_triangle_lite_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A072	pdb_timesplit_nr25	0.4007838201091767				Long-contact AP [0,1]	contact_ap_long_range	next_i04_contact_embedding_pair_triangle_lite_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A073	internal_test	0.4227634413905736				Long-contact AP [0,1]	contact_ap_long_range	next_i05_contact_embedding_pair_linear_c64_b4	internal	internal	checkpoint_final_results	248935.0
+A	A073	cameo	0.3335053876789428				Long-contact AP [0,1]	contact_ap_long_range	next_i05_contact_embedding_pair_linear_c64_b4	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A073	cb513	0.372785268173825				Long-contact AP [0,1]	contact_ap_long_range	next_i05_contact_embedding_pair_linear_c64_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A073	ts115	0.31048633279721116				Long-contact AP [0,1]	contact_ap_long_range	next_i05_contact_embedding_pair_linear_c64_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A073	casp13_full	0.3035440239112838				Long-contact AP [0,1]	contact_ap_long_range	next_i05_contact_embedding_pair_linear_c64_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A073	casp14_full	0.2134734596086867				Long-contact AP [0,1]	contact_ap_long_range	next_i05_contact_embedding_pair_linear_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A073	casp15	0.29659806950437256				Long-contact AP [0,1]	contact_ap_long_range	next_i05_contact_embedding_pair_linear_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A073	casp16	0.27248323053177365				Long-contact AP [0,1]	contact_ap_long_range	next_i05_contact_embedding_pair_linear_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A073	pdb_timesplit_nr25	0.34303929732574817				Long-contact AP [0,1]	contact_ap_long_range	next_i05_contact_embedding_pair_linear_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A074	internal_test	0.5962381517165756				Long-contact AP [0,1]	contact_ap_long_range	next_i06_contact_embedding_pair_res2d_triangle_c32_b4	internal	internal	checkpoint_final_results	248935.0
+A	A074	cameo	0.5407215895194489				Long-contact AP [0,1]	contact_ap_long_range	next_i06_contact_embedding_pair_res2d_triangle_c32_b4	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A074	cb513	0.5459124652467632				Long-contact AP [0,1]	contact_ap_long_range	next_i06_contact_embedding_pair_res2d_triangle_c32_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A074	ts115	0.47576127883826097				Long-contact AP [0,1]	contact_ap_long_range	next_i06_contact_embedding_pair_res2d_triangle_c32_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A074	casp13_full	0.4653430548775134				Long-contact AP [0,1]	contact_ap_long_range	next_i06_contact_embedding_pair_res2d_triangle_c32_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A074	casp14_full	0.3531058605054818				Long-contact AP [0,1]	contact_ap_long_range	next_i06_contact_embedding_pair_res2d_triangle_c32_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A074	casp15	0.4567820403293381				Long-contact AP [0,1]	contact_ap_long_range	next_i06_contact_embedding_pair_res2d_triangle_c32_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A074	casp16	0.4232641715841867				Long-contact AP [0,1]	contact_ap_long_range	next_i06_contact_embedding_pair_res2d_triangle_c32_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A074	pdb_timesplit_nr25	0.5304553677766517				Long-contact AP [0,1]	contact_ap_long_range	next_i06_contact_embedding_pair_res2d_triangle_c32_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A075	internal_test	0.6035669794057641				Long-contact AP [0,1]	contact_ap_long_range	next_i07_contact_embedding_pair_res2d_triangle_c96_b4	internal	internal	checkpoint_final_results	248935.0
+A	A075	cameo	0.5501060344883644				Long-contact AP [0,1]	contact_ap_long_range	next_i07_contact_embedding_pair_res2d_triangle_c96_b4	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A075	cb513	0.5558478431454379				Long-contact AP [0,1]	contact_ap_long_range	next_i07_contact_embedding_pair_res2d_triangle_c96_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A075	ts115	0.4894845089237885				Long-contact AP [0,1]	contact_ap_long_range	next_i07_contact_embedding_pair_res2d_triangle_c96_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A075	casp13_full	0.4611369073577516				Long-contact AP [0,1]	contact_ap_long_range	next_i07_contact_embedding_pair_res2d_triangle_c96_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A075	casp14_full	0.35236445414554923				Long-contact AP [0,1]	contact_ap_long_range	next_i07_contact_embedding_pair_res2d_triangle_c96_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A075	casp15	0.4496764764845527				Long-contact AP [0,1]	contact_ap_long_range	next_i07_contact_embedding_pair_res2d_triangle_c96_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A075	casp16	0.4233087867038993				Long-contact AP [0,1]	contact_ap_long_range	next_i07_contact_embedding_pair_res2d_triangle_c96_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A075	pdb_timesplit_nr25	0.5444126708118191				Long-contact AP [0,1]	contact_ap_long_range	next_i07_contact_embedding_pair_res2d_triangle_c96_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A076	internal_test	0.5976626678465448				Long-contact AP [0,1]	contact_ap_long_range	next_i08_contact_embedding_pair_res2d_triangle_c64_b2	internal	internal	checkpoint_final_results	248935.0
+A	A076	cameo	0.5561609634794971				Long-contact AP [0,1]	contact_ap_long_range	next_i08_contact_embedding_pair_res2d_triangle_c64_b2	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A076	cb513	0.5607968958150807				Long-contact AP [0,1]	contact_ap_long_range	next_i08_contact_embedding_pair_res2d_triangle_c64_b2	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A076	ts115	0.48322265584497304				Long-contact AP [0,1]	contact_ap_long_range	next_i08_contact_embedding_pair_res2d_triangle_c64_b2	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A076	casp13_full	0.46982085136826585				Long-contact AP [0,1]	contact_ap_long_range	next_i08_contact_embedding_pair_res2d_triangle_c64_b2	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A076	casp14_full	0.35252480764945326				Long-contact AP [0,1]	contact_ap_long_range	next_i08_contact_embedding_pair_res2d_triangle_c64_b2	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A076	casp15	0.46466673168688843				Long-contact AP [0,1]	contact_ap_long_range	next_i08_contact_embedding_pair_res2d_triangle_c64_b2	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A076	casp16	0.42340138605961086				Long-contact AP [0,1]	contact_ap_long_range	next_i08_contact_embedding_pair_res2d_triangle_c64_b2	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A076	pdb_timesplit_nr25	0.5517331370768542				Long-contact AP [0,1]	contact_ap_long_range	next_i08_contact_embedding_pair_res2d_triangle_c64_b2	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A077	internal_test	0.6112719486501369				Long-contact AP [0,1]	contact_ap_long_range	next_i09_contact_embedding_pair_res2d_triangle_c64_b6	internal	internal	checkpoint_final_results	248935.0
+A	A077	cameo	0.5724943732660505				Long-contact AP [0,1]	contact_ap_long_range	next_i09_contact_embedding_pair_res2d_triangle_c64_b6	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A077	cb513	0.5641702757186824				Long-contact AP [0,1]	contact_ap_long_range	next_i09_contact_embedding_pair_res2d_triangle_c64_b6	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A077	ts115	0.47977229485616074				Long-contact AP [0,1]	contact_ap_long_range	next_i09_contact_embedding_pair_res2d_triangle_c64_b6	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A077	casp13_full	0.46889485993154834				Long-contact AP [0,1]	contact_ap_long_range	next_i09_contact_embedding_pair_res2d_triangle_c64_b6	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A077	casp14_full	0.3517259502106809				Long-contact AP [0,1]	contact_ap_long_range	next_i09_contact_embedding_pair_res2d_triangle_c64_b6	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A077	casp15	0.44480934736862776				Long-contact AP [0,1]	contact_ap_long_range	next_i09_contact_embedding_pair_res2d_triangle_c64_b6	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A077	casp16	0.4421130103357771				Long-contact AP [0,1]	contact_ap_long_range	next_i09_contact_embedding_pair_res2d_triangle_c64_b6	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A077	pdb_timesplit_nr25	0.5463644687850302				Long-contact AP [0,1]	contact_ap_long_range	next_i09_contact_embedding_pair_res2d_triangle_c64_b6	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A078	internal_test	0.43709231595536224				Long-contact AP [0,1]	contact_ap_long_range	next_i10_contact_esm_attention_triangle_lite_c64_b4	internal	internal	checkpoint_final_results	248935.0
+A	A078	cameo	0.31256525795828577				Long-contact AP [0,1]	contact_ap_long_range	next_i10_contact_esm_attention_triangle_lite_c64_b4	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A078	cb513	0.3615103553860156				Long-contact AP [0,1]	contact_ap_long_range	next_i10_contact_esm_attention_triangle_lite_c64_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A078	ts115	0.31432994605591663				Long-contact AP [0,1]	contact_ap_long_range	next_i10_contact_esm_attention_triangle_lite_c64_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A078	casp13_full	0.30344664384340625				Long-contact AP [0,1]	contact_ap_long_range	next_i10_contact_esm_attention_triangle_lite_c64_b4	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A078	casp14_full	0.22972706655203767				Long-contact AP [0,1]	contact_ap_long_range	next_i10_contact_esm_attention_triangle_lite_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A078	casp15	0.316388547606005				Long-contact AP [0,1]	contact_ap_long_range	next_i10_contact_esm_attention_triangle_lite_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A078	casp16	0.27040070135456024				Long-contact AP [0,1]	contact_ap_long_range	next_i10_contact_esm_attention_triangle_lite_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A078	pdb_timesplit_nr25	0.31559849605933893				Long-contact AP [0,1]	contact_ap_long_range	next_i10_contact_esm_attention_triangle_lite_c64_b4	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A080	internal_test	0.6011621728161091				Long-contact AP [0,1]	contact_ap_long_range	next_j01_dora_r4_a8_d0p05_qv_l28_32	internal	internal	checkpoint_final_results	248935.0
+A	A080	cameo	0.5530617254502324				Long-contact AP [0,1]	contact_ap_long_range	next_j01_dora_r4_a8_d0p05_qv_l28_32	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A080	cb513	0.5640651713448421				Long-contact AP [0,1]	contact_ap_long_range	next_j01_dora_r4_a8_d0p05_qv_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A080	ts115	0.4786649761421605				Long-contact AP [0,1]	contact_ap_long_range	next_j01_dora_r4_a8_d0p05_qv_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A080	casp13_full	0.46180253005431604				Long-contact AP [0,1]	contact_ap_long_range	next_j01_dora_r4_a8_d0p05_qv_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A080	casp14_full	0.3579102202714868				Long-contact AP [0,1]	contact_ap_long_range	next_j01_dora_r4_a8_d0p05_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A080	casp15	0.4648702473339147				Long-contact AP [0,1]	contact_ap_long_range	next_j01_dora_r4_a8_d0p05_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A080	casp16	0.426032101793297				Long-contact AP [0,1]	contact_ap_long_range	next_j01_dora_r4_a8_d0p05_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A080	pdb_timesplit_nr25	0.5438705856041631				Long-contact AP [0,1]	contact_ap_long_range	next_j01_dora_r4_a8_d0p05_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A081	internal_test	0.5930222164061548				Long-contact AP [0,1]	contact_ap_long_range	next_j02_dora_r16_a32_d0p05_qv_l28_32	internal	internal	checkpoint_final_results	248935.0
+A	A081	cameo	0.5355461155312012				Long-contact AP [0,1]	contact_ap_long_range	next_j02_dora_r16_a32_d0p05_qv_l28_32	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A081	cb513	0.5497928338991416				Long-contact AP [0,1]	contact_ap_long_range	next_j02_dora_r16_a32_d0p05_qv_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A081	ts115	0.47798775452243897				Long-contact AP [0,1]	contact_ap_long_range	next_j02_dora_r16_a32_d0p05_qv_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A081	casp13_full	0.4547531553331294				Long-contact AP [0,1]	contact_ap_long_range	next_j02_dora_r16_a32_d0p05_qv_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A081	casp14_full	0.3574181165540295				Long-contact AP [0,1]	contact_ap_long_range	next_j02_dora_r16_a32_d0p05_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A081	casp15	0.451627820551817				Long-contact AP [0,1]	contact_ap_long_range	next_j02_dora_r16_a32_d0p05_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A081	casp16	0.4255780158486494				Long-contact AP [0,1]	contact_ap_long_range	next_j02_dora_r16_a32_d0p05_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A081	pdb_timesplit_nr25	0.5350001426461521				Long-contact AP [0,1]	contact_ap_long_range	next_j02_dora_r16_a32_d0p05_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A082	internal_test	0.6065910325038442				Long-contact AP [0,1]	contact_ap_long_range	next_j03_dora_r8_a16_d0p03_qv_l28_32	internal	internal	checkpoint_final_results	248935.0
+A	A082	cameo	0.5807857347390486				Long-contact AP [0,1]	contact_ap_long_range	next_j03_dora_r8_a16_d0p03_qv_l28_32	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A082	cb513	0.562792971328591				Long-contact AP [0,1]	contact_ap_long_range	next_j03_dora_r8_a16_d0p03_qv_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A082	ts115	0.5051536747625756				Long-contact AP [0,1]	contact_ap_long_range	next_j03_dora_r8_a16_d0p03_qv_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A082	casp13_full	0.48754239712459524				Long-contact AP [0,1]	contact_ap_long_range	next_j03_dora_r8_a16_d0p03_qv_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A082	casp14_full	0.3683022079108828				Long-contact AP [0,1]	contact_ap_long_range	next_j03_dora_r8_a16_d0p03_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A082	casp15	0.46973175572361875				Long-contact AP [0,1]	contact_ap_long_range	next_j03_dora_r8_a16_d0p03_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A082	casp16	0.4286180565339926				Long-contact AP [0,1]	contact_ap_long_range	next_j03_dora_r8_a16_d0p03_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A082	pdb_timesplit_nr25	0.5602297068936286				Long-contact AP [0,1]	contact_ap_long_range	next_j03_dora_r8_a16_d0p03_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A083	internal_test	0.6012476547475107				Long-contact AP [0,1]	contact_ap_long_range	next_j04_dora_r8_a16_d0p1_qv_l28_32	internal	internal	checkpoint_final_results	248935.0
+A	A083	cameo	0.5558497110193822				Long-contact AP [0,1]	contact_ap_long_range	next_j04_dora_r8_a16_d0p1_qv_l28_32	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A083	cb513	0.5482968778633308				Long-contact AP [0,1]	contact_ap_long_range	next_j04_dora_r8_a16_d0p1_qv_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A083	ts115	0.48612954182337487				Long-contact AP [0,1]	contact_ap_long_range	next_j04_dora_r8_a16_d0p1_qv_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A083	casp13_full	0.4609226999856007				Long-contact AP [0,1]	contact_ap_long_range	next_j04_dora_r8_a16_d0p1_qv_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A083	casp14_full	0.3575848650164611				Long-contact AP [0,1]	contact_ap_long_range	next_j04_dora_r8_a16_d0p1_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A083	casp15	0.4511991131740956				Long-contact AP [0,1]	contact_ap_long_range	next_j04_dora_r8_a16_d0p1_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A083	casp16	0.4134968119072576				Long-contact AP [0,1]	contact_ap_long_range	next_j04_dora_r8_a16_d0p1_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A083	pdb_timesplit_nr25	0.5419448895335659				Long-contact AP [0,1]	contact_ap_long_range	next_j04_dora_r8_a16_d0p1_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A084	internal_test	0.6089058239433851				Long-contact AP [0,1]	contact_ap_long_range	next_j05_dora_r8_a16_d0p05_qv_l26_32	internal	internal	checkpoint_final_results	248935.0
+A	A084	cameo	0.5626162307788062				Long-contact AP [0,1]	contact_ap_long_range	next_j05_dora_r8_a16_d0p05_qv_l26_32	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A084	cb513	0.561058605025147				Long-contact AP [0,1]	contact_ap_long_range	next_j05_dora_r8_a16_d0p05_qv_l26_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A084	ts115	0.49844005030432514				Long-contact AP [0,1]	contact_ap_long_range	next_j05_dora_r8_a16_d0p05_qv_l26_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A084	casp13_full	0.4750694942167533				Long-contact AP [0,1]	contact_ap_long_range	next_j05_dora_r8_a16_d0p05_qv_l26_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A084	casp14_full	0.3665281273025021				Long-contact AP [0,1]	contact_ap_long_range	next_j05_dora_r8_a16_d0p05_qv_l26_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A084	casp15	0.4664016506060843				Long-contact AP [0,1]	contact_ap_long_range	next_j05_dora_r8_a16_d0p05_qv_l26_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A084	casp16	0.42146931294327106				Long-contact AP [0,1]	contact_ap_long_range	next_j05_dora_r8_a16_d0p05_qv_l26_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A084	pdb_timesplit_nr25	0.5492342184343582				Long-contact AP [0,1]	contact_ap_long_range	next_j05_dora_r8_a16_d0p05_qv_l26_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A085	internal_test	0.6014408616976635				Long-contact AP [0,1]	contact_ap_long_range	next_j06_dora_r8_a16_d0p05_qv_l24_32	internal	internal	checkpoint_final_results	248935.0
+A	A085	cameo	0.5602302771843245				Long-contact AP [0,1]	contact_ap_long_range	next_j06_dora_r8_a16_d0p05_qv_l24_32	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A085	cb513	0.5561141700834461				Long-contact AP [0,1]	contact_ap_long_range	next_j06_dora_r8_a16_d0p05_qv_l24_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A085	ts115	0.4882287778168317				Long-contact AP [0,1]	contact_ap_long_range	next_j06_dora_r8_a16_d0p05_qv_l24_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A085	casp13_full	0.47870025528165183				Long-contact AP [0,1]	contact_ap_long_range	next_j06_dora_r8_a16_d0p05_qv_l24_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A085	casp14_full	0.3586516233372844				Long-contact AP [0,1]	contact_ap_long_range	next_j06_dora_r8_a16_d0p05_qv_l24_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A085	casp15	0.4650055801211674				Long-contact AP [0,1]	contact_ap_long_range	next_j06_dora_r8_a16_d0p05_qv_l24_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A085	casp16	0.4194319372435141				Long-contact AP [0,1]	contact_ap_long_range	next_j06_dora_r8_a16_d0p05_qv_l24_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A085	pdb_timesplit_nr25	0.5462381156910271				Long-contact AP [0,1]	contact_ap_long_range	next_j06_dora_r8_a16_d0p05_qv_l24_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A086	internal_test	0.6085212419501832				Long-contact AP [0,1]	contact_ap_long_range	next_j07_dora_r8_a16_d0p05_qvo_l28_32	internal	internal	checkpoint_final_results	248935.0
+A	A086	cameo	0.5665583878683916				Long-contact AP [0,1]	contact_ap_long_range	next_j07_dora_r8_a16_d0p05_qvo_l28_32	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A086	cb513	0.5662933164511521				Long-contact AP [0,1]	contact_ap_long_range	next_j07_dora_r8_a16_d0p05_qvo_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A086	ts115	0.4925432287199385				Long-contact AP [0,1]	contact_ap_long_range	next_j07_dora_r8_a16_d0p05_qvo_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A086	casp13_full	0.47003478761359313				Long-contact AP [0,1]	contact_ap_long_range	next_j07_dora_r8_a16_d0p05_qvo_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A086	casp14_full	0.3527097646618687				Long-contact AP [0,1]	contact_ap_long_range	next_j07_dora_r8_a16_d0p05_qvo_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A086	casp15	0.4666864611004319				Long-contact AP [0,1]	contact_ap_long_range	next_j07_dora_r8_a16_d0p05_qvo_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A086	casp16	0.4484355747278058				Long-contact AP [0,1]	contact_ap_long_range	next_j07_dora_r8_a16_d0p05_qvo_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A086	pdb_timesplit_nr25	0.555907542463048				Long-contact AP [0,1]	contact_ap_long_range	next_j07_dora_r8_a16_d0p05_qvo_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A087	internal_test	0.6080716527384462				Long-contact AP [0,1]	contact_ap_long_range	next_j08_dora_r8_a16_d0p05_qkvo_l28_32	internal	internal	checkpoint_final_results	248935.0
+A	A087	cameo	0.5639849770903842				Long-contact AP [0,1]	contact_ap_long_range	next_j08_dora_r8_a16_d0p05_qkvo_l28_32	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A087	cb513	0.5672004241338939				Long-contact AP [0,1]	contact_ap_long_range	next_j08_dora_r8_a16_d0p05_qkvo_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A087	ts115	0.4960361362886275				Long-contact AP [0,1]	contact_ap_long_range	next_j08_dora_r8_a16_d0p05_qkvo_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A087	casp13_full	0.473597388957886				Long-contact AP [0,1]	contact_ap_long_range	next_j08_dora_r8_a16_d0p05_qkvo_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A087	casp14_full	0.35532783311388455				Long-contact AP [0,1]	contact_ap_long_range	next_j08_dora_r8_a16_d0p05_qkvo_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A087	casp15	0.467878651758663				Long-contact AP [0,1]	contact_ap_long_range	next_j08_dora_r8_a16_d0p05_qkvo_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A087	casp16	0.43550203290180073				Long-contact AP [0,1]	contact_ap_long_range	next_j08_dora_r8_a16_d0p05_qkvo_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A087	pdb_timesplit_nr25	0.5564101645194124				Long-contact AP [0,1]	contact_ap_long_range	next_j08_dora_r8_a16_d0p05_qkvo_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A088	internal_test	0.6056458445505062				Long-contact AP [0,1]	contact_ap_long_range	next_j09_dora_r8_a8_d0p05_qv_l28_32	internal	internal	checkpoint_final_results	248935.0
+A	A088	cameo	0.5684419341938372				Long-contact AP [0,1]	contact_ap_long_range	next_j09_dora_r8_a8_d0p05_qv_l28_32	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A088	cb513	0.571275664480699				Long-contact AP [0,1]	contact_ap_long_range	next_j09_dora_r8_a8_d0p05_qv_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A088	ts115	0.4905623080316805				Long-contact AP [0,1]	contact_ap_long_range	next_j09_dora_r8_a8_d0p05_qv_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A088	casp13_full	0.4704468581608287				Long-contact AP [0,1]	contact_ap_long_range	next_j09_dora_r8_a8_d0p05_qv_l28_32	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A088	casp14_full	0.35479272256241084				Long-contact AP [0,1]	contact_ap_long_range	next_j09_dora_r8_a8_d0p05_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A088	casp15	0.4528758526933074				Long-contact AP [0,1]	contact_ap_long_range	next_j09_dora_r8_a8_d0p05_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A088	casp16	0.43843039702917486				Long-contact AP [0,1]	contact_ap_long_range	next_j09_dora_r8_a8_d0p05_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A088	pdb_timesplit_nr25	0.5507182581740085				Long-contact AP [0,1]	contact_ap_long_range	next_j09_dora_r8_a8_d0p05_qv_l28_32	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A089	internal_test	0.6162869951076236				Long-contact AP [0,1]	contact_ap_long_range	next_k01_d02_contact_distill_w0p01_hard0p05	internal	internal	checkpoint_final_results	248935.0
+A	A089	cameo	0.5800586055890206				Long-contact AP [0,1]	contact_ap_long_range	next_k01_d02_contact_distill_w0p01_hard0p05	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A089	cb513	0.569588782848153				Long-contact AP [0,1]	contact_ap_long_range	next_k01_d02_contact_distill_w0p01_hard0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A089	ts115	0.5018498214151638				Long-contact AP [0,1]	contact_ap_long_range	next_k01_d02_contact_distill_w0p01_hard0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A089	casp13_full	0.4943269299962842				Long-contact AP [0,1]	contact_ap_long_range	next_k01_d02_contact_distill_w0p01_hard0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A089	casp14_full	0.36174917547053276				Long-contact AP [0,1]	contact_ap_long_range	next_k01_d02_contact_distill_w0p01_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A089	casp15	0.4588126546198958				Long-contact AP [0,1]	contact_ap_long_range	next_k01_d02_contact_distill_w0p01_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A089	casp16	0.44923622940681973				Long-contact AP [0,1]	contact_ap_long_range	next_k01_d02_contact_distill_w0p01_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A089	pdb_timesplit_nr25	0.5651154844025738				Long-contact AP [0,1]	contact_ap_long_range	next_k01_d02_contact_distill_w0p01_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A090	internal_test	0.621414812148133				Long-contact AP [0,1]	contact_ap_long_range	next_k02_d02_contact_distill_w0p03_hard0p05	internal	internal	checkpoint_final_results	248935.0
+A	A090	cameo	0.5840820400151103				Long-contact AP [0,1]	contact_ap_long_range	next_k02_d02_contact_distill_w0p03_hard0p05	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A090	cb513	0.5806135088871718				Long-contact AP [0,1]	contact_ap_long_range	next_k02_d02_contact_distill_w0p03_hard0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A090	ts115	0.5119730255365363				Long-contact AP [0,1]	contact_ap_long_range	next_k02_d02_contact_distill_w0p03_hard0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A090	casp13_full	0.4953707563580731				Long-contact AP [0,1]	contact_ap_long_range	next_k02_d02_contact_distill_w0p03_hard0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A090	casp14_full	0.36523248258650864				Long-contact AP [0,1]	contact_ap_long_range	next_k02_d02_contact_distill_w0p03_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A090	casp15	0.46040867264723295				Long-contact AP [0,1]	contact_ap_long_range	next_k02_d02_contact_distill_w0p03_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A090	casp16	0.44780526420084277				Long-contact AP [0,1]	contact_ap_long_range	next_k02_d02_contact_distill_w0p03_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A090	pdb_timesplit_nr25	0.5733098941185868				Long-contact AP [0,1]	contact_ap_long_range	next_k02_d02_contact_distill_w0p03_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A091	internal_test	0.6204703653029647				Long-contact AP [0,1]	contact_ap_long_range	next_k03_d02_contact_distill_w0p05_hard0p05	internal	internal	checkpoint_final_results	248935.0
+A	A091	cameo	0.5815572044090813				Long-contact AP [0,1]	contact_ap_long_range	next_k03_d02_contact_distill_w0p05_hard0p05	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A091	cb513	0.5781558009619476				Long-contact AP [0,1]	contact_ap_long_range	next_k03_d02_contact_distill_w0p05_hard0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A091	ts115	0.5061543274538148				Long-contact AP [0,1]	contact_ap_long_range	next_k03_d02_contact_distill_w0p05_hard0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A091	casp13_full	0.4930564530240659				Long-contact AP [0,1]	contact_ap_long_range	next_k03_d02_contact_distill_w0p05_hard0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A091	casp14_full	0.3636594643268502				Long-contact AP [0,1]	contact_ap_long_range	next_k03_d02_contact_distill_w0p05_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A091	casp15	0.4604388232247861				Long-contact AP [0,1]	contact_ap_long_range	next_k03_d02_contact_distill_w0p05_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A091	casp16	0.4502216710115798				Long-contact AP [0,1]	contact_ap_long_range	next_k03_d02_contact_distill_w0p05_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A091	pdb_timesplit_nr25	0.5698544009548615				Long-contact AP [0,1]	contact_ap_long_range	next_k03_d02_contact_distill_w0p05_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A092	internal_test	0.6241695988482849				Long-contact AP [0,1]	contact_ap_long_range	next_k04_d02_contact_distill_w0p03_hard0p025	internal	internal	checkpoint_final_results	248935.0
+A	A092	cameo	0.5844039919629018				Long-contact AP [0,1]	contact_ap_long_range	next_k04_d02_contact_distill_w0p03_hard0p025	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A092	cb513	0.581656053573477				Long-contact AP [0,1]	contact_ap_long_range	next_k04_d02_contact_distill_w0p03_hard0p025	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A092	ts115	0.5061930632118506				Long-contact AP [0,1]	contact_ap_long_range	next_k04_d02_contact_distill_w0p03_hard0p025	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A092	casp13_full	0.48381855475056773				Long-contact AP [0,1]	contact_ap_long_range	next_k04_d02_contact_distill_w0p03_hard0p025	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A092	casp14_full	0.35826895210990045				Long-contact AP [0,1]	contact_ap_long_range	next_k04_d02_contact_distill_w0p03_hard0p025	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A092	casp15	0.4832105355270638				Long-contact AP [0,1]	contact_ap_long_range	next_k04_d02_contact_distill_w0p03_hard0p025	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A092	casp16	0.4347589344120253				Long-contact AP [0,1]	contact_ap_long_range	next_k04_d02_contact_distill_w0p03_hard0p025	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A092	pdb_timesplit_nr25	0.5696441922598191				Long-contact AP [0,1]	contact_ap_long_range	next_k04_d02_contact_distill_w0p03_hard0p025	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A093	internal_test	0.6180453356225512				Long-contact AP [0,1]	contact_ap_long_range	next_k05_d02_contact_distill_w0p03_hard0p05	internal	internal	checkpoint_final_results	248935.0
+A	A093	cameo	0.5848100175001154				Long-contact AP [0,1]	contact_ap_long_range	next_k05_d02_contact_distill_w0p03_hard0p05	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A093	cb513	0.5716077832778746				Long-contact AP [0,1]	contact_ap_long_range	next_k05_d02_contact_distill_w0p03_hard0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A093	ts115	0.503760966018931				Long-contact AP [0,1]	contact_ap_long_range	next_k05_d02_contact_distill_w0p03_hard0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A093	casp13_full	0.4910835295169539				Long-contact AP [0,1]	contact_ap_long_range	next_k05_d02_contact_distill_w0p03_hard0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A093	casp14_full	0.3657639236605517				Long-contact AP [0,1]	contact_ap_long_range	next_k05_d02_contact_distill_w0p03_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A093	casp15	0.46199029668646896				Long-contact AP [0,1]	contact_ap_long_range	next_k05_d02_contact_distill_w0p03_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A093	casp16	0.45238325457945544				Long-contact AP [0,1]	contact_ap_long_range	next_k05_d02_contact_distill_w0p03_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A093	pdb_timesplit_nr25	0.5710028165614732				Long-contact AP [0,1]	contact_ap_long_range	next_k05_d02_contact_distill_w0p03_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A094	internal_test	0.6213503896717222				Long-contact AP [0,1]	contact_ap_long_range	next_k06_d02_contact_distill_w0p03_hard0p05	internal	internal	checkpoint_final_results	248935.0
+A	A094	cameo	0.5833069692187178				Long-contact AP [0,1]	contact_ap_long_range	next_k06_d02_contact_distill_w0p03_hard0p05	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A094	cb513	0.5796068669150846				Long-contact AP [0,1]	contact_ap_long_range	next_k06_d02_contact_distill_w0p03_hard0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A094	ts115	0.5099418692143587				Long-contact AP [0,1]	contact_ap_long_range	next_k06_d02_contact_distill_w0p03_hard0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A094	casp13_full	0.49491076433574316				Long-contact AP [0,1]	contact_ap_long_range	next_k06_d02_contact_distill_w0p03_hard0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A094	casp14_full	0.3638415521482404				Long-contact AP [0,1]	contact_ap_long_range	next_k06_d02_contact_distill_w0p03_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A094	casp15	0.4589140658163549				Long-contact AP [0,1]	contact_ap_long_range	next_k06_d02_contact_distill_w0p03_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A094	casp16	0.4468962693647624				Long-contact AP [0,1]	contact_ap_long_range	next_k06_d02_contact_distill_w0p03_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A094	pdb_timesplit_nr25	0.5716990950777908				Long-contact AP [0,1]	contact_ap_long_range	next_k06_d02_contact_distill_w0p03_hard0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A095	internal_test	0.6139579188721792				Long-contact AP [0,1]	contact_ap_long_range	next_l01_sparse_feedback_pair_to_node_l20_detach1_lambda0p02	internal	internal	checkpoint_final_results	248935.0
+A	A095	cameo	0.5767060650196777				Long-contact AP [0,1]	contact_ap_long_range	next_l01_sparse_feedback_pair_to_node_l20_detach1_lambda0p02	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A095	cb513	0.5762539349843798				Long-contact AP [0,1]	contact_ap_long_range	next_l01_sparse_feedback_pair_to_node_l20_detach1_lambda0p02	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A095	ts115	0.5073836891732493				Long-contact AP [0,1]	contact_ap_long_range	next_l01_sparse_feedback_pair_to_node_l20_detach1_lambda0p02	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A095	casp13_full	0.4886259183210053				Long-contact AP [0,1]	contact_ap_long_range	next_l01_sparse_feedback_pair_to_node_l20_detach1_lambda0p02	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A095	casp14_full	0.3650287006467247				Long-contact AP [0,1]	contact_ap_long_range	next_l01_sparse_feedback_pair_to_node_l20_detach1_lambda0p02	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A095	casp15	0.4764655171877531				Long-contact AP [0,1]	contact_ap_long_range	next_l01_sparse_feedback_pair_to_node_l20_detach1_lambda0p02	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A095	casp16	0.4404276789338739				Long-contact AP [0,1]	contact_ap_long_range	next_l01_sparse_feedback_pair_to_node_l20_detach1_lambda0p02	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A095	pdb_timesplit_nr25	0.565506823552446				Long-contact AP [0,1]	contact_ap_long_range	next_l01_sparse_feedback_pair_to_node_l20_detach1_lambda0p02	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A096	internal_test	0.5590137193264149				Long-contact AP [0,1]	contact_ap_long_range	next_l02_sparse_feedback_pair_to_node_l20_detach0_lambda0p02	internal	internal	checkpoint_final_results	248935.0
+A	A096	cameo	0.49762270892968796				Long-contact AP [0,1]	contact_ap_long_range	next_l02_sparse_feedback_pair_to_node_l20_detach0_lambda0p02	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A096	cb513	0.5061760542006614				Long-contact AP [0,1]	contact_ap_long_range	next_l02_sparse_feedback_pair_to_node_l20_detach0_lambda0p02	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A096	ts115	0.44779800976238515				Long-contact AP [0,1]	contact_ap_long_range	next_l02_sparse_feedback_pair_to_node_l20_detach0_lambda0p02	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A096	casp13_full	0.4346966661859197				Long-contact AP [0,1]	contact_ap_long_range	next_l02_sparse_feedback_pair_to_node_l20_detach0_lambda0p02	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A096	casp14_full	0.3263428625097509				Long-contact AP [0,1]	contact_ap_long_range	next_l02_sparse_feedback_pair_to_node_l20_detach0_lambda0p02	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A096	casp15	0.43318424393090765				Long-contact AP [0,1]	contact_ap_long_range	next_l02_sparse_feedback_pair_to_node_l20_detach0_lambda0p02	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A096	casp16	0.39411051804728425				Long-contact AP [0,1]	contact_ap_long_range	next_l02_sparse_feedback_pair_to_node_l20_detach0_lambda0p02	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A096	pdb_timesplit_nr25	0.4909767148327433				Long-contact AP [0,1]	contact_ap_long_range	next_l02_sparse_feedback_pair_to_node_l20_detach0_lambda0p02	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A097	internal_test	0.6095383996864285				Long-contact AP [0,1]	contact_ap_long_range	next_l03_sparse_feedback_pair_to_node_l10_detach1_lambda0p05	internal	internal	checkpoint_final_results	248935.0
+A	A097	cameo	0.5696861710430121				Long-contact AP [0,1]	contact_ap_long_range	next_l03_sparse_feedback_pair_to_node_l10_detach1_lambda0p05	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A097	cb513	0.5705990430155483				Long-contact AP [0,1]	contact_ap_long_range	next_l03_sparse_feedback_pair_to_node_l10_detach1_lambda0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A097	ts115	0.5000879794567772				Long-contact AP [0,1]	contact_ap_long_range	next_l03_sparse_feedback_pair_to_node_l10_detach1_lambda0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A097	casp13_full	0.4814603842051031				Long-contact AP [0,1]	contact_ap_long_range	next_l03_sparse_feedback_pair_to_node_l10_detach1_lambda0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A097	casp14_full	0.3642198056555533				Long-contact AP [0,1]	contact_ap_long_range	next_l03_sparse_feedback_pair_to_node_l10_detach1_lambda0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A097	casp15	0.47160860045188707				Long-contact AP [0,1]	contact_ap_long_range	next_l03_sparse_feedback_pair_to_node_l10_detach1_lambda0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A097	casp16	0.4411653408584569				Long-contact AP [0,1]	contact_ap_long_range	next_l03_sparse_feedback_pair_to_node_l10_detach1_lambda0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A097	pdb_timesplit_nr25	0.5591900059468048				Long-contact AP [0,1]	contact_ap_long_range	next_l03_sparse_feedback_pair_to_node_l10_detach1_lambda0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A098	internal_test	0.5866295362656883				Long-contact AP [0,1]	contact_ap_long_range	next_l04_sparse_feedback_pair_to_node_l10_detach0_lambda0p05	internal	internal	checkpoint_final_results	248935.0
+A	A098	cameo	0.5312788721306848				Long-contact AP [0,1]	contact_ap_long_range	next_l04_sparse_feedback_pair_to_node_l10_detach0_lambda0p05	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A098	cb513	0.5450466645478484				Long-contact AP [0,1]	contact_ap_long_range	next_l04_sparse_feedback_pair_to_node_l10_detach0_lambda0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A098	ts115	0.4641051473164292				Long-contact AP [0,1]	contact_ap_long_range	next_l04_sparse_feedback_pair_to_node_l10_detach0_lambda0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A098	casp13_full	0.4613604544076741				Long-contact AP [0,1]	contact_ap_long_range	next_l04_sparse_feedback_pair_to_node_l10_detach0_lambda0p05	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A098	casp14_full	0.3448694731855501				Long-contact AP [0,1]	contact_ap_long_range	next_l04_sparse_feedback_pair_to_node_l10_detach0_lambda0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A098	casp15	0.41411155147605994				Long-contact AP [0,1]	contact_ap_long_range	next_l04_sparse_feedback_pair_to_node_l10_detach0_lambda0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A098	casp16	0.41050938842480844				Long-contact AP [0,1]	contact_ap_long_range	next_l04_sparse_feedback_pair_to_node_l10_detach0_lambda0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A098	pdb_timesplit_nr25	0.5251476136529113				Long-contact AP [0,1]	contact_ap_long_range	next_l04_sparse_feedback_pair_to_node_l10_detach0_lambda0p05	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+A	A099	internal_test	0.607762594249201				Long-contact AP [0,1]	contact_ap_long_range	next_l05_sparse_feedback_gated_sum_l20_detach1_lambda0p02	internal	internal	checkpoint_final_results	248935.0
+A	A099	cameo	0.565805993830783				Long-contact AP [0,1]	contact_ap_long_range	next_l05_sparse_feedback_gated_sum_l20_detach1_lambda0p02	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+A	A099	cb513	0.546546898726257				Long-contact AP [0,1]	contact_ap_long_range	next_l05_sparse_feedback_gated_sum_l20_detach1_lambda0p02	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	97280.0
+A	A099	ts115	0.4724943197525472				Long-contact AP [0,1]	contact_ap_long_range	next_l05_sparse_feedback_gated_sum_l20_detach1_lambda0p02	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19784.0
+A	A099	casp13_full	0.46152584515040823				Long-contact AP [0,1]	contact_ap_long_range	next_l05_sparse_feedback_gated_sum_l20_detach1_lambda0p02	external	legacy	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	22397.0
+A	A099	casp14_full	0.34480963329574843				Long-contact AP [0,1]	contact_ap_long_range	next_l05_sparse_feedback_gated_sum_l20_detach1_lambda0p02	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	19214.0
+A	A099	casp15	0.4565265916539816				Long-contact AP [0,1]	contact_ap_long_range	next_l05_sparse_feedback_gated_sum_l20_detach1_lambda0p02	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	10096.0
+A	A099	casp16	0.4077115926647919				Long-contact AP [0,1]	contact_ap_long_range	next_l05_sparse_feedback_gated_sum_l20_detach1_lambda0p02	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	6739.0
+A	A099	pdb_timesplit_nr25	0.5290286017489881				Long-contact AP [0,1]	contact_ap_long_range	next_l05_sparse_feedback_gated_sum_l20_detach1_lambda0p02	external	main	checkpoint_selection_eval_more_20260616_1536/external_benchmarks	49511.0
+B	A100	internal_test	0.6073205990422648				Long-contact AP [0,1]	contact_ap_long_range	next_l06_sparse_feedback_gated_sum_l20_detach0_lambda0p02	internal	internal	checkpoint_final_results	248935.0
+B	A100	cameo	0.563788167654172				Long-contact AP [0,1]	contact_ap_long_range	next_l06_sparse_feedback_gated_sum_l20_detach0_lambda0p02	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A100	cb513	0.5727725517332735				Long-contact AP [0,1]	contact_ap_long_range	next_l06_sparse_feedback_gated_sum_l20_detach0_lambda0p02	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A100	ts115	0.49812708966936076				Long-contact AP [0,1]	contact_ap_long_range	next_l06_sparse_feedback_gated_sum_l20_detach0_lambda0p02	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A100	casp13_full	0.46648834355429253				Long-contact AP [0,1]	contact_ap_long_range	next_l06_sparse_feedback_gated_sum_l20_detach0_lambda0p02	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A100	casp14_full	0.361776362655918				Long-contact AP [0,1]	contact_ap_long_range	next_l06_sparse_feedback_gated_sum_l20_detach0_lambda0p02	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A100	casp15	0.442337257348685				Long-contact AP [0,1]	contact_ap_long_range	next_l06_sparse_feedback_gated_sum_l20_detach0_lambda0p02	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A100	casp16	0.42267230174279613				Long-contact AP [0,1]	contact_ap_long_range	next_l06_sparse_feedback_gated_sum_l20_detach0_lambda0p02	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A100	pdb_timesplit_nr25	0.5561097679929111				Long-contact AP [0,1]	contact_ap_long_range	next_l06_sparse_feedback_gated_sum_l20_detach0_lambda0p02	external	main	eval_cameo/ss_contact_joint_hegtc	49511.0
+B	A101	internal_test	0.6066896176413675				Long-contact AP [0,1]	contact_ap_long_range	next_l07_sparse_feedback_gated_sum_l10_detach1_lambda0p05	internal	internal	checkpoint_final_results	248935.0
+B	A101	cameo	0.5615447609576708				Long-contact AP [0,1]	contact_ap_long_range	next_l07_sparse_feedback_gated_sum_l10_detach1_lambda0p05	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A101	cb513	0.5584257527659685				Long-contact AP [0,1]	contact_ap_long_range	next_l07_sparse_feedback_gated_sum_l10_detach1_lambda0p05	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A101	ts115	0.494901057638912				Long-contact AP [0,1]	contact_ap_long_range	next_l07_sparse_feedback_gated_sum_l10_detach1_lambda0p05	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A101	casp13_full	0.47770511577852104				Long-contact AP [0,1]	contact_ap_long_range	next_l07_sparse_feedback_gated_sum_l10_detach1_lambda0p05	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A101	casp14_full	0.3632093866162389				Long-contact AP [0,1]	contact_ap_long_range	next_l07_sparse_feedback_gated_sum_l10_detach1_lambda0p05	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A101	casp15	0.46227193517138426				Long-contact AP [0,1]	contact_ap_long_range	next_l07_sparse_feedback_gated_sum_l10_detach1_lambda0p05	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A101	casp16	0.41511364000379736				Long-contact AP [0,1]	contact_ap_long_range	next_l07_sparse_feedback_gated_sum_l10_detach1_lambda0p05	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A101	pdb_timesplit_nr25	0.5474423372115309				Long-contact AP [0,1]	contact_ap_long_range	next_l07_sparse_feedback_gated_sum_l10_detach1_lambda0p05	external	main	eval_cameo/ss_contact_joint_hegtc	49511.0
+B	A102	internal_test	0.6091766238944792				Long-contact AP [0,1]	contact_ap_long_range	next_l08_sparse_feedback_gated_sum_l10_detach0_lambda0p05	internal	internal	checkpoint_final_results	248935.0
+B	A102	cameo	0.5633631846297071				Long-contact AP [0,1]	contact_ap_long_range	next_l08_sparse_feedback_gated_sum_l10_detach0_lambda0p05	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A102	cb513	0.5700122201384807				Long-contact AP [0,1]	contact_ap_long_range	next_l08_sparse_feedback_gated_sum_l10_detach0_lambda0p05	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A102	ts115	0.4938438179156888				Long-contact AP [0,1]	contact_ap_long_range	next_l08_sparse_feedback_gated_sum_l10_detach0_lambda0p05	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A102	casp13_full	0.48048906921774215				Long-contact AP [0,1]	contact_ap_long_range	next_l08_sparse_feedback_gated_sum_l10_detach0_lambda0p05	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A102	casp14_full	0.3642678854680026				Long-contact AP [0,1]	contact_ap_long_range	next_l08_sparse_feedback_gated_sum_l10_detach0_lambda0p05	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A102	casp15	0.46552558517998965				Long-contact AP [0,1]	contact_ap_long_range	next_l08_sparse_feedback_gated_sum_l10_detach0_lambda0p05	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A102	casp16	0.43694834733434307				Long-contact AP [0,1]	contact_ap_long_range	next_l08_sparse_feedback_gated_sum_l10_detach0_lambda0p05	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A102	pdb_timesplit_nr25	0.5583421846556798				Long-contact AP [0,1]	contact_ap_long_range	next_l08_sparse_feedback_gated_sum_l10_detach0_lambda0p05	external	main	eval_cameo/ss_contact_joint_hegtc	49511.0
+B	A103	internal_test	0.6090061374694247				Long-contact AP [0,1]	contact_ap_long_range	next_m01_stability_lr1e-6	internal	internal	checkpoint_final_results	248935.0
+B	A103	cameo	0.5663253941381993				Long-contact AP [0,1]	contact_ap_long_range	next_m01_stability_lr1e-6	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A103	cb513	0.5669347178040971				Long-contact AP [0,1]	contact_ap_long_range	next_m01_stability_lr1e-6	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A103	ts115	0.4868441044600849				Long-contact AP [0,1]	contact_ap_long_range	next_m01_stability_lr1e-6	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A103	casp13_full	0.4768824314733761				Long-contact AP [0,1]	contact_ap_long_range	next_m01_stability_lr1e-6	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A103	casp14_full	0.348596795011772				Long-contact AP [0,1]	contact_ap_long_range	next_m01_stability_lr1e-6	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A103	casp15	0.4654946684210771				Long-contact AP [0,1]	contact_ap_long_range	next_m01_stability_lr1e-6	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A103	casp16	0.42545644088599505				Long-contact AP [0,1]	contact_ap_long_range	next_m01_stability_lr1e-6	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A103	pdb_timesplit_nr25	0.5511536797750698				Long-contact AP [0,1]	contact_ap_long_range	next_m01_stability_lr1e-6	external	main	eval_cameo/ss_contact_joint_hegtc	49511.0
+B	A104	internal_test	0.6083686336511145				Long-contact AP [0,1]	contact_ap_long_range	next_m02_stability_lr5e-6	internal	internal	checkpoint_final_results	248935.0
+B	A104	cameo	0.5560883072182496				Long-contact AP [0,1]	contact_ap_long_range	next_m02_stability_lr5e-6	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A104	cb513	0.559160472838605				Long-contact AP [0,1]	contact_ap_long_range	next_m02_stability_lr5e-6	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A104	ts115	0.4876676583930444				Long-contact AP [0,1]	contact_ap_long_range	next_m02_stability_lr5e-6	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A104	casp13_full	0.4689932936631818				Long-contact AP [0,1]	contact_ap_long_range	next_m02_stability_lr5e-6	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A104	casp14_full	0.3528002418898115				Long-contact AP [0,1]	contact_ap_long_range	next_m02_stability_lr5e-6	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A104	casp15	0.45926534959002263				Long-contact AP [0,1]	contact_ap_long_range	next_m02_stability_lr5e-6	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A104	casp16	0.41667756351321683				Long-contact AP [0,1]	contact_ap_long_range	next_m02_stability_lr5e-6	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A104	pdb_timesplit_nr25	0.5397873737011888				Long-contact AP [0,1]	contact_ap_long_range	next_m02_stability_lr5e-6	external	main	eval_cameo/ss_contact_joint_hegtc	49511.0
+B	A105	internal_test	0.6078460435149328				Long-contact AP [0,1]	contact_ap_long_range	next_m03_stability_afkl0.02	internal	internal	checkpoint_final_results	248935.0
+B	A105	cameo	0.5691249549202323				Long-contact AP [0,1]	contact_ap_long_range	next_m03_stability_afkl0.02	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A105	cb513	0.5703115412816846				Long-contact AP [0,1]	contact_ap_long_range	next_m03_stability_afkl0.02	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A105	ts115	0.49194690109237055				Long-contact AP [0,1]	contact_ap_long_range	next_m03_stability_afkl0.02	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A105	casp13_full	0.46793427942179167				Long-contact AP [0,1]	contact_ap_long_range	next_m03_stability_afkl0.02	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A105	casp14_full	0.3500927537946724				Long-contact AP [0,1]	contact_ap_long_range	next_m03_stability_afkl0.02	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A105	casp15	0.4727288013687842				Long-contact AP [0,1]	contact_ap_long_range	next_m03_stability_afkl0.02	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A105	casp16	0.4377735209093238				Long-contact AP [0,1]	contact_ap_long_range	next_m03_stability_afkl0.02	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A105	pdb_timesplit_nr25	0.5529497773988397				Long-contact AP [0,1]	contact_ap_long_range	next_m03_stability_afkl0.02	external	main	eval_cameo/ss_contact_joint_hegtc	49511.0
+B	A106	internal_test	0.6057966074068217				Long-contact AP [0,1]	contact_ap_long_range	next_m04_stability_afkl0.08	internal	internal	checkpoint_final_results	248935.0
+B	A106	cameo	0.5603146465443676				Long-contact AP [0,1]	contact_ap_long_range	next_m04_stability_afkl0.08	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A106	cb513	0.5626264410048587				Long-contact AP [0,1]	contact_ap_long_range	next_m04_stability_afkl0.08	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A106	ts115	0.4889491276868923				Long-contact AP [0,1]	contact_ap_long_range	next_m04_stability_afkl0.08	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A106	casp13_full	0.46683669274658063				Long-contact AP [0,1]	contact_ap_long_range	next_m04_stability_afkl0.08	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A106	casp14_full	0.3499641107438525				Long-contact AP [0,1]	contact_ap_long_range	next_m04_stability_afkl0.08	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A106	casp15	0.46314952309397994				Long-contact AP [0,1]	contact_ap_long_range	next_m04_stability_afkl0.08	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A106	casp16	0.420383074555655				Long-contact AP [0,1]	contact_ap_long_range	next_m04_stability_afkl0.08	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A106	pdb_timesplit_nr25	0.5469051546619049				Long-contact AP [0,1]	contact_ap_long_range	next_m04_stability_afkl0.08	external	main	eval_cameo/ss_contact_joint_hegtc	49511.0
+B	A107	internal_test	0.6014002789645266				Long-contact AP [0,1]	contact_ap_long_range	next_m05_stability_contact_cooldown	internal	internal	checkpoint_final_results	248935.0
+B	A107	cameo	0.5447487742372754				Long-contact AP [0,1]	contact_ap_long_range	next_m05_stability_contact_cooldown	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A107	cb513	0.5476023717160281				Long-contact AP [0,1]	contact_ap_long_range	next_m05_stability_contact_cooldown	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A107	ts115	0.48149056293070863				Long-contact AP [0,1]	contact_ap_long_range	next_m05_stability_contact_cooldown	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A107	casp13_full	0.4687348585586997				Long-contact AP [0,1]	contact_ap_long_range	next_m05_stability_contact_cooldown	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A107	casp14_full	0.3487114043475121				Long-contact AP [0,1]	contact_ap_long_range	next_m05_stability_contact_cooldown	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A107	casp15	0.4605339699273773				Long-contact AP [0,1]	contact_ap_long_range	next_m05_stability_contact_cooldown	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A107	casp16	0.4195700899331633				Long-contact AP [0,1]	contact_ap_long_range	next_m05_stability_contact_cooldown	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A107	pdb_timesplit_nr25	0.5353678411774031				Long-contact AP [0,1]	contact_ap_long_range	next_m05_stability_contact_cooldown	external	main	eval_cameo/ss_contact_joint_hegtc	49511.0
+B	A108	internal_test	0.6068905936451808				Long-contact AP [0,1]	contact_ap_long_range	next_m06_stability_long_contact_warmup	internal	internal	checkpoint_final_results	248935.0
+B	A108	cameo	0.5695847383999202				Long-contact AP [0,1]	contact_ap_long_range	next_m06_stability_long_contact_warmup	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A108	cb513	0.558817094460907				Long-contact AP [0,1]	contact_ap_long_range	next_m06_stability_long_contact_warmup	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A108	ts115	0.4990908365438701				Long-contact AP [0,1]	contact_ap_long_range	next_m06_stability_long_contact_warmup	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A108	casp13_full	0.4705737135113594				Long-contact AP [0,1]	contact_ap_long_range	next_m06_stability_long_contact_warmup	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A108	casp14_full	0.36345246060790676				Long-contact AP [0,1]	contact_ap_long_range	next_m06_stability_long_contact_warmup	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A108	casp15	0.4679420939277442				Long-contact AP [0,1]	contact_ap_long_range	next_m06_stability_long_contact_warmup	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A108	casp16	0.41921971711452366				Long-contact AP [0,1]	contact_ap_long_range	next_m06_stability_long_contact_warmup	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A108	pdb_timesplit_nr25	0.5535032060797519				Long-contact AP [0,1]	contact_ap_long_range	next_m06_stability_long_contact_warmup	external	main	eval_cameo/ss_contact_joint_hegtc	49511.0
+B	A109	internal_test	0.6088363651689527				Long-contact AP [0,1]	contact_ap_long_range	next_m07_stability_earlystop_pat2	internal	internal	checkpoint_final_results	248935.0
+B	A109	cameo	0.5664389475677724				Long-contact AP [0,1]	contact_ap_long_range	next_m07_stability_earlystop_pat2	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A109	cb513	0.5679227594658802				Long-contact AP [0,1]	contact_ap_long_range	next_m07_stability_earlystop_pat2	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A109	ts115	0.49056693321722744				Long-contact AP [0,1]	contact_ap_long_range	next_m07_stability_earlystop_pat2	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A109	casp13_full	0.4768798944177379				Long-contact AP [0,1]	contact_ap_long_range	next_m07_stability_earlystop_pat2	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A109	casp14_full	0.35144396471096223				Long-contact AP [0,1]	contact_ap_long_range	next_m07_stability_earlystop_pat2	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A109	casp15	0.46296926897950846				Long-contact AP [0,1]	contact_ap_long_range	next_m07_stability_earlystop_pat2	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A109	casp16	0.42765619437485475				Long-contact AP [0,1]	contact_ap_long_range	next_m07_stability_earlystop_pat2	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A109	pdb_timesplit_nr25	0.5493912007612216				Long-contact AP [0,1]	contact_ap_long_range	next_m07_stability_earlystop_pat2	external	main	eval_cameo/ss_contact_joint_hegtc	49511.0
+B	A110	internal_test	0.6062217191193945				Long-contact AP [0,1]	contact_ap_long_range	next_m08_stability_freeze_contact_after6	internal	internal	checkpoint_final_results	248935.0
+B	A110	cameo	0.5660527276430048				Long-contact AP [0,1]	contact_ap_long_range	next_m08_stability_freeze_contact_after6	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A110	cb513	0.565387713806869				Long-contact AP [0,1]	contact_ap_long_range	next_m08_stability_freeze_contact_after6	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A110	ts115	0.48692026065346977				Long-contact AP [0,1]	contact_ap_long_range	next_m08_stability_freeze_contact_after6	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A110	casp13_full	0.4681039340143496				Long-contact AP [0,1]	contact_ap_long_range	next_m08_stability_freeze_contact_after6	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A110	casp14_full	0.3475966191113524				Long-contact AP [0,1]	contact_ap_long_range	next_m08_stability_freeze_contact_after6	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A110	casp15	0.4587931494189586				Long-contact AP [0,1]	contact_ap_long_range	next_m08_stability_freeze_contact_after6	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A110	casp16	0.4231842623527481				Long-contact AP [0,1]	contact_ap_long_range	next_m08_stability_freeze_contact_after6	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A110	pdb_timesplit_nr25	0.5470760489378691				Long-contact AP [0,1]	contact_ap_long_range	next_m08_stability_freeze_contact_after6	external	main	eval_cameo/ss_contact_joint_hegtc	49511.0
+B	A111	internal_test					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed123	internal	internal	checkpoint_final_results	246134.0
+B	A111	cameo					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed123	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A111	cb513					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed123	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A111	ts115					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed123	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A111	casp13_full					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed123	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A111	casp14_full					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A111	casp15					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A111	casp16					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A111	pdb_timesplit_nr25					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	29869.0
+B	A112	internal_test					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed2024	internal	internal	checkpoint_final_results	249134.0
+B	A112	cameo					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed2024	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A112	cb513					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed2024	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A112	ts115					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed2024	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A112	casp13_full					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed2024	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A112	casp14_full					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed2024	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A112	casp15					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed2024	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A112	casp16					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed2024	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A112	pdb_timesplit_nr25					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed2024	external	main	eval_cameo/ss_contact_joint_hegtc	29869.0
+B	A113	internal_test					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed3407	internal	internal	checkpoint_final_results	247348.0
+B	A113	cameo					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed3407	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A113	cb513					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed3407	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A113	ts115					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed3407	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A113	casp13_full					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed3407	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A113	casp14_full					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed3407	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A113	casp15					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed3407	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A113	casp16					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed3407	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A113	pdb_timesplit_nr25					Long-contact AP [0,1]	contact_ap_long_range	next_p1_d01_ss_seed3407	external	main	eval_cameo/ss_contact_joint_hegtc	29869.0
+B	A114	internal_test	0.6045740958209816				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed123	internal	internal	checkpoint_final_results	246134.0
+B	A114	cameo	0.572005782801016				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed123	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A114	cb513	0.5682241562826092				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed123	external	legacy	eval_cameo/ss_contact_joint_hegtc	94716.0
+B	A114	ts115	0.4933853807615403				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed123	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A114	casp13_full	0.46260054259519395				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed123	external	legacy	eval_cameo/ss_contact_joint_hegtc	19699.0
+B	A114	casp14_full	0.369775963953008				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	16477.0
+B	A114	casp15	0.46431991190710237				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A114	casp16	0.43480030123957664				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	5715.0
+B	A114	pdb_timesplit_nr25	0.47735259960345416				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	27275.0
+B	A115	internal_test	0.5981619618910913				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed2024	internal	internal	checkpoint_final_results	248184.0
+B	A115	cameo	0.5523230071710908				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed2024	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A115	cb513	0.5340533915549313				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed2024	external	legacy	eval_cameo/ss_contact_joint_hegtc	94716.0
+B	A115	ts115	0.46819860041498246				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed2024	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A115	casp13_full	0.4419601786984888				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed2024	external	legacy	eval_cameo/ss_contact_joint_hegtc	19699.0
+B	A115	casp14_full	0.3487668081938783				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed2024	external	main	eval_cameo/ss_contact_joint_hegtc	16477.0
+B	A115	casp15	0.44072286987110815				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed2024	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A115	casp16	0.4071753168738713				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed2024	external	main	eval_cameo/ss_contact_joint_hegtc	5715.0
+B	A115	pdb_timesplit_nr25	0.4441053360515404				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed2024	external	main	eval_cameo/ss_contact_joint_hegtc	27275.0
+B	A116	internal_test	0.5899372744138566				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed3407	internal	internal	checkpoint_final_results	245743.0
+B	A116	cameo	0.5337804724856475				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed3407	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A116	cb513	0.5231366613647677				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed3407	external	legacy	eval_cameo/ss_contact_joint_hegtc	94716.0
+B	A116	ts115	0.44998957230275366				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed3407	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A116	casp13_full	0.4201912562688978				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed3407	external	legacy	eval_cameo/ss_contact_joint_hegtc	19699.0
+B	A116	casp14_full	0.3355985439080168				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed3407	external	main	eval_cameo/ss_contact_joint_hegtc	16477.0
+B	A116	casp15	0.42622757479808365				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed3407	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A116	casp16	0.3910541356704275				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed3407	external	main	eval_cameo/ss_contact_joint_hegtc	5715.0
+B	A116	pdb_timesplit_nr25	0.42242871781171276				Long-contact AP [0,1]	contact_ap_long_range	next_p1_e11_joint_seed3407	external	main	eval_cameo/ss_contact_joint_hegtc	27275.0
+B	A117	internal_test	0.5916522125091791				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed123	internal	internal	checkpoint_final_results	246134.0
+B	A117	cameo	0.5683656572733609				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed123	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A117	cb513	0.5743233187480037				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed123	external	legacy	eval_cameo/ss_contact_joint_hegtc	94716.0
+B	A117	ts115	0.5032967361321556				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed123	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A117	casp13_full	0.5113708727193486				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed123	external	legacy	eval_cameo/ss_contact_joint_hegtc	19699.0
+B	A117	casp14_full	0.39398409346308555				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	16477.0
+B	A117	casp15	0.47757486257606885				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A117	casp16	0.45612247154946267				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	5715.0
+B	A117	pdb_timesplit_nr25	0.5117396465265477				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	27275.0
+B	A118	internal_test	0.6002737802442738				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed2024	internal	internal	checkpoint_final_results	248184.0
+B	A118	cameo	0.5774177186552488				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed2024	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A118	cb513	0.5761020685461937				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed2024	external	legacy	eval_cameo/ss_contact_joint_hegtc	94716.0
+B	A118	ts115	0.5013471372081203				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed2024	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A118	casp13_full	0.5014960449755614				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed2024	external	legacy	eval_cameo/ss_contact_joint_hegtc	19699.0
+B	A118	casp14_full	0.3948530393767783				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed2024	external	main	eval_cameo/ss_contact_joint_hegtc	16477.0
+B	A118	casp15	0.4781152559870449				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed2024	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A118	casp16	0.4628449875208176				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed2024	external	main	eval_cameo/ss_contact_joint_hegtc	5715.0
+B	A118	pdb_timesplit_nr25	0.5128248645509154				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed2024	external	main	eval_cameo/ss_contact_joint_hegtc	27275.0
+B	A119	internal_test	0.5861462896154557				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed3407	internal	internal	checkpoint_final_results	245743.0
+B	A119	cameo	0.5460635741636336				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed3407	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A119	cb513	0.5501527708464982				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed3407	external	legacy	eval_cameo/ss_contact_joint_hegtc	94716.0
+B	A119	ts115	0.48473444801114113				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed3407	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A119	casp13_full	0.4847122827479041				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed3407	external	legacy	eval_cameo/ss_contact_joint_hegtc	19699.0
+B	A119	casp14_full	0.3852828189247931				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed3407	external	main	eval_cameo/ss_contact_joint_hegtc	16477.0
+B	A119	casp15	0.4570286351182093				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed3407	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A119	casp16	0.4617938523238316				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed3407	external	main	eval_cameo/ss_contact_joint_hegtc	5715.0
+B	A119	pdb_timesplit_nr25	0.4918798775681917				Long-contact AP [0,1]	contact_ap_long_range	next_p1_i02_contact_seed3407	external	main	eval_cameo/ss_contact_joint_hegtc	27275.0
+B	A120	internal_test					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_effective_g	internal	internal	checkpoint_final_results	246134.0
+B	A120	cameo					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_effective_g	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A120	cb513					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_effective_g	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A120	ts115					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_effective_g	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A120	casp13_full					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_effective_g	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A120	casp14_full					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_effective_g	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A120	casp15					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_effective_g	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A120	casp16					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_effective_g	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A120	pdb_timesplit_nr25					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_effective_g	external	main	eval_cameo/ss_contact_joint_hegtc	29869.0
+B	A121	internal_test					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_effective_transition_g	internal	internal	checkpoint_final_results	246134.0
+B	A121	cameo					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_effective_transition_g	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A121	cb513					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_effective_transition_g	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A121	ts115					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_effective_transition_g	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A121	casp13_full					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_effective_transition_g	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A121	casp14_full					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_effective_transition_g	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A121	casp15					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_effective_transition_g	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A121	casp16					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_effective_transition_g	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A121	pdb_timesplit_nr25					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_effective_transition_g	external	main	eval_cameo/ss_contact_joint_hegtc	29869.0
+B	A122	internal_test					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_inverse_g	internal	internal	checkpoint_final_results	246134.0
+B	A122	cameo					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_inverse_g	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A122	cb513					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_inverse_g	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A122	ts115					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_inverse_g	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A122	casp13_full					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_inverse_g	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A122	casp14_full					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_inverse_g	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A122	casp15					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_inverse_g	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A122	casp16					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_inverse_g	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A122	pdb_timesplit_nr25					Long-contact AP [0,1]	contact_ap_long_range	next_p2_d01_ce_inverse_g	external	main	eval_cameo/ss_contact_joint_hegtc	29869.0
+B	A123	internal_test	0.6056552641166418				Long-contact AP [0,1]	contact_ap_long_range	next_p3_i02_bucket_s150_m125	internal	internal	checkpoint_final_results	246134.0
+B	A123	cameo	0.5855154824911649				Long-contact AP [0,1]	contact_ap_long_range	next_p3_i02_bucket_s150_m125	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A123	cb513	0.59216404338739				Long-contact AP [0,1]	contact_ap_long_range	next_p3_i02_bucket_s150_m125	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A123	ts115	0.5170126960850312				Long-contact AP [0,1]	contact_ap_long_range	next_p3_i02_bucket_s150_m125	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A123	casp13_full	0.5194305570133712				Long-contact AP [0,1]	contact_ap_long_range	next_p3_i02_bucket_s150_m125	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A123	casp14_full	0.3959647786911648				Long-contact AP [0,1]	contact_ap_long_range	next_p3_i02_bucket_s150_m125	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A123	casp15	0.4977751219688129				Long-contact AP [0,1]	contact_ap_long_range	next_p3_i02_bucket_s150_m125	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A123	casp16	0.4686049127168586				Long-contact AP [0,1]	contact_ap_long_range	next_p3_i02_bucket_s150_m125	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A123	pdb_timesplit_nr25	0.5268778713209883				Long-contact AP [0,1]	contact_ap_long_range	next_p3_i02_bucket_s150_m125	external	main	eval_cameo/ss_contact_joint_hegtc	29869.0
+B	A124	internal_test	0.6117140634212501				Long-contact AP [0,1]	contact_ap_long_range	next_p3_i02_bucket_s200_m150	internal	internal	checkpoint_final_results	246134.0
+B	A124	cameo	0.6024160739494239				Long-contact AP [0,1]	contact_ap_long_range	next_p3_i02_bucket_s200_m150	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A124	cb513	0.6004740881888335				Long-contact AP [0,1]	contact_ap_long_range	next_p3_i02_bucket_s200_m150	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A124	ts115	0.5281848214423829				Long-contact AP [0,1]	contact_ap_long_range	next_p3_i02_bucket_s200_m150	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A124	casp13_full	0.5263414132446538				Long-contact AP [0,1]	contact_ap_long_range	next_p3_i02_bucket_s200_m150	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A124	casp14_full	0.39287664222896823				Long-contact AP [0,1]	contact_ap_long_range	next_p3_i02_bucket_s200_m150	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A124	casp15	0.49038154741499135				Long-contact AP [0,1]	contact_ap_long_range	next_p3_i02_bucket_s200_m150	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A124	casp16	0.45798869802727243				Long-contact AP [0,1]	contact_ap_long_range	next_p3_i02_bucket_s200_m150	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A124	pdb_timesplit_nr25	0.5232202276678076				Long-contact AP [0,1]	contact_ap_long_range	next_p3_i02_bucket_s200_m150	external	main	eval_cameo/ss_contact_joint_hegtc	29869.0
+B	A125	internal_test	0.5981231326484807				Long-contact AP [0,1]	contact_ap_long_range	next_p4_b_nofeedback_seed123	internal	internal	checkpoint_final_results	246134.0
+B	A125	cameo	0.558151176083589				Long-contact AP [0,1]	contact_ap_long_range	next_p4_b_nofeedback_seed123	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A125	cb513	0.5508770614610418				Long-contact AP [0,1]	contact_ap_long_range	next_p4_b_nofeedback_seed123	external	legacy	eval_cameo/ss_contact_joint_hegtc	94716.0
+B	A125	ts115	0.48124605998057574				Long-contact AP [0,1]	contact_ap_long_range	next_p4_b_nofeedback_seed123	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A125	casp13_full	0.4489388185579526				Long-contact AP [0,1]	contact_ap_long_range	next_p4_b_nofeedback_seed123	external	legacy	eval_cameo/ss_contact_joint_hegtc	19699.0
+B	A125	casp14_full	0.356464132619002				Long-contact AP [0,1]	contact_ap_long_range	next_p4_b_nofeedback_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	16477.0
+B	A125	casp15	0.4400515630763036				Long-contact AP [0,1]	contact_ap_long_range	next_p4_b_nofeedback_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A125	casp16	0.422512935899852				Long-contact AP [0,1]	contact_ap_long_range	next_p4_b_nofeedback_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	5715.0
+B	A125	pdb_timesplit_nr25	0.45923919305898475				Long-contact AP [0,1]	contact_ap_long_range	next_p4_b_nofeedback_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	27275.0
+B	A126	internal_test	0.5950684596098735				Long-contact AP [0,1]	contact_ap_long_range	next_p4_b_nofeedback_seed2024	internal	internal	checkpoint_final_results	248184.0
+B	A126	cameo	0.5299470193608766				Long-contact AP [0,1]	contact_ap_long_range	next_p4_b_nofeedback_seed2024	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A126	cb513	0.5187763050291685				Long-contact AP [0,1]	contact_ap_long_range	next_p4_b_nofeedback_seed2024	external	legacy	eval_cameo/ss_contact_joint_hegtc	94716.0
+B	A126	ts115	0.45949254260796896				Long-contact AP [0,1]	contact_ap_long_range	next_p4_b_nofeedback_seed2024	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A126	casp13_full	0.42253711109984604				Long-contact AP [0,1]	contact_ap_long_range	next_p4_b_nofeedback_seed2024	external	legacy	eval_cameo/ss_contact_joint_hegtc	19699.0
+B	A126	casp14_full	0.33455836712605014				Long-contact AP [0,1]	contact_ap_long_range	next_p4_b_nofeedback_seed2024	external	main	eval_cameo/ss_contact_joint_hegtc	16477.0
+B	A126	casp15	0.4207350623330735				Long-contact AP [0,1]	contact_ap_long_range	next_p4_b_nofeedback_seed2024	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A126	casp16	0.3990121783170182				Long-contact AP [0,1]	contact_ap_long_range	next_p4_b_nofeedback_seed2024	external	main	eval_cameo/ss_contact_joint_hegtc	5715.0
+B	A126	pdb_timesplit_nr25	0.42162111752273035				Long-contact AP [0,1]	contact_ap_long_range	next_p4_b_nofeedback_seed2024	external	main	eval_cameo/ss_contact_joint_hegtc	27275.0
+B	A128	internal_test	0.595510164081251				Long-contact AP [0,1]	contact_ap_long_range	next_p4_c_pcgrad_seed123	internal	internal	checkpoint_final_results	246134.0
+B	A128	cameo	0.5525724280101679				Long-contact AP [0,1]	contact_ap_long_range	next_p4_c_pcgrad_seed123	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A128	cb513	0.5424565710112575				Long-contact AP [0,1]	contact_ap_long_range	next_p4_c_pcgrad_seed123	external	legacy	eval_cameo/ss_contact_joint_hegtc	94716.0
+B	A128	ts115	0.47136874578022836				Long-contact AP [0,1]	contact_ap_long_range	next_p4_c_pcgrad_seed123	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A128	casp13_full	0.44216783846587776				Long-contact AP [0,1]	contact_ap_long_range	next_p4_c_pcgrad_seed123	external	legacy	eval_cameo/ss_contact_joint_hegtc	19699.0
+B	A128	casp14_full	0.3485824073773979				Long-contact AP [0,1]	contact_ap_long_range	next_p4_c_pcgrad_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	16477.0
+B	A128	casp15	0.444458823874877				Long-contact AP [0,1]	contact_ap_long_range	next_p4_c_pcgrad_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A128	casp16	0.41072619905897606				Long-contact AP [0,1]	contact_ap_long_range	next_p4_c_pcgrad_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	5715.0
+B	A128	pdb_timesplit_nr25	0.44502167691002426				Long-contact AP [0,1]	contact_ap_long_range	next_p4_c_pcgrad_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	27275.0
+B	A131	internal_test	0.5967466399100235				Long-contact AP [0,1]	contact_ap_long_range	next_p4_e_sparse_l10_seed123	internal	internal	checkpoint_final_results	246134.0
+B	A131	cameo	0.5490488280034016				Long-contact AP [0,1]	contact_ap_long_range	next_p4_e_sparse_l10_seed123	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A131	cb513	0.5432159523405765				Long-contact AP [0,1]	contact_ap_long_range	next_p4_e_sparse_l10_seed123	external	legacy	eval_cameo/ss_contact_joint_hegtc	94716.0
+B	A131	ts115	0.4735935801515102				Long-contact AP [0,1]	contact_ap_long_range	next_p4_e_sparse_l10_seed123	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A131	casp13_full	0.43632025644018013				Long-contact AP [0,1]	contact_ap_long_range	next_p4_e_sparse_l10_seed123	external	legacy	eval_cameo/ss_contact_joint_hegtc	19699.0
+B	A131	casp14_full	0.35096007511510047				Long-contact AP [0,1]	contact_ap_long_range	next_p4_e_sparse_l10_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	16477.0
+B	A131	casp15	0.44415630387851834				Long-contact AP [0,1]	contact_ap_long_range	next_p4_e_sparse_l10_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A131	casp16	0.4082653895765585				Long-contact AP [0,1]	contact_ap_long_range	next_p4_e_sparse_l10_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	5715.0
+B	A131	pdb_timesplit_nr25	0.44856562603692623				Long-contact AP [0,1]	contact_ap_long_range	next_p4_e_sparse_l10_seed123	external	main	eval_cameo/ss_contact_joint_hegtc	27275.0
+B	A134	internal_test					Long-contact AP [0,1]	contact_ap_long_range	stage1_ss_only_bilstm_gvp_crf	internal	internal	checkpoint_final_results	248935.0
+B	A134	cameo					Long-contact AP [0,1]	contact_ap_long_range	stage1_ss_only_bilstm_gvp_crf	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A134	cb513					Long-contact AP [0,1]	contact_ap_long_range	stage1_ss_only_bilstm_gvp_crf	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A134	ts115					Long-contact AP [0,1]	contact_ap_long_range	stage1_ss_only_bilstm_gvp_crf	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A134	casp13_full					Long-contact AP [0,1]	contact_ap_long_range	stage1_ss_only_bilstm_gvp_crf	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A134	casp14_full					Long-contact AP [0,1]	contact_ap_long_range	stage1_ss_only_bilstm_gvp_crf	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A134	casp15					Long-contact AP [0,1]	contact_ap_long_range	stage1_ss_only_bilstm_gvp_crf	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A134	casp16					Long-contact AP [0,1]	contact_ap_long_range	stage1_ss_only_bilstm_gvp_crf	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A134	pdb_timesplit_nr25					Long-contact AP [0,1]	contact_ap_long_range	stage1_ss_only_bilstm_gvp_crf	external	main	eval_cameo/ss_contact_joint_hegtc	49511.0
+B	A135	internal_test	0.6148254513081614				Long-contact AP [0,1]	contact_ap_long_range	stage2_joint_pair2d_feedback_lambda0.10	internal	internal	checkpoint_final_results	248935.0
+B	A135	cameo	0.5809846369999924				Long-contact AP [0,1]	contact_ap_long_range	stage2_joint_pair2d_feedback_lambda0.10	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A135	cb513	0.5680487748642112				Long-contact AP [0,1]	contact_ap_long_range	stage2_joint_pair2d_feedback_lambda0.10	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A135	ts115	0.5045567418270878				Long-contact AP [0,1]	contact_ap_long_range	stage2_joint_pair2d_feedback_lambda0.10	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A135	casp13_full	0.46328197399488297				Long-contact AP [0,1]	contact_ap_long_range	stage2_joint_pair2d_feedback_lambda0.10	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A135	casp14_full	0.3504695403994935				Long-contact AP [0,1]	contact_ap_long_range	stage2_joint_pair2d_feedback_lambda0.10	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A135	casp15	0.477793874513809				Long-contact AP [0,1]	contact_ap_long_range	stage2_joint_pair2d_feedback_lambda0.10	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A135	casp16	0.4355607182535783				Long-contact AP [0,1]	contact_ap_long_range	stage2_joint_pair2d_feedback_lambda0.10	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A135	pdb_timesplit_nr25	0.5574611627659052				Long-contact AP [0,1]	contact_ap_long_range	stage2_joint_pair2d_feedback_lambda0.10	external	main	eval_cameo/ss_contact_joint_hegtc	49511.0
+B	A136	internal_test	0.61291528061206				Long-contact AP [0,1]	contact_ap_long_range	stage3_dora_joint_pair2d_feedback_lambda0.05	internal	internal	checkpoint_final_results	248935.0
+B	A136	cameo	0.5723788868067069				Long-contact AP [0,1]	contact_ap_long_range	stage3_dora_joint_pair2d_feedback_lambda0.05	external	auxiliary	eval_cameo/ss_contact_joint_hegtc	140276.0
+B	A136	cb513	0.5568982629428006				Long-contact AP [0,1]	contact_ap_long_range	stage3_dora_joint_pair2d_feedback_lambda0.05	external	legacy	eval_cameo/ss_contact_joint_hegtc	97280.0
+B	A136	ts115	0.4928290637403372				Long-contact AP [0,1]	contact_ap_long_range	stage3_dora_joint_pair2d_feedback_lambda0.05	external	legacy	eval_cameo/ss_contact_joint_hegtc	19784.0
+B	A136	casp13_full	0.44672294957466474				Long-contact AP [0,1]	contact_ap_long_range	stage3_dora_joint_pair2d_feedback_lambda0.05	external	legacy	eval_cameo/ss_contact_joint_hegtc	22397.0
+B	A136	casp14_full	0.33977759121199624				Long-contact AP [0,1]	contact_ap_long_range	stage3_dora_joint_pair2d_feedback_lambda0.05	external	main	eval_cameo/ss_contact_joint_hegtc	19214.0
+B	A136	casp15	0.47137129753238766				Long-contact AP [0,1]	contact_ap_long_range	stage3_dora_joint_pair2d_feedback_lambda0.05	external	main	eval_cameo/ss_contact_joint_hegtc	10096.0
+B	A136	casp16	0.4217033359484381				Long-contact AP [0,1]	contact_ap_long_range	stage3_dora_joint_pair2d_feedback_lambda0.05	external	main	eval_cameo/ss_contact_joint_hegtc	6739.0
+B	A136	pdb_timesplit_nr25	0.5401593025376471				Long-contact AP [0,1]	contact_ap_long_range	stage3_dora_joint_pair2d_feedback_lambda0.05	external	main	eval_cameo/ss_contact_joint_hegtc	49511.0

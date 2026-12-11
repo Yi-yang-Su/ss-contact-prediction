@@ -1,0 +1,55 @@
+panel	endpoint_or_stratum	series	estimate	lower_display	upper_display	support	axis
+PDB / SS3 fixed-label macro-F1	E11 − D01	Seed 123	-0.0019493776811273862	-0.005142448686600294	0.001159904389164414	369	Mean paired difference (rhs minus lhs), 95% interval
+PDB / SS3 fixed-label macro-F1	E11 − D01	Seed 2024	-0.002684470742126859	-0.006373360606101755	0.0009026982110851142	369	Mean paired difference (rhs minus lhs), 95% interval
+PDB / SS3 fixed-label macro-F1	E11 − D01	Seed 3407	0.0013427173716024613	-0.0010105930920655845	0.0035115090437873304	369	Mean paired difference (rhs minus lhs), 95% interval
+PDB / SS3 fixed-label macro-F1	I02 − D01	Seed 123	-0.00043992073260217164	-0.002946703287087771	0.002117833696410835	369	Mean paired difference (rhs minus lhs), 95% interval
+PDB / SS3 fixed-label macro-F1	I02 − D01	Seed 2024	-0.0033922839652446913	-0.0070441947592227916	0.0001411740393919781	369	Mean paired difference (rhs minus lhs), 95% interval
+PDB / SS3 fixed-label macro-F1	I02 − D01	Seed 3407	0.0012129916048334742	-0.0011623836411181773	0.003405333989344093	369	Mean paired difference (rhs minus lhs), 95% interval
+PDB / SS3 fixed-label macro-F1	I02 − E11	Seed 123	0.001509456948525215	-0.001068626962554401	0.004340736850871338	369	Mean paired difference (rhs minus lhs), 95% interval
+PDB / SS3 fixed-label macro-F1	I02 − E11	Seed 2024	-0.0007078132231178319	-0.0019790676396385736	0.0006744304439817671	369	Mean paired difference (rhs minus lhs), 95% interval
+PDB / SS3 fixed-label macro-F1	I02 − E11	Seed 3407	-0.0001297257667689872	-0.000926600158978063	0.0007138682454433372	369	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / SS3 fixed-label macro-F1	E11 − D01	Seed 123	-0.0007872723364082648	-0.001860037682962082	0.00031788957098120483	2869	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / SS3 fixed-label macro-F1	E11 − D01	Seed 2024	-0.006377771120190146	-0.007595834274311334	-0.005195731819820629	2869	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / SS3 fixed-label macro-F1	E11 − D01	Seed 3407	5.65706198443623e-05	-0.0008403660116950982	0.0009353289554241184	2869	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / SS3 fixed-label macro-F1	I02 − D01	Seed 123	-0.0005949958265387496	-0.0015733707471883539	0.00041203490964299876	2869	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / SS3 fixed-label macro-F1	I02 − D01	Seed 2024	-0.00670802793344989	-0.007911818741654949	-0.005506211408937047	2869	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / SS3 fixed-label macro-F1	I02 − D01	Seed 3407	-0.00030561716229733627	-0.0012090321632879438	0.0005721364137797513	2869	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / SS3 fixed-label macro-F1	I02 − E11	Seed 123	0.00019227650986951522	-0.0007803262840718756	0.0011476750607863464	2869	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / SS3 fixed-label macro-F1	I02 − E11	Seed 2024	-0.0003302568132597431	-0.0008895364224772607	0.00021292385836602036	2869	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / SS3 fixed-label macro-F1	I02 − E11	Seed 3407	-0.0003621877821416986	-0.00072753696979584	-8.550035439760225e-06	2869	Mean paired difference (rhs minus lhs), 95% interval
+PDB / G-class F1	E11 − D01	Seed 123	0.004261761856528405	-0.008076174463097498	0.01728492676493618	322	Mean paired difference (rhs minus lhs), 95% interval
+PDB / G-class F1	E11 − D01	Seed 2024	0.0016127923164558074	-0.013747001007639677	0.01713384504721596	322	Mean paired difference (rhs minus lhs), 95% interval
+PDB / G-class F1	E11 − D01	Seed 3407	0.005474183387591595	-0.006810605949414184	0.01785025735306338	322	Mean paired difference (rhs minus lhs), 95% interval
+PDB / G-class F1	I02 − D01	Seed 123	0.0014322496826390165	-0.009080152043539671	0.011860984061596603	322	Mean paired difference (rhs minus lhs), 95% interval
+PDB / G-class F1	I02 − D01	Seed 2024	0.004197908939015312	-0.010183046602860431	0.01969649954934716	322	Mean paired difference (rhs minus lhs), 95% interval
+PDB / G-class F1	I02 − D01	Seed 3407	0.006213985788855082	-0.006920866883709367	0.02011511632009678	322	Mean paired difference (rhs minus lhs), 95% interval
+PDB / G-class F1	I02 − E11	Seed 123	-0.0028295121738893887	-0.013527427308486908	0.00764640110519516	322	Mean paired difference (rhs minus lhs), 95% interval
+PDB / G-class F1	I02 − E11	Seed 2024	0.002585116622559503	-0.002253227402572348	0.007663823593353456	322	Mean paired difference (rhs minus lhs), 95% interval
+PDB / G-class F1	I02 − E11	Seed 3407	0.0007398024012634875	-0.004514521799847065	0.006646260153438815	322	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / G-class F1	E11 − D01	Seed 123	0.0007589955833330654	-0.0037725335316025036	0.005206250982595088	2274	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / G-class F1	E11 − D01	Seed 2024	-0.0011755761028357278	-0.007632604644948092	0.0054535114770443895	2274	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / G-class F1	E11 − D01	Seed 3407	-0.0016557703633738614	-0.006141745454827259	0.0027182025690815573	2274	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / G-class F1	I02 − D01	Seed 123	0.0035966063935793553	-0.0008430378016096394	0.008127956577901017	2274	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / G-class F1	I02 − D01	Seed 2024	0.0001393928204113024	-0.006250084058657288	0.006457595972049118	2274	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / G-class F1	I02 − D01	Seed 3407	-0.00111499471605049	-0.005415555929979393	0.003373575980787653	2274	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / G-class F1	I02 − E11	Seed 123	0.0028376108102462906	-0.0011701529838625744	0.006981841769279119	2274	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / G-class F1	I02 − E11	Seed 2024	0.0013149689232470308	-0.001095537105699804	0.003719135307262944	2274	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / G-class F1	I02 − E11	Seed 3407	0.0005407756473233714	-0.001517511372338176	0.00257440186941344	2274	Mean paired difference (rhs minus lhs), 95% interval
+PDB / Short-range contact AP	I02 − E11	Seed 123	-0.016501617790893177	-0.02214226745622267	-0.010500102966586424	369	Mean paired difference (rhs minus lhs), 95% interval
+PDB / Short-range contact AP	I02 − E11	Seed 2024	-0.01948807335376879	-0.025210110466329507	-0.013813554920308327	369	Mean paired difference (rhs minus lhs), 95% interval
+PDB / Short-range contact AP	I02 − E11	Seed 3407	-0.02960541265534417	-0.035749373876787095	-0.02320370179293281	369	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / Short-range contact AP	I02 − E11	Seed 123	-0.021822972289243805	-0.02456844152129334	-0.019211084753875955	2869	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / Short-range contact AP	I02 − E11	Seed 2024	-0.022385169514323372	-0.025176234003392257	-0.019630450332131774	2869	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / Short-range contact AP	I02 − E11	Seed 3407	-0.034131554222510144	-0.03691820780548084	-0.03127497440214987	2869	Mean paired difference (rhs minus lhs), 95% interval
+PDB / Medium-range contact AP	I02 − E11	Seed 123	-0.008344647944542727	-0.016165373047654915	-0.000307070291902115	369	Mean paired difference (rhs minus lhs), 95% interval
+PDB / Medium-range contact AP	I02 − E11	Seed 2024	0.005585896238103506	-0.003989635151707879	0.014906508591820234	369	Mean paired difference (rhs minus lhs), 95% interval
+PDB / Medium-range contact AP	I02 − E11	Seed 3407	-0.015905336518761696	-0.024631870715818606	-0.0069155098915314375	369	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / Medium-range contact AP	I02 − E11	Seed 123	-0.0008838319799444687	-0.0038645956680176605	0.002204707151735187	2869	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / Medium-range contact AP	I02 − E11	Seed 2024	0.008924604162747625	0.0055210423822616705	0.012388839296850761	2869	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / Medium-range contact AP	I02 − E11	Seed 3407	-0.007013451149716899	-0.010268266038869557	-0.003741026771097126	2869	Mean paired difference (rhs minus lhs), 95% interval
+PDB / Long-range contact AP	I02 − E11	Seed 123	0.03761219593751323	0.028819690335004484	0.04682610272441081	369	Mean paired difference (rhs minus lhs), 95% interval
+PDB / Long-range contact AP	I02 − E11	Seed 2024	0.0739852664493053	0.0632870042160651	0.08462640465999115	369	Mean paired difference (rhs minus lhs), 95% interval
+PDB / Long-range contact AP	I02 − E11	Seed 3407	0.06915181603778314	0.05713142039114869	0.0815960904551966	369	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / Long-range contact AP	I02 − E11	Seed 123	0.03735371781642414	0.034091336641542964	0.040768934460019605	2869	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / Long-range contact AP	I02 − E11	Seed 2024	0.06913508417352165	0.06491891635264707	0.07338611528006662	2869	Mean paired difference (rhs minus lhs), 95% interval
+CAMEO / Long-range contact AP	I02 − E11	Seed 3407	0.0712726248798712	0.0669450587941893	0.07569307075235568	2869	Mean paired difference (rhs minus lhs), 95% interval

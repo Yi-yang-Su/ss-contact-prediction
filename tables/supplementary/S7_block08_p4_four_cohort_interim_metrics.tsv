@@ -1,0 +1,639 @@
+source_row	data_status	statistic	seed	dataset	scope	metric	value	n_finite_left_or_arm	n_finite_reference
+2	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	macro_f1	0.6811151345366009	1	
+3	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	macro_f1_3class	0.8290925507993675	1	
+4	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	ss5_G_f1	0.4245439469320067	1	
+5	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	ss5_T_f1	0.6153846153846153	1	
+6	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	ss5_C_f1	0.6265571163530348	1	
+7	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	information_index	0.4749001257236117	1	
+8	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	qseg	0.7835281299524565	1	
+9	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	contact_ap_short_range		0	
+10	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	contact_ap_medium_range		0	
+11	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	contact_ap_long_range		0	
+12	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	contact_short_p_at_l		0	
+13	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	contact_short_p_at_l2		0	
+14	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	contact_short_p_at_l5		0	
+15	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	contact_short_p_at_l10		0	
+16	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	contact_medium_p_at_l		0	
+17	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	contact_medium_p_at_l2		0	
+18	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	contact_medium_p_at_l5		0	
+19	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	contact_medium_p_at_l10		0	
+20	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	contact_long_p_at_l		0	
+21	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	contact_long_p_at_l2		0	
+22	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	contact_long_p_at_l5		0	
+23	source_record	cohort_value	123	casp15	A_ss_only_reused_P1_D01	contact_long_p_at_l10		0	
+24	source_record	cohort_value	123	casp15	B_no_feedback	macro_f1	0.6755037659189639	1	
+25	source_record	cohort_value	123	casp15	B_no_feedback	macro_f1_3class	0.828241378287248	1	
+26	source_record	cohort_value	123	casp15	B_no_feedback	ss5_G_f1	0.39076923076923076	1	
+27	source_record	cohort_value	123	casp15	B_no_feedback	ss5_T_f1	0.6164043082021541	1	
+28	source_record	cohort_value	123	casp15	B_no_feedback	ss5_C_f1	0.6339053562142485	1	
+29	source_record	cohort_value	123	casp15	B_no_feedback	information_index	0.4714385043837148	1	
+30	source_record	cohort_value	123	casp15	B_no_feedback	qseg	0.7822900158478605	1	
+31	source_record	cohort_value	123	casp15	B_no_feedback	contact_ap_short_range	0.6471924969524704	1	
+32	source_record	cohort_value	123	casp15	B_no_feedback	contact_ap_medium_range	0.528381041560412	1	
+33	source_record	cohort_value	123	casp15	B_no_feedback	contact_ap_long_range	0.44000755602602215	1	
+34	source_record	cohort_value	123	casp15	B_no_feedback	contact_short_p_at_l	0.20983574957483345	1	
+35	source_record	cohort_value	123	casp15	B_no_feedback	contact_short_p_at_l2	0.35996224325564175	1	
+36	source_record	cohort_value	123	casp15	B_no_feedback	contact_short_p_at_l5	0.601186904642317	1	
+37	source_record	cohort_value	123	casp15	B_no_feedback	contact_short_p_at_l10	0.7132274823056327	1	
+38	source_record	cohort_value	123	casp15	B_no_feedback	contact_medium_p_at_l	0.2013961849320266	1	
+39	source_record	cohort_value	123	casp15	B_no_feedback	contact_medium_p_at_l2	0.34231697318868504	1	
+40	source_record	cohort_value	123	casp15	B_no_feedback	contact_medium_p_at_l5	0.5176902221722736	1	
+41	source_record	cohort_value	123	casp15	B_no_feedback	contact_medium_p_at_l10	0.5805754888388845	1	
+42	source_record	cohort_value	123	casp15	B_no_feedback	contact_long_p_at_l	0.41367956239523157	1	
+43	source_record	cohort_value	123	casp15	B_no_feedback	contact_long_p_at_l2	0.5307818211822046	1	
+44	source_record	cohort_value	123	casp15	B_no_feedback	contact_long_p_at_l5	0.6090935748898321	1	
+45	source_record	cohort_value	123	casp15	B_no_feedback	contact_long_p_at_l10	0.6501205552783277	1	
+46	source_record	cohort_value	123	casp15	C_pcgrad	macro_f1	0.6727684933141957	1	
+47	source_record	cohort_value	123	casp15	C_pcgrad	macro_f1_3class	0.8267902716855885	1	
+48	source_record	cohort_value	123	casp15	C_pcgrad	ss5_G_f1	0.3751846381093058	1	
+49	source_record	cohort_value	123	casp15	C_pcgrad	ss5_T_f1	0.616022099447514	1	
+50	source_record	cohort_value	123	casp15	C_pcgrad	ss5_C_f1	0.6327860307531925	1	
+51	source_record	cohort_value	123	casp15	C_pcgrad	information_index	0.4701247468698595	1	
+52	source_record	cohort_value	123	casp15	C_pcgrad	qseg	0.780952852614897	1	
+53	source_record	cohort_value	123	casp15	C_pcgrad	contact_ap_short_range	0.6439032836964099	1	
+54	source_record	cohort_value	123	casp15	C_pcgrad	contact_ap_medium_range	0.5284919119626765	1	
+55	source_record	cohort_value	123	casp15	C_pcgrad	contact_ap_long_range	0.44451967538994963	1	
+56	source_record	cohort_value	123	casp15	C_pcgrad	contact_short_p_at_l	0.21032024063169957	1	
+57	source_record	cohort_value	123	casp15	C_pcgrad	contact_short_p_at_l2	0.35845271605584356	1	
+58	source_record	cohort_value	123	casp15	C_pcgrad	contact_short_p_at_l5	0.6016806900501251	1	
+59	source_record	cohort_value	123	casp15	C_pcgrad	contact_short_p_at_l10	0.6941231903930505	1	
+60	source_record	cohort_value	123	casp15	C_pcgrad	contact_medium_p_at_l	0.2028942944068048	1	
+61	source_record	cohort_value	123	casp15	C_pcgrad	contact_medium_p_at_l2	0.3434890881387724	1	
+62	source_record	cohort_value	123	casp15	C_pcgrad	contact_medium_p_at_l5	0.5131057184189558	1	
+63	source_record	cohort_value	123	casp15	C_pcgrad	contact_medium_p_at_l10	0.5744739096197817	1	
+64	source_record	cohort_value	123	casp15	C_pcgrad	contact_long_p_at_l	0.40931681881969173	1	
+65	source_record	cohort_value	123	casp15	C_pcgrad	contact_long_p_at_l2	0.5232696310099628	1	
+66	source_record	cohort_value	123	casp15	C_pcgrad	contact_long_p_at_l5	0.6054481072144375	1	
+67	source_record	cohort_value	123	casp15	C_pcgrad	contact_long_p_at_l10	0.6489053132633368	1	
+68	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	macro_f1	0.6801354592439031	1	
+69	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	macro_f1_3class	0.8282710593300213	1	
+70	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	ss5_G_f1	0.4199066874027994	1	
+71	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	ss5_T_f1	0.611994421199442	1	
+72	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	ss5_C_f1	0.6295424836601308	1	
+73	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	information_index	0.4706988227748384	1	
+74	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	qseg	0.7823643026941363	1	
+75	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	contact_ap_short_range	0.6568325539273245	1	
+76	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	contact_ap_medium_range	0.5312429995194463	1	
+77	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	contact_ap_long_range	0.46435217459434097	1	
+78	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	contact_short_p_at_l	0.20862992451422743	1	
+79	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	contact_short_p_at_l2	0.3611539149449931	1	
+80	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	contact_short_p_at_l5	0.6071704604559475	1	
+81	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	contact_short_p_at_l10	0.708404251601961	1	
+82	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	contact_medium_p_at_l	0.2039929566697942	1	
+83	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	contact_medium_p_at_l2	0.344942886609998	1	
+84	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	contact_medium_p_at_l5	0.5131942211753793	1	
+85	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	contact_medium_p_at_l10	0.5942572770847214	1	
+86	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	contact_long_p_at_l	0.42571220049220654	1	
+87	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	contact_long_p_at_l2	0.5392553087944786	1	
+88	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	contact_long_p_at_l5	0.6234582762337393	1	
+89	source_record	cohort_value	123	casp15	D_teacher_KL_reused_P1_E11	contact_long_p_at_l10	0.6666951933668719	1	
+90	source_record	cohort_value	123	casp15	E_sparse_feedback	macro_f1	0.6769666125147527	1	
+91	source_record	cohort_value	123	casp15	E_sparse_feedback	macro_f1_3class	0.8236962885436685	1	
+92	source_record	cohort_value	123	casp15	E_sparse_feedback	ss5_G_f1	0.39210155148095915	1	
+93	source_record	cohort_value	123	casp15	E_sparse_feedback	ss5_T_f1	0.615427927927928	1	
+94	source_record	cohort_value	123	casp15	E_sparse_feedback	ss5_C_f1	0.6310272536687631	1	
+95	source_record	cohort_value	123	casp15	E_sparse_feedback	information_index	0.4669089295989724	1	
+96	source_record	cohort_value	123	casp15	E_sparse_feedback	qseg	0.779169968304279	1	
+97	source_record	cohort_value	123	casp15	E_sparse_feedback	contact_ap_short_range	0.6466387100766134	1	
+98	source_record	cohort_value	123	casp15	E_sparse_feedback	contact_ap_medium_range	0.5221696258370987	1	
+99	source_record	cohort_value	123	casp15	E_sparse_feedback	contact_ap_long_range	0.4441944308255194	1	
+100	source_record	cohort_value	123	casp15	E_sparse_feedback	contact_short_p_at_l	0.209475923784905	1	
+101	source_record	cohort_value	123	casp15	E_sparse_feedback	contact_short_p_at_l2	0.35841704549060927	1	
+102	source_record	cohort_value	123	casp15	E_sparse_feedback	contact_short_p_at_l5	0.6008175985680686	1	
+103	source_record	cohort_value	123	casp15	E_sparse_feedback	contact_short_p_at_l10	0.6990415291653739	1	
+104	source_record	cohort_value	123	casp15	E_sparse_feedback	contact_medium_p_at_l	0.20348095197437538	1	
+105	source_record	cohort_value	123	casp15	E_sparse_feedback	contact_medium_p_at_l2	0.34307266422029997	1	
+106	source_record	cohort_value	123	casp15	E_sparse_feedback	contact_medium_p_at_l5	0.5099033556464646	1	
+107	source_record	cohort_value	123	casp15	E_sparse_feedback	contact_medium_p_at_l10	0.5853403002851539	1	
+108	source_record	cohort_value	123	casp15	E_sparse_feedback	contact_long_p_at_l	0.40617074895029265	1	
+109	source_record	cohort_value	123	casp15	E_sparse_feedback	contact_long_p_at_l2	0.5094006281966964	1	
+110	source_record	cohort_value	123	casp15	E_sparse_feedback	contact_long_p_at_l5	0.6093871083524492	1	
+111	source_record	cohort_value	123	casp15	E_sparse_feedback	contact_long_p_at_l10	0.6468867996500598	1	
+112	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	macro_f1	0.7032815192809064	1	
+113	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	macro_f1_3class	0.8427077471121358	1	
+114	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	ss5_G_f1	0.44305555555555554	1	
+115	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	ss5_T_f1	0.6586882188374261	1	
+116	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	ss5_C_f1	0.6609869440141625	1	
+117	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	information_index	0.48015779126543634	1	
+118	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	qseg	0.7874924181156491	1	
+119	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	contact_ap_short_range		0	
+120	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	contact_ap_medium_range		0	
+121	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	contact_ap_long_range		0	
+122	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	contact_short_p_at_l		0	
+123	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	contact_short_p_at_l2		0	
+124	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	contact_short_p_at_l5		0	
+125	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	contact_short_p_at_l10		0	
+126	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	contact_medium_p_at_l		0	
+127	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	contact_medium_p_at_l2		0	
+128	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	contact_medium_p_at_l5		0	
+129	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	contact_medium_p_at_l10		0	
+130	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	contact_long_p_at_l		0	
+131	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	contact_long_p_at_l2		0	
+132	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	contact_long_p_at_l5		0	
+133	source_record	cohort_value	123	ts115	A_ss_only_reused_P1_D01	contact_long_p_at_l10		0	
+134	source_record	cohort_value	123	ts115	B_no_feedback	macro_f1	0.7083121714694336	1	
+135	source_record	cohort_value	123	ts115	B_no_feedback	macro_f1_3class	0.8461523203494461	1	
+136	source_record	cohort_value	123	ts115	B_no_feedback	ss5_G_f1	0.4552845528455285	1	
+137	source_record	cohort_value	123	ts115	B_no_feedback	ss5_T_f1	0.6627292508548337	1	
+138	source_record	cohort_value	123	ts115	B_no_feedback	ss5_C_f1	0.6648375768217735	1	
+139	source_record	cohort_value	123	ts115	B_no_feedback	information_index	0.4830374783573176	1	
+140	source_record	cohort_value	123	ts115	B_no_feedback	qseg	0.7891477961989486	1	
+141	source_record	cohort_value	123	ts115	B_no_feedback	contact_ap_short_range	0.6912609358361469	1	
+142	source_record	cohort_value	123	ts115	B_no_feedback	contact_ap_medium_range	0.6299038808640203	1	
+143	source_record	cohort_value	123	ts115	B_no_feedback	contact_ap_long_range	0.4812263894261764	1	
+144	source_record	cohort_value	123	ts115	B_no_feedback	contact_short_p_at_l	0.20553067017619203	1	
+145	source_record	cohort_value	123	ts115	B_no_feedback	contact_short_p_at_l2	0.370478995485095	1	
+146	source_record	cohort_value	123	ts115	B_no_feedback	contact_short_p_at_l5	0.6285895234564456	1	
+147	source_record	cohort_value	123	ts115	B_no_feedback	contact_short_p_at_l10	0.7540980931825754	1	
+148	source_record	cohort_value	123	ts115	B_no_feedback	contact_medium_p_at_l	0.24478060929331838	1	
+149	source_record	cohort_value	123	ts115	B_no_feedback	contact_medium_p_at_l2	0.40526562334015603	1	
+150	source_record	cohort_value	123	ts115	B_no_feedback	contact_medium_p_at_l5	0.6049568372347006	1	
+151	source_record	cohort_value	123	ts115	B_no_feedback	contact_medium_p_at_l10	0.7057936199736304	1	
+152	source_record	cohort_value	123	ts115	B_no_feedback	contact_long_p_at_l	0.4459060103768801	1	
+153	source_record	cohort_value	123	ts115	B_no_feedback	contact_long_p_at_l2	0.5679977464705434	1	
+154	source_record	cohort_value	123	ts115	B_no_feedback	contact_long_p_at_l5	0.6850527154690609	1	
+155	source_record	cohort_value	123	ts115	B_no_feedback	contact_long_p_at_l10	0.731062597072706	1	
+156	source_record	cohort_value	123	ts115	C_pcgrad	macro_f1	0.7095613591281095	1	
+157	source_record	cohort_value	123	ts115	C_pcgrad	macro_f1_3class	0.8455033654442142	1	
+158	source_record	cohort_value	123	ts115	C_pcgrad	ss5_G_f1	0.45827814569536424	1	
+159	source_record	cohort_value	123	ts115	C_pcgrad	ss5_T_f1	0.662293033427054	1	
+160	source_record	cohort_value	123	ts115	C_pcgrad	ss5_C_f1	0.6668858927984216	1	
+161	source_record	cohort_value	123	ts115	C_pcgrad	information_index	0.4838543023866091	1	
+162	source_record	cohort_value	123	ts115	C_pcgrad	qseg	0.7894637080469066	1	
+163	source_record	cohort_value	123	ts115	C_pcgrad	contact_ap_short_range	0.6842156680988448	1	
+164	source_record	cohort_value	123	ts115	C_pcgrad	contact_ap_medium_range	0.6276533193123772	1	
+165	source_record	cohort_value	123	ts115	C_pcgrad	contact_ap_long_range	0.47140144311438337	1	
+166	source_record	cohort_value	123	ts115	C_pcgrad	contact_short_p_at_l	0.20680361638617953	1	
+167	source_record	cohort_value	123	ts115	C_pcgrad	contact_short_p_at_l2	0.3712051121926889	1	
+168	source_record	cohort_value	123	ts115	C_pcgrad	contact_short_p_at_l5	0.6264619808644056	1	
+169	source_record	cohort_value	123	ts115	C_pcgrad	contact_short_p_at_l10	0.7474716182162122	1	
+170	source_record	cohort_value	123	ts115	C_pcgrad	contact_medium_p_at_l	0.24459918252215151	1	
+171	source_record	cohort_value	123	ts115	C_pcgrad	contact_medium_p_at_l2	0.4053384238263456	1	
+172	source_record	cohort_value	123	ts115	C_pcgrad	contact_medium_p_at_l5	0.606322429710772	1	
+173	source_record	cohort_value	123	ts115	C_pcgrad	contact_medium_p_at_l10	0.7007991096413717	1	
+174	source_record	cohort_value	123	ts115	C_pcgrad	contact_long_p_at_l	0.4410656828024402	1	
+175	source_record	cohort_value	123	ts115	C_pcgrad	contact_long_p_at_l2	0.5628446270882084	1	
+176	source_record	cohort_value	123	ts115	C_pcgrad	contact_long_p_at_l5	0.6730352929089127	1	
+177	source_record	cohort_value	123	ts115	C_pcgrad	contact_long_p_at_l10	0.7184922842808613	1	
+178	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	macro_f1	0.7088470449111142	1	
+179	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	macro_f1_3class	0.8463449972027338	1	
+180	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	ss5_G_f1	0.4464751958224543	1	
+181	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	ss5_T_f1	0.6659374999999998	1	
+182	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	ss5_C_f1	0.6657164784563095	1	
+183	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	information_index	0.48583169936793885	1	
+184	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	qseg	0.7899565305297209	1	
+185	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	contact_ap_short_range	0.6867180484839697	1	
+186	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	contact_ap_medium_range	0.635777824310657	1	
+187	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	contact_ap_long_range	0.49334347071473544	1	
+188	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	contact_short_p_at_l	0.20676650597554883	1	
+189	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	contact_short_p_at_l2	0.37124016901432744	1	
+190	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	contact_short_p_at_l5	0.6256611041452099	1	
+191	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	contact_short_p_at_l10	0.7466680122221389	1	
+192	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	contact_medium_p_at_l	0.24526147894197847	1	
+193	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	contact_medium_p_at_l2	0.4093986420278869	1	
+194	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	contact_medium_p_at_l5	0.6180153752608997	1	
+195	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	contact_medium_p_at_l10	0.721347222513542	1	
+196	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	contact_long_p_at_l	0.45478032370347804	1	
+197	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	contact_long_p_at_l2	0.5823339717235507	1	
+198	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	contact_long_p_at_l5	0.6938569508720098	1	
+199	source_record	cohort_value	123	ts115	D_teacher_KL_reused_P1_E11	contact_long_p_at_l10	0.7432216482191552	1	
+200	source_record	cohort_value	123	ts115	E_sparse_feedback	macro_f1	0.7053377143642833	1	
+201	source_record	cohort_value	123	ts115	E_sparse_feedback	macro_f1_3class	0.8416071501571888	1	
+202	source_record	cohort_value	123	ts115	E_sparse_feedback	ss5_G_f1	0.45738045738045735	1	
+203	source_record	cohort_value	123	ts115	E_sparse_feedback	ss5_T_f1	0.6612576064908723	1	
+204	source_record	cohort_value	123	ts115	E_sparse_feedback	ss5_C_f1	0.6547513321492007	1	
+205	source_record	cohort_value	123	ts115	E_sparse_feedback	information_index	0.47658156263223395	1	
+206	source_record	cohort_value	123	ts115	E_sparse_feedback	qseg	0.7854832187626365	1	
+207	source_record	cohort_value	123	ts115	E_sparse_feedback	contact_ap_short_range	0.682769653433423	1	
+208	source_record	cohort_value	123	ts115	E_sparse_feedback	contact_ap_medium_range	0.6199498909115406	1	
+209	source_record	cohort_value	123	ts115	E_sparse_feedback	contact_ap_long_range	0.47340501574773036	1	
+210	source_record	cohort_value	123	ts115	E_sparse_feedback	contact_short_p_at_l	0.20570583911839782	1	
+211	source_record	cohort_value	123	ts115	E_sparse_feedback	contact_short_p_at_l2	0.3709140628031114	1	
+212	source_record	cohort_value	123	ts115	E_sparse_feedback	contact_short_p_at_l5	0.6252092024447714	1	
+213	source_record	cohort_value	123	ts115	E_sparse_feedback	contact_short_p_at_l10	0.7523122482546946	1	
+214	source_record	cohort_value	123	ts115	E_sparse_feedback	contact_medium_p_at_l	0.24432231776598023	1	
+215	source_record	cohort_value	123	ts115	E_sparse_feedback	contact_medium_p_at_l2	0.40900341439537885	1	
+216	source_record	cohort_value	123	ts115	E_sparse_feedback	contact_medium_p_at_l5	0.6073792863909792	1	
+217	source_record	cohort_value	123	ts115	E_sparse_feedback	contact_medium_p_at_l10	0.7047417157488626	1	
+218	source_record	cohort_value	123	ts115	E_sparse_feedback	contact_long_p_at_l	0.44072934274175546	1	
+219	source_record	cohort_value	123	ts115	E_sparse_feedback	contact_long_p_at_l2	0.5653415565185885	1	
+220	source_record	cohort_value	123	ts115	E_sparse_feedback	contact_long_p_at_l5	0.6692789720553087	1	
+221	source_record	cohort_value	123	ts115	E_sparse_feedback	contact_long_p_at_l10	0.729134711641364	1	
+222	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	macro_f1	0.6932544937013609	1	
+223	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	macro_f1_3class	0.8358679252653739	1	
+224	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	ss5_G_f1	0.47358121330724073	1	
+225	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	ss5_T_f1	0.6146478873239437	1	
+226	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	ss5_C_f1	0.6389316897791474	1	
+227	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	information_index	0.48242982284479313	1	
+228	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	qseg	0.7889015451664025	1	
+229	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	contact_ap_short_range		0	
+230	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	contact_ap_medium_range		0	
+231	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	contact_ap_long_range		0	
+232	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	contact_short_p_at_l		0	
+233	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	contact_short_p_at_l2		0	
+234	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	contact_short_p_at_l5		0	
+235	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	contact_short_p_at_l10		0	
+236	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	contact_medium_p_at_l		0	
+237	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	contact_medium_p_at_l2		0	
+238	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	contact_medium_p_at_l5		0	
+239	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	contact_medium_p_at_l10		0	
+240	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	contact_long_p_at_l		0	
+241	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	contact_long_p_at_l2		0	
+242	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	contact_long_p_at_l5		0	
+243	source_record	cohort_value	2024	casp15	A_ss_only_reused_P1_D01	contact_long_p_at_l10		0	
+244	source_record	cohort_value	2024	casp15	B_no_feedback	macro_f1	0.675562582970884	1	
+245	source_record	cohort_value	2024	casp15	B_no_feedback	macro_f1_3class	0.825084226759552	1	
+246	source_record	cohort_value	2024	casp15	B_no_feedback	ss5_G_f1	0.37634408602150543	1	
+247	source_record	cohort_value	2024	casp15	B_no_feedback	ss5_T_f1	0.6035027275337352	1	
+248	source_record	cohort_value	2024	casp15	B_no_feedback	ss5_C_f1	0.6286161063330726	1	
+249	source_record	cohort_value	2024	casp15	B_no_feedback	information_index	0.4731339779753794	1	
+250	source_record	cohort_value	2024	casp15	B_no_feedback	qseg	0.7763718304278923	1	
+251	source_record	cohort_value	2024	casp15	B_no_feedback	contact_ap_short_range	0.6392086020694874	1	
+252	source_record	cohort_value	2024	casp15	B_no_feedback	contact_ap_medium_range	0.5220932539717063	1	
+253	source_record	cohort_value	2024	casp15	B_no_feedback	contact_ap_long_range	0.4207745496480509	1	
+254	source_record	cohort_value	2024	casp15	B_no_feedback	contact_short_p_at_l	0.20809628570245373	1	
+255	source_record	cohort_value	2024	casp15	B_no_feedback	contact_short_p_at_l2	0.35517884120345117	1	
+256	source_record	cohort_value	2024	casp15	B_no_feedback	contact_short_p_at_l5	0.5998516859279739	1	
+257	source_record	cohort_value	2024	casp15	B_no_feedback	contact_short_p_at_l10	0.698072017563714	1	
+258	source_record	cohort_value	2024	casp15	B_no_feedback	contact_medium_p_at_l	0.20357934987793366	1	
+259	source_record	cohort_value	2024	casp15	B_no_feedback	contact_medium_p_at_l2	0.34127404228266744	1	
+260	source_record	cohort_value	2024	casp15	B_no_feedback	contact_medium_p_at_l5	0.5038762520998716	1	
+261	source_record	cohort_value	2024	casp15	B_no_feedback	contact_medium_p_at_l10	0.5807114723655913	1	
+262	source_record	cohort_value	2024	casp15	B_no_feedback	contact_long_p_at_l	0.39999005681731636	1	
+263	source_record	cohort_value	2024	casp15	B_no_feedback	contact_long_p_at_l2	0.5116770237270328	1	
+264	source_record	cohort_value	2024	casp15	B_no_feedback	contact_long_p_at_l5	0.5915506463911798	1	
+265	source_record	cohort_value	2024	casp15	B_no_feedback	contact_long_p_at_l10	0.6296104887293444	1	
+266	source_record	cohort_value	2024	casp15	C_pcgrad	macro_f1	0.6759169763959395	1	
+267	source_record	cohort_value	2024	casp15	C_pcgrad	macro_f1_3class	0.8242996799277899	1	
+268	source_record	cohort_value	2024	casp15	C_pcgrad	ss5_G_f1	0.37634408602150543	1	
+269	source_record	cohort_value	2024	casp15	C_pcgrad	ss5_T_f1	0.6053087132140798	1	
+270	source_record	cohort_value	2024	casp15	C_pcgrad	ss5_C_f1	0.6287051482059283	1	
+271	source_record	cohort_value	2024	casp15	C_pcgrad	information_index	0.47329165602129764	1	
+272	source_record	cohort_value	2024	casp15	C_pcgrad	qseg	0.7766194532488114	1	
+273	source_record	cohort_value	2024	casp15	C_pcgrad	contact_ap_short_range	0.6444580549412742	1	
+274	source_record	cohort_value	2024	casp15	C_pcgrad	contact_ap_medium_range	0.5250499832663047	1	
+275	source_record	cohort_value	2024	casp15	C_pcgrad	contact_ap_long_range	0.4319317872950759	1	
+276	source_record	cohort_value	2024	casp15	C_pcgrad	contact_short_p_at_l	0.2061090642793311	1	
+277	source_record	cohort_value	2024	casp15	C_pcgrad	contact_short_p_at_l2	0.35815804310970834	1	
+278	source_record	cohort_value	2024	casp15	C_pcgrad	contact_short_p_at_l5	0.6052138500743443	1	
+279	source_record	cohort_value	2024	casp15	C_pcgrad	contact_short_p_at_l10	0.6966060875190629	1	
+280	source_record	cohort_value	2024	casp15	C_pcgrad	contact_medium_p_at_l	0.2030903994002276	1	
+281	source_record	cohort_value	2024	casp15	C_pcgrad	contact_medium_p_at_l2	0.3423458793304033	1	
+282	source_record	cohort_value	2024	casp15	C_pcgrad	contact_medium_p_at_l5	0.5088030702951881	1	
+283	source_record	cohort_value	2024	casp15	C_pcgrad	contact_medium_p_at_l10	0.5710326337152057	1	
+284	source_record	cohort_value	2024	casp15	C_pcgrad	contact_long_p_at_l	0.3996010570786893	1	
+285	source_record	cohort_value	2024	casp15	C_pcgrad	contact_long_p_at_l2	0.5054745774509178	1	
+286	source_record	cohort_value	2024	casp15	C_pcgrad	contact_long_p_at_l5	0.5981340025448136	1	
+287	source_record	cohort_value	2024	casp15	C_pcgrad	contact_long_p_at_l10	0.628876928322845	1	
+288	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	macro_f1	0.6732446633678307	1	
+289	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	macro_f1_3class	0.8280520485657015	1	
+290	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	ss5_G_f1	0.3726884779516358	1	
+291	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	ss5_T_f1	0.6058873963989712	1	
+292	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	ss5_C_f1	0.6247718383311603	1	
+293	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	information_index	0.4751896985693444	1	
+294	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	qseg	0.7779070919175911	1	
+295	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	contact_ap_short_range	0.6299622299171689	1	
+296	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	contact_ap_medium_range	0.5247389349310997	1	
+297	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	contact_ap_long_range	0.44066616338648423	1	
+298	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	contact_short_p_at_l	0.20549685917794705	1	
+299	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	contact_short_p_at_l2	0.35440093237492776	1	
+300	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	contact_short_p_at_l5	0.6034592676493856	1	
+301	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	contact_short_p_at_l10	0.6963554034630458	1	
+302	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	contact_medium_p_at_l	0.20436576834569375	1	
+303	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	contact_medium_p_at_l2	0.3502095942488975	1	
+304	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	contact_medium_p_at_l5	0.528168092129959	1	
+305	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	contact_medium_p_at_l10	0.6007186517119407	1	
+306	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	contact_long_p_at_l	0.4068098371951944	1	
+307	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	contact_long_p_at_l2	0.5199363090925746	1	
+308	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	contact_long_p_at_l5	0.6096250992268324	1	
+309	source_record	cohort_value	2024	casp15	D_teacher_KL_reused_P1_E11	contact_long_p_at_l10	0.6480523778332604	1	
+310	source_record	cohort_value	2024	casp15	E_sparse_feedback	macro_f1	0.6718196767661901	1	
+311	source_record	cohort_value	2024	casp15	E_sparse_feedback	macro_f1_3class	0.82516910715557	1	
+312	source_record	cohort_value	2024	casp15	E_sparse_feedback	ss5_G_f1	0.36541143654114366	1	
+313	source_record	cohort_value	2024	casp15	E_sparse_feedback	ss5_T_f1	0.6062339147841006	1	
+314	source_record	cohort_value	2024	casp15	E_sparse_feedback	ss5_C_f1	0.6265311441230129	1	
+315	source_record	cohort_value	2024	casp15	E_sparse_feedback	information_index	0.47155437524052574	1	
+316	source_record	cohort_value	2024	casp15	E_sparse_feedback	qseg	0.7755546751188589	1	
+317	source_record	cohort_value	2024	casp15	E_sparse_feedback	contact_ap_short_range	0.641527432159842	1	
+318	source_record	cohort_value	2024	casp15	E_sparse_feedback	contact_ap_medium_range	0.5167333374597328	1	
+319	source_record	cohort_value	2024	casp15	E_sparse_feedback	contact_ap_long_range	0.43378083976291987	1	
+320	source_record	cohort_value	2024	casp15	E_sparse_feedback	contact_short_p_at_l	0.2081817443586058	1	
+321	source_record	cohort_value	2024	casp15	E_sparse_feedback	contact_short_p_at_l2	0.3572262285484208	1	
+322	source_record	cohort_value	2024	casp15	E_sparse_feedback	contact_short_p_at_l5	0.6036231769455804	1	
+323	source_record	cohort_value	2024	casp15	E_sparse_feedback	contact_short_p_at_l10	0.7001295753651195	1	
+324	source_record	cohort_value	2024	casp15	E_sparse_feedback	contact_medium_p_at_l	0.204073802774979	1	
+325	source_record	cohort_value	2024	casp15	E_sparse_feedback	contact_medium_p_at_l2	0.3418916489308079	1	
+326	source_record	cohort_value	2024	casp15	E_sparse_feedback	contact_medium_p_at_l5	0.5083287235349416	1	
+327	source_record	cohort_value	2024	casp15	E_sparse_feedback	contact_medium_p_at_l10	0.5769482146534655	1	
+328	source_record	cohort_value	2024	casp15	E_sparse_feedback	contact_long_p_at_l	0.40455333560498224	1	
+329	source_record	cohort_value	2024	casp15	E_sparse_feedback	contact_long_p_at_l2	0.5198719808003969	1	
+330	source_record	cohort_value	2024	casp15	E_sparse_feedback	contact_long_p_at_l5	0.6087149390329917	1	
+331	source_record	cohort_value	2024	casp15	E_sparse_feedback	contact_long_p_at_l10	0.6424245566129685	1	
+332	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	macro_f1	0.7079326567451442	1	
+333	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	macro_f1_3class	0.842817496012943	1	
+334	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	ss5_G_f1	0.47494217424826524	1	
+335	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	ss5_T_f1	0.6494547787042977	1	
+336	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	ss5_C_f1	0.6688255613126081	1	
+337	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	information_index	0.48219387991405405	1	
+338	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	qseg	0.7911317226041246	1	
+339	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	contact_ap_short_range		0	
+340	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	contact_ap_medium_range		0	
+341	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	contact_ap_long_range		0	
+342	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	contact_short_p_at_l		0	
+343	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	contact_short_p_at_l2		0	
+344	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	contact_short_p_at_l5		0	
+345	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	contact_short_p_at_l10		0	
+346	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	contact_medium_p_at_l		0	
+347	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	contact_medium_p_at_l2		0	
+348	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	contact_medium_p_at_l5		0	
+349	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	contact_medium_p_at_l10		0	
+350	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	contact_long_p_at_l		0	
+351	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	contact_long_p_at_l2		0	
+352	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	contact_long_p_at_l5		0	
+353	source_record	cohort_value	2024	ts115	A_ss_only_reused_P1_D01	contact_long_p_at_l10		0	
+354	source_record	cohort_value	2024	ts115	B_no_feedback	macro_f1	0.7026999580524598	1	
+355	source_record	cohort_value	2024	ts115	B_no_feedback	macro_f1_3class	0.8387587570918037	1	
+356	source_record	cohort_value	2024	ts115	B_no_feedback	ss5_G_f1	0.44309764309764305	1	
+357	source_record	cohort_value	2024	ts115	B_no_feedback	ss5_T_f1	0.6604459908271391	1	
+358	source_record	cohort_value	2024	ts115	B_no_feedback	ss5_C_f1	0.6518186905428092	1	
+359	source_record	cohort_value	2024	ts115	B_no_feedback	information_index	0.4764057014316853	1	
+360	source_record	cohort_value	2024	ts115	B_no_feedback	qseg	0.7843712090578245	1	
+361	source_record	cohort_value	2024	ts115	B_no_feedback	contact_ap_short_range	0.6799514369977354	1	
+362	source_record	cohort_value	2024	ts115	B_no_feedback	contact_ap_medium_range	0.6193729096918805	1	
+363	source_record	cohort_value	2024	ts115	B_no_feedback	contact_ap_long_range	0.45946212458056246	1	
+364	source_record	cohort_value	2024	ts115	B_no_feedback	contact_short_p_at_l	0.2063690849875168	1	
+365	source_record	cohort_value	2024	ts115	B_no_feedback	contact_short_p_at_l2	0.370610990084526	1	
+366	source_record	cohort_value	2024	ts115	B_no_feedback	contact_short_p_at_l5	0.6242606255521135	1	
+367	source_record	cohort_value	2024	ts115	B_no_feedback	contact_short_p_at_l10	0.7472474467827053	1	
+368	source_record	cohort_value	2024	ts115	B_no_feedback	contact_medium_p_at_l	0.24279685504734516	1	
+369	source_record	cohort_value	2024	ts115	B_no_feedback	contact_medium_p_at_l2	0.403465466891847	1	
+370	source_record	cohort_value	2024	ts115	B_no_feedback	contact_medium_p_at_l5	0.6041767985173842	1	
+371	source_record	cohort_value	2024	ts115	B_no_feedback	contact_medium_p_at_l10	0.7041176531645583	1	
+372	source_record	cohort_value	2024	ts115	B_no_feedback	contact_long_p_at_l	0.43073852574339183	1	
+373	source_record	cohort_value	2024	ts115	B_no_feedback	contact_long_p_at_l2	0.5478323663516742	1	
+374	source_record	cohort_value	2024	ts115	B_no_feedback	contact_long_p_at_l5	0.6510383407698899	1	
+375	source_record	cohort_value	2024	ts115	B_no_feedback	contact_long_p_at_l10	0.697249698747949	1	
+376	source_record	cohort_value	2024	ts115	C_pcgrad	macro_f1	0.7033965421318044	1	
+377	source_record	cohort_value	2024	ts115	C_pcgrad	macro_f1_3class	0.839340988964092	1	
+378	source_record	cohort_value	2024	ts115	C_pcgrad	ss5_G_f1	0.445945945945946	1	
+379	source_record	cohort_value	2024	ts115	C_pcgrad	ss5_T_f1	0.660759493670886	1	
+380	source_record	cohort_value	2024	ts115	C_pcgrad	ss5_C_f1	0.6507669913783451	1	
+381	source_record	cohort_value	2024	ts115	C_pcgrad	information_index	0.4778808350274921	1	
+382	source_record	cohort_value	2024	ts115	C_pcgrad	qseg	0.785066215123332	1	
+383	source_record	cohort_value	2024	ts115	C_pcgrad	contact_ap_short_range	0.6853067817255953	1	
+384	source_record	cohort_value	2024	ts115	C_pcgrad	contact_ap_medium_range	0.622520453187062	1	
+385	source_record	cohort_value	2024	ts115	C_pcgrad	contact_ap_long_range	0.46603372383362557	1	
+386	source_record	cohort_value	2024	ts115	C_pcgrad	contact_short_p_at_l	0.20562290931801971	1	
+387	source_record	cohort_value	2024	ts115	C_pcgrad	contact_short_p_at_l2	0.3732167625027459	1	
+388	source_record	cohort_value	2024	ts115	C_pcgrad	contact_short_p_at_l5	0.6220174008844103	1	
+389	source_record	cohort_value	2024	ts115	C_pcgrad	contact_short_p_at_l10	0.752408347478727	1	
+390	source_record	cohort_value	2024	ts115	C_pcgrad	contact_medium_p_at_l	0.24353771708996558	1	
+391	source_record	cohort_value	2024	ts115	C_pcgrad	contact_medium_p_at_l2	0.4099460050418246	1	
+392	source_record	cohort_value	2024	ts115	C_pcgrad	contact_medium_p_at_l5	0.6101652592784022	1	
+393	source_record	cohort_value	2024	ts115	C_pcgrad	contact_medium_p_at_l10	0.7049487880544691	1	
+394	source_record	cohort_value	2024	ts115	C_pcgrad	contact_long_p_at_l	0.43079009999680085	1	
+395	source_record	cohort_value	2024	ts115	C_pcgrad	contact_long_p_at_l2	0.5531272527296096	1	
+396	source_record	cohort_value	2024	ts115	C_pcgrad	contact_long_p_at_l5	0.657496604795863	1	
+397	source_record	cohort_value	2024	ts115	C_pcgrad	contact_long_p_at_l10	0.7061223011100437	1	
+398	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	macro_f1	0.7015396027064629	1	
+399	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	macro_f1_3class	0.8392177631223906	1	
+400	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	ss5_G_f1	0.4344317417619368	1	
+401	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	ss5_T_f1	0.6614272241433511	1	
+402	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	ss5_C_f1	0.6523585960205678	1	
+403	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	information_index	0.4785859744439007	1	
+404	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	qseg	0.78530630812778	1	
+405	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	contact_ap_short_range	0.6863707244252018	1	
+406	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	contact_ap_medium_range	0.6237109562489342	1	
+407	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	contact_ap_long_range	0.468566898846456	1	
+408	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	contact_short_p_at_l	0.20877212971994064	1	
+409	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	contact_short_p_at_l2	0.3729606645363497	1	
+410	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	contact_short_p_at_l5	0.6215249607566653	1	
+411	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	contact_short_p_at_l10	0.7516897564254156	1	
+412	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	contact_medium_p_at_l	0.24367018471040378	1	
+413	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	contact_medium_p_at_l2	0.40406273482594546	1	
+414	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	contact_medium_p_at_l5	0.6096935916419436	1	
+415	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	contact_medium_p_at_l10	0.702254752106056	1	
+416	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	contact_long_p_at_l	0.43776121408758095	1	
+417	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	contact_long_p_at_l2	0.5543220038923276	1	
+418	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	contact_long_p_at_l5	0.6631545906250433	1	
+419	source_record	cohort_value	2024	ts115	D_teacher_KL_reused_P1_E11	contact_long_p_at_l10	0.7114488266226722	1	
+420	source_record	cohort_value	2024	ts115	E_sparse_feedback	macro_f1	0.7061943595040315	1	
+421	source_record	cohort_value	2024	ts115	E_sparse_feedback	macro_f1_3class	0.8395927217735333	1	
+422	source_record	cohort_value	2024	ts115	E_sparse_feedback	ss5_G_f1	0.4594222833562586	1	
+423	source_record	cohort_value	2024	ts115	E_sparse_feedback	ss5_T_f1	0.6608750592323488	1	
+424	source_record	cohort_value	2024	ts115	E_sparse_feedback	ss5_C_f1	0.6535186015239803	1	
+425	source_record	cohort_value	2024	ts115	E_sparse_feedback	information_index	0.479277359161556	1	
+426	source_record	cohort_value	2024	ts115	E_sparse_feedback	qseg	0.7860265871411241	1	
+427	source_record	cohort_value	2024	ts115	E_sparse_feedback	contact_ap_short_range	0.692331418868611	1	
+428	source_record	cohort_value	2024	ts115	E_sparse_feedback	contact_ap_medium_range	0.626154513954358	1	
+429	source_record	cohort_value	2024	ts115	E_sparse_feedback	contact_ap_long_range	0.45868293704192425	1	
+430	source_record	cohort_value	2024	ts115	E_sparse_feedback	contact_short_p_at_l	0.20676000329961136	1	
+431	source_record	cohort_value	2024	ts115	E_sparse_feedback	contact_short_p_at_l2	0.37245782685079953	1	
+432	source_record	cohort_value	2024	ts115	E_sparse_feedback	contact_short_p_at_l5	0.6242644044048176	1	
+433	source_record	cohort_value	2024	ts115	E_sparse_feedback	contact_short_p_at_l10	0.7536399949614595	1	
+434	source_record	cohort_value	2024	ts115	E_sparse_feedback	contact_medium_p_at_l	0.24197643713616743	1	
+435	source_record	cohort_value	2024	ts115	E_sparse_feedback	contact_medium_p_at_l2	0.40569705647848003	1	
+436	source_record	cohort_value	2024	ts115	E_sparse_feedback	contact_medium_p_at_l5	0.6054632715517427	1	
+437	source_record	cohort_value	2024	ts115	E_sparse_feedback	contact_medium_p_at_l10	0.7042292814429213	1	
+438	source_record	cohort_value	2024	ts115	E_sparse_feedback	contact_long_p_at_l	0.4318787424950065	1	
+439	source_record	cohort_value	2024	ts115	E_sparse_feedback	contact_long_p_at_l2	0.547330914979528	1	
+440	source_record	cohort_value	2024	ts115	E_sparse_feedback	contact_long_p_at_l5	0.6601329166896459	1	
+441	source_record	cohort_value	2024	ts115	E_sparse_feedback	contact_long_p_at_l10	0.7072717695519691	1	
+442	source_record	arm_mean			A_ss_only_reused_P1_D01	macro_f1	0.6963959510660032	4	
+443	source_record	arm_mean			A_ss_only_reused_P1_D01	macro_f1_3class	0.837621429797455	4	
+444	source_record	arm_mean			A_ss_only_reused_P1_D01	ss5_G_f1	0.45403072251076704	4	
+445	source_record	arm_mean			A_ss_only_reused_P1_D01	ss5_T_f1	0.6345438750625707	4	
+446	source_record	arm_mean			A_ss_only_reused_P1_D01	ss5_C_f1	0.6488253278647381	4	
+447	source_record	arm_mean			A_ss_only_reused_P1_D01	information_index	0.47992040493697385	4	
+448	source_record	arm_mean			A_ss_only_reused_P1_D01	qseg	0.7877634539596582	4	
+449	source_record	arm_mean			A_ss_only_reused_P1_D01	contact_ap_short_range		0	
+450	source_record	arm_mean			A_ss_only_reused_P1_D01	contact_ap_medium_range		0	
+451	source_record	arm_mean			A_ss_only_reused_P1_D01	contact_ap_long_range		0	
+452	source_record	arm_mean			A_ss_only_reused_P1_D01	contact_short_p_at_l		0	
+453	source_record	arm_mean			A_ss_only_reused_P1_D01	contact_short_p_at_l2		0	
+454	source_record	arm_mean			A_ss_only_reused_P1_D01	contact_short_p_at_l5		0	
+455	source_record	arm_mean			A_ss_only_reused_P1_D01	contact_short_p_at_l10		0	
+456	source_record	arm_mean			A_ss_only_reused_P1_D01	contact_medium_p_at_l		0	
+457	source_record	arm_mean			A_ss_only_reused_P1_D01	contact_medium_p_at_l2		0	
+458	source_record	arm_mean			A_ss_only_reused_P1_D01	contact_medium_p_at_l5		0	
+459	source_record	arm_mean			A_ss_only_reused_P1_D01	contact_medium_p_at_l10		0	
+460	source_record	arm_mean			A_ss_only_reused_P1_D01	contact_long_p_at_l		0	
+461	source_record	arm_mean			A_ss_only_reused_P1_D01	contact_long_p_at_l2		0	
+462	source_record	arm_mean			A_ss_only_reused_P1_D01	contact_long_p_at_l5		0	
+463	source_record	arm_mean			A_ss_only_reused_P1_D01	contact_long_p_at_l10		0	
+464	source_record	arm_mean			B_no_feedback	macro_f1	0.6905196196029353	4	
+465	source_record	arm_mean			B_no_feedback	macro_f1_3class	0.8345591706220125	4	
+466	source_record	arm_mean			B_no_feedback	ss5_G_f1	0.41637387818347693	4	
+467	source_record	arm_mean			B_no_feedback	ss5_T_f1	0.6357705693544655	4	
+468	source_record	arm_mean			B_no_feedback	ss5_C_f1	0.644794432477976	4	
+469	source_record	arm_mean			B_no_feedback	information_index	0.4760039155370243	4	
+470	source_record	arm_mean			B_no_feedback	qseg	0.7830452128831314	4	
+471	source_record	arm_mean			B_no_feedback	contact_ap_short_range	0.66440336796396	4	
+472	source_record	arm_mean			B_no_feedback	contact_ap_medium_range	0.5749377715220048	4	
+473	source_record	arm_mean			B_no_feedback	contact_ap_long_range	0.4503676549202029	4	
+474	source_record	arm_mean			B_no_feedback	contact_short_p_at_l	0.20745794761024902	4	
+475	source_record	arm_mean			B_no_feedback	contact_short_p_at_l2	0.3640577675071785	4	
+476	source_record	arm_mean			B_no_feedback	contact_short_p_at_l5	0.6134721848947124	4	
+477	source_record	arm_mean			B_no_feedback	contact_short_p_at_l10	0.7281612599586568	4	
+478	source_record	arm_mean			B_no_feedback	contact_medium_p_at_l	0.22313824978765595	4	
+479	source_record	arm_mean			B_no_feedback	contact_medium_p_at_l2	0.37308052642583883	4	
+480	source_record	arm_mean			B_no_feedback	contact_medium_p_at_l5	0.5576750275060575	4	
+481	source_record	arm_mean			B_no_feedback	contact_medium_p_at_l10	0.6427995585856662	4	
+482	source_record	arm_mean			B_no_feedback	contact_long_p_at_l	0.42257853883320495	4	
+483	source_record	arm_mean			B_no_feedback	contact_long_p_at_l2	0.5395722394328637	4	
+484	source_record	arm_mean			B_no_feedback	contact_long_p_at_l5	0.6341838193799907	4	
+485	source_record	arm_mean			B_no_feedback	contact_long_p_at_l10	0.6770108349570818	4	
+486	source_record	arm_mean			C_pcgrad	macro_f1	0.6904108427425123	4	
+487	source_record	arm_mean			C_pcgrad	macro_f1_3class	0.8339835765054211	4	
+488	source_record	arm_mean			C_pcgrad	ss5_G_f1	0.4139382039430304	4	
+489	source_record	arm_mean			C_pcgrad	ss5_T_f1	0.6360958349398834	4	
+490	source_record	arm_mean			C_pcgrad	ss5_C_f1	0.6447860157839719	4	
+491	source_record	arm_mean			C_pcgrad	information_index	0.4762878850763146	4	
+492	source_record	arm_mean			C_pcgrad	qseg	0.7830255572584868	4	
+493	source_record	arm_mean			C_pcgrad	contact_ap_short_range	0.664470947115531	4	
+494	source_record	arm_mean			C_pcgrad	contact_ap_medium_range	0.5759289169321051	4	
+495	source_record	arm_mean			C_pcgrad	contact_ap_long_range	0.4534716574082586	4	
+496	source_record	arm_mean			C_pcgrad	contact_short_p_at_l	0.20721395765380748	4	
+497	source_record	arm_mean			C_pcgrad	contact_short_p_at_l2	0.3652581584652466	4	
+498	source_record	arm_mean			C_pcgrad	contact_short_p_at_l5	0.6138434804683213	4	
+499	source_record	arm_mean			C_pcgrad	contact_short_p_at_l10	0.7226523109017632	4	
+500	source_record	arm_mean			C_pcgrad	contact_medium_p_at_l	0.22353039835478739	4	
+501	source_record	arm_mean			C_pcgrad	contact_medium_p_at_l2	0.3752798490843365	4	
+502	source_record	arm_mean			C_pcgrad	contact_medium_p_at_l5	0.5595991194258295	4	
+503	source_record	arm_mean			C_pcgrad	contact_medium_p_at_l10	0.6378136102577071	4	
+504	source_record	arm_mean			C_pcgrad	contact_long_p_at_l	0.4201934146744055	4	
+505	source_record	arm_mean			C_pcgrad	contact_long_p_at_l2	0.5361790220696746	4	
+506	source_record	arm_mean			C_pcgrad	contact_long_p_at_l5	0.6335285018660067	4	
+507	source_record	arm_mean			C_pcgrad	contact_long_p_at_l10	0.6755992067442718	4	
+508	source_record	arm_mean			D_teacher_KL_reused_P1_E11	macro_f1	0.6909416925573277	4	
+509	source_record	arm_mean			D_teacher_KL_reused_P1_E11	macro_f1_3class	0.8354714670552119	4	
+510	source_record	arm_mean			D_teacher_KL_reused_P1_E11	ss5_G_f1	0.41837552573470654	4	
+511	source_record	arm_mean			D_teacher_KL_reused_P1_E11	ss5_T_f1	0.636311635435441	4	
+512	source_record	arm_mean			D_teacher_KL_reused_P1_E11	ss5_C_f1	0.6430973491170422	4	
+513	source_record	arm_mean			D_teacher_KL_reused_P1_E11	information_index	0.4775765487890056	4	
+514	source_record	arm_mean			D_teacher_KL_reused_P1_E11	qseg	0.783883558317307	4	
+515	source_record	arm_mean			D_teacher_KL_reused_P1_E11	contact_ap_short_range	0.6649708891884162	4	
+516	source_record	arm_mean			D_teacher_KL_reused_P1_E11	contact_ap_medium_range	0.5788676787525343	4	
+517	source_record	arm_mean			D_teacher_KL_reused_P1_E11	contact_ap_long_range	0.46673217688550417	4	
+518	source_record	arm_mean			D_teacher_KL_reused_P1_E11	contact_short_p_at_l	0.20741635484691598	4	
+519	source_record	arm_mean			D_teacher_KL_reused_P1_E11	contact_short_p_at_l2	0.3649389202176495	4	
+520	source_record	arm_mean			D_teacher_KL_reused_P1_E11	contact_short_p_at_l5	0.6144539482518021	4	
+521	source_record	arm_mean			D_teacher_KL_reused_P1_E11	contact_short_p_at_l10	0.7257793559281402	4	
+522	source_record	arm_mean			D_teacher_KL_reused_P1_E11	contact_medium_p_at_l	0.22432259716696756	4	
+523	source_record	arm_mean			D_teacher_KL_reused_P1_E11	contact_medium_p_at_l2	0.377153464428182	4	
+524	source_record	arm_mean			D_teacher_KL_reused_P1_E11	contact_medium_p_at_l5	0.5672678200520453	4	
+525	source_record	arm_mean			D_teacher_KL_reused_P1_E11	contact_medium_p_at_l10	0.654644475854065	4	
+526	source_record	arm_mean			D_teacher_KL_reused_P1_E11	contact_long_p_at_l	0.431265893869615	4	
+527	source_record	arm_mean			D_teacher_KL_reused_P1_E11	contact_long_p_at_l2	0.548961898375733	4	
+528	source_record	arm_mean			D_teacher_KL_reused_P1_E11	contact_long_p_at_l5	0.6475237292394063	4	
+529	source_record	arm_mean			D_teacher_KL_reused_P1_E11	contact_long_p_at_l10	0.6923545115104899	4	
+530	source_record	arm_mean			E_sparse_feedback	macro_f1	0.6900795907873144	4	
+531	source_record	arm_mean			E_sparse_feedback	macro_f1_3class	0.8325163169074901	4	
+532	source_record	arm_mean			E_sparse_feedback	ss5_G_f1	0.4185789321897047	4	
+533	source_record	arm_mean			E_sparse_feedback	ss5_T_f1	0.6359486271088124	4	
+534	source_record	arm_mean			E_sparse_feedback	ss5_C_f1	0.6414570828662393	4	
+535	source_record	arm_mean			E_sparse_feedback	information_index	0.47358055665832205	4	
+536	source_record	arm_mean			E_sparse_feedback	qseg	0.7815586123317246	4	
+537	source_record	arm_mean			E_sparse_feedback	contact_ap_short_range	0.6658168036346224	4	
+538	source_record	arm_mean			E_sparse_feedback	contact_ap_medium_range	0.5712518420406825	4	
+539	source_record	arm_mean			E_sparse_feedback	contact_ap_long_range	0.4525158058445235	4	
+540	source_record	arm_mean			E_sparse_feedback	contact_short_p_at_l	0.20753087764037997	4	
+541	source_record	arm_mean			E_sparse_feedback	contact_short_p_at_l2	0.36475379092323523	4	
+542	source_record	arm_mean			E_sparse_feedback	contact_short_p_at_l5	0.6134785955908095	4	
+543	source_record	arm_mean			E_sparse_feedback	contact_short_p_at_l10	0.7262808369366619	4	
+544	source_record	arm_mean			E_sparse_feedback	contact_medium_p_at_l	0.22346337741287553	4	
+545	source_record	arm_mean			E_sparse_feedback	contact_medium_p_at_l2	0.3749161960062417	4	
+546	source_record	arm_mean			E_sparse_feedback	contact_medium_p_at_l5	0.557768659281032	4	
+547	source_record	arm_mean			E_sparse_feedback	contact_medium_p_at_l10	0.6428148780326008	4	
+548	source_record	arm_mean			E_sparse_feedback	contact_long_p_at_l	0.42083304244800923	4	
+549	source_record	arm_mean			E_sparse_feedback	contact_long_p_at_l2	0.5354862701238025	4	
+550	source_record	arm_mean			E_sparse_feedback	contact_long_p_at_l5	0.636878484032599	4	
+551	source_record	arm_mean			E_sparse_feedback	contact_long_p_at_l10	0.6814294593640904	4	
+552	source_record	difference_of_arm_means			B_minus_A	macro_f1	-0.005876331463067874	4	4
+553	source_record	difference_of_arm_means			B_minus_A	macro_f1_3class	-0.003062259175442561	4	4
+554	source_record	difference_of_arm_means			B_minus_A	ss5_G_f1	-0.03765684432729011	4	4
+555	source_record	difference_of_arm_means			B_minus_A	ss5_T_f1	0.0012266942918948143	4	4
+556	source_record	difference_of_arm_means			B_minus_A	ss5_C_f1	-0.004030895386762157	4	4
+557	source_record	difference_of_arm_means			B_minus_A	information_index	-0.003916489399949541	4	4
+558	source_record	difference_of_arm_means			B_minus_A	qseg	-0.004718241076526741	4	4
+559	source_record	difference_of_arm_means			B_minus_A	contact_ap_short_range		4	0
+560	source_record	difference_of_arm_means			B_minus_A	contact_ap_medium_range		4	0
+561	source_record	difference_of_arm_means			B_minus_A	contact_ap_long_range		4	0
+562	source_record	difference_of_arm_means			B_minus_A	contact_short_p_at_l		4	0
+563	source_record	difference_of_arm_means			B_minus_A	contact_short_p_at_l2		4	0
+564	source_record	difference_of_arm_means			B_minus_A	contact_short_p_at_l5		4	0
+565	source_record	difference_of_arm_means			B_minus_A	contact_short_p_at_l10		4	0
+566	source_record	difference_of_arm_means			B_minus_A	contact_medium_p_at_l		4	0
+567	source_record	difference_of_arm_means			B_minus_A	contact_medium_p_at_l2		4	0
+568	source_record	difference_of_arm_means			B_minus_A	contact_medium_p_at_l5		4	0
+569	source_record	difference_of_arm_means			B_minus_A	contact_medium_p_at_l10		4	0
+570	source_record	difference_of_arm_means			B_minus_A	contact_long_p_at_l		4	0
+571	source_record	difference_of_arm_means			B_minus_A	contact_long_p_at_l2		4	0
+572	source_record	difference_of_arm_means			B_minus_A	contact_long_p_at_l5		4	0
+573	source_record	difference_of_arm_means			B_minus_A	contact_long_p_at_l10		4	0
+574	source_record	difference_of_arm_means			C_minus_B	macro_f1	-0.00010877686042298773	4	4
+575	source_record	difference_of_arm_means			C_minus_B	macro_f1_3class	-0.0005755941165913603	4	4
+576	source_record	difference_of_arm_means			C_minus_B	ss5_G_f1	-0.0024356742404465503	4	4
+577	source_record	difference_of_arm_means			C_minus_B	ss5_T_f1	0.00032526558541789985	4	4
+578	source_record	difference_of_arm_means			C_minus_B	ss5_C_f1	-8.41669400408751e-06	4	4
+579	source_record	difference_of_arm_means			C_minus_B	information_index	0.00028396953929027413	4	4
+580	source_record	difference_of_arm_means			C_minus_B	qseg	-1.9655624644676628e-05	4	4
+581	source_record	difference_of_arm_means			C_minus_B	contact_ap_short_range	6.757915157096228e-05	4	4
+582	source_record	difference_of_arm_means			C_minus_B	contact_ap_medium_range	0.0009911454101003692	4	4
+583	source_record	difference_of_arm_means			C_minus_B	contact_ap_long_range	0.0031040024880557016	4	4
+584	source_record	difference_of_arm_means			C_minus_B	contact_short_p_at_l	-0.0002439899564415371	4	4
+585	source_record	difference_of_arm_means			C_minus_B	contact_short_p_at_l2	0.0012003909580681205	4	4
+586	source_record	difference_of_arm_means			C_minus_B	contact_short_p_at_l5	0.0003712955736088208	4	4
+587	source_record	difference_of_arm_means			C_minus_B	contact_short_p_at_l10	-0.005508949056893586	4	4
+588	source_record	difference_of_arm_means			C_minus_B	contact_medium_p_at_l	0.000392148567131434	4	4
+589	source_record	difference_of_arm_means			C_minus_B	contact_medium_p_at_l2	0.002199322658497649	4	4
+590	source_record	difference_of_arm_means			C_minus_B	contact_medium_p_at_l5	0.001924091919772053	4	4
+591	source_record	difference_of_arm_means			C_minus_B	contact_medium_p_at_l10	-0.004985948327959067	4	4
+592	source_record	difference_of_arm_means			C_minus_B	contact_long_p_at_l	-0.0023851241587994343	4	4
+593	source_record	difference_of_arm_means			C_minus_B	contact_long_p_at_l2	-0.003393217363189094	4	4
+594	source_record	difference_of_arm_means			C_minus_B	contact_long_p_at_l5	-0.0006553175139839551	4	4
+595	source_record	difference_of_arm_means			C_minus_B	contact_long_p_at_l10	-0.0014116282128100455	4	4
+596	source_record	difference_of_arm_means			D_minus_C	macro_f1	0.0005308498148154372	4	4
+597	source_record	difference_of_arm_means			D_minus_C	macro_f1_3class	0.0014878905497908157	4	4
+598	source_record	difference_of_arm_means			D_minus_C	ss5_G_f1	0.004437321791676163	4	4
+599	source_record	difference_of_arm_means			D_minus_C	ss5_T_f1	0.00021580049555758318	4	4
+600	source_record	difference_of_arm_means			D_minus_C	ss5_C_f1	-0.0016886666669296835	4	4
+601	source_record	difference_of_arm_means			D_minus_C	information_index	0.001288663712690985	4	4
+602	source_record	difference_of_arm_means			D_minus_C	qseg	0.0008580010588202791	4	4
+603	source_record	difference_of_arm_means			D_minus_C	contact_ap_short_range	0.0004999420728851733	4	4
+604	source_record	difference_of_arm_means			D_minus_C	contact_ap_medium_range	0.002938761820429181	4	4
+605	source_record	difference_of_arm_means			D_minus_C	contact_ap_long_range	0.013260519477245547	4	4
+606	source_record	difference_of_arm_means			D_minus_C	contact_short_p_at_l	0.00020239719310849447	4	4
+607	source_record	difference_of_arm_means			D_minus_C	contact_short_p_at_l2	-0.00031923824759710895	4	4
+608	source_record	difference_of_arm_means			D_minus_C	contact_short_p_at_l5	0.0006104677834808392	4	4
+609	source_record	difference_of_arm_means			D_minus_C	contact_short_p_at_l10	0.003127045026377062	4	4
+610	source_record	difference_of_arm_means			D_minus_C	contact_medium_p_at_l	0.0007921988121801782	4	4
+611	source_record	difference_of_arm_means			D_minus_C	contact_medium_p_at_l2	0.0018736153438455028	4	4
+612	source_record	difference_of_arm_means			D_minus_C	contact_medium_p_at_l5	0.00766870062621583	4	4
+613	source_record	difference_of_arm_means			D_minus_C	contact_medium_p_at_l10	0.016830865596357936	4	4
+614	source_record	difference_of_arm_means			D_minus_C	contact_long_p_at_l	0.011072479195209484	4	4
+615	source_record	difference_of_arm_means			D_minus_C	contact_long_p_at_l2	0.012782876306058344	4	4
+616	source_record	difference_of_arm_means			D_minus_C	contact_long_p_at_l5	0.013995227373399532	4	4
+617	source_record	difference_of_arm_means			D_minus_C	contact_long_p_at_l10	0.016755304766218115	4	4
+618	source_record	difference_of_arm_means			E_minus_D	macro_f1	-0.0008621017700133349	4	4
+619	source_record	difference_of_arm_means			E_minus_D	macro_f1_3class	-0.0029551501477218522	4	4
+620	source_record	difference_of_arm_means			E_minus_D	ss5_G_f1	0.00020340645499816734	4	4
+621	source_record	difference_of_arm_means			E_minus_D	ss5_T_f1	-0.00036300832662861104	4	4
+622	source_record	difference_of_arm_means			E_minus_D	ss5_C_f1	-0.0016402662508029353	4	4
+623	source_record	difference_of_arm_means			E_minus_D	information_index	-0.003995992130683523	4	4
+624	source_record	difference_of_arm_means			E_minus_D	qseg	-0.002324945985582416	4	4
+625	source_record	difference_of_arm_means			E_minus_D	contact_ap_short_range	0.0008459144462061863	4	4
+626	source_record	difference_of_arm_means			E_minus_D	contact_ap_medium_range	-0.007615836711851842	4	4
+627	source_record	difference_of_arm_means			E_minus_D	contact_ap_long_range	-0.014216371040980669	4	4
+628	source_record	difference_of_arm_means			E_minus_D	contact_short_p_at_l	0.00011452279346399474	4	4
+629	source_record	difference_of_arm_means			E_minus_D	contact_short_p_at_l2	-0.00018512929441427683	4	4
+630	source_record	difference_of_arm_means			E_minus_D	contact_short_p_at_l5	-0.0009753526609925789	4	4
+631	source_record	difference_of_arm_means			E_minus_D	contact_short_p_at_l10	0.0005014810085216537	4	4
+632	source_record	difference_of_arm_means			E_minus_D	contact_medium_p_at_l	-0.0008592197540920332	4	4
+633	source_record	difference_of_arm_means			E_minus_D	contact_medium_p_at_l2	-0.002237268421940275	4	4
+634	source_record	difference_of_arm_means			E_minus_D	contact_medium_p_at_l5	-0.009499160771013315	4	4
+635	source_record	difference_of_arm_means			E_minus_D	contact_medium_p_at_l10	-0.0118295978214642	4	4
+636	source_record	difference_of_arm_means			E_minus_D	contact_long_p_at_l	-0.010432851421605771	4	4
+637	source_record	difference_of_arm_means			E_minus_D	contact_long_p_at_l2	-0.013475628251930494	4	4
+638	source_record	difference_of_arm_means			E_minus_D	contact_long_p_at_l5	-0.010645245206807319	4	4
+639	source_record	difference_of_arm_means			E_minus_D	contact_long_p_at_l10	-0.010925052146399494	4	4

@@ -1,0 +1,12 @@
+Experiment / Contrast	Scope (Cohorts / Seeds)	Δ SS5 F1 (or Abs.)	Δ Short AP	Δ Long AP	Key mechanistic takeaway
+**A. Matched P4 five-arm controls (12,057 paired obs.)¹**					
+B (Joint) − A (D01)	9 datasets × 3 seeds	−0.00115 (95% CI −0.00257 to +0.00063)	—	—	The SS5 interval includes zero
+C (+PCGrad) − B	9 datasets × 3 seeds	+0.00006 (95% CI −0.00035 to +0.00057)	+0.00051 (95% CI −0.00075 to +0.00183)	−0.00107 (95% CI −0.00284 to +0.00007)	The three intervals include zero
+D (PCGrad + Teacher KL, E11) − B	9 datasets × 3 seeds	+0.00190 (95% CI +0.00100 to +0.00304)	−0.00142 (95% CI −0.00452 to +0.00040)	−0.00630 (95% CI −0.00904 to −0.00433)	PCGrad with teacher KL increases SS5 F1 and reduces long AP
+E (D recipe + Sparse L/10 feedback) − B	9 datasets × 3 seeds	+0.00005 (95% CI −0.00099 to +0.00100)	−0.00007 (95% CI −0.00172 to +0.00161)	−0.01301 (95% CI −0.01635 to −0.01106)	The full feedback recipe reduces long AP. The SS5 interval includes zero
+**B. Pair-representation, adapter-depth & decoder ablations²**					
+I02 (Attn) − I01 (Emb + separation)	PDB / CAMEO (seed 42)	+0.0002 / −0.0001	+0.0049 / +0.0011	+0.0504 / +0.0461	Positive long-AP differences, with short-AP intervals spanning zero
+`dora_i02_all33` − I02	PDB / CAMEO (3 seeds)	−0.0020 [−0.0062, +0.0022] / −0.0019 [−0.0087, +0.0050]	+0.0073 [−0.0247, +0.0393] / +0.0066 [−0.0244, +0.0377]	+0.0120 [−0.0400, +0.0639] / +0.0101 [−0.0309, +0.0511]	Tests unfreezing DoRA layers 0–27 across three paired seeds
+`I02 + rel. dist.` − I02	PDB / CAMEO (3 seeds)	−0.0001 [−0.0029, +0.0026] / −0.0002 [−0.0022, +0.0018]	+0.0065 [−0.0079, +0.0209] / +0.0054 [−0.0110, +0.0218]	+0.0111 [−0.0063, +0.0284] / +0.0084 [−0.0106, +0.0274]	Tests adding explicit relative-separation channel across three paired seeds
+`No-CRF` − D01	PDB / CAMEO (3 seeds)	+0.0136 / +0.0168	—	—	Lifts all 5 states (G F1 changes +0.0322 / +0.0316); raises ECE
+`Last-5 DoRA` − D01	PDB / CAMEO (3 paired seeds)	−0.0036 / −0.0033	—	—	Assesses adapter depth and SS5 accuracy

@@ -1,0 +1,3 @@
+source_row	data_status	inventory	checkpoint_entries	datasets	evaluation_cells	unit_key	source_path	source_sha256	note
+2	source_record	P0_original_complete_screen	110	9	990	experiment + checkpoint_name + dataset	project/docs/manuscripts/p0_deep_evaluation/P0_SELECTION_V2_DATASET_SCORES.csv	419ee056a0f05c7ca6dbf5b30fbff8a73b40c419a9e841a3c444fac53deea825	Retrospective external-evaluation-based selection; original runtime selector not inferred.
+3	source_record	P00_current_input_reevaluation	130	9	1170	checkpoint_rel + dataset_id	project/p00_reevaluations/20261019T111121+0800/results/summary.json	10f3a0dc75bd3c13ce89ed33ce4bf6ba3dbc172fdeef291acfaec2cc4ba1640d	Exact current-input scope only; no historical-split equivalence or automatic legacy table regeneration.

@@ -1,0 +1,103 @@
+{
+  "attention_contact": {
+    "enabled": false
+  },
+  "data": {
+    "batch_size": 2,
+    "data_dir": "<PROJECT_ROOT>/status/submission_followup_20261119/20261119T114803/inputs/frozen_hdf5_attempt002/CATH",
+    "external_test_dir": null,
+    "external_test_sets": [],
+    "min_length": 30,
+    "num_workers": 0,
+    "seed": 123,
+    "ss5_mapping": "hegtc",
+    "test_ratio": 0.05,
+    "val_ratio": 0.05
+  },
+  "early_stop_patience": 4,
+  "epochs": 8,
+  "experiment_batch": "submission_followup_all_20261119",
+  "experiment_note": "Replace CRF training/decoding with per-residue softmax; existing class-weighted focal criterion becomes primary loss; record this joint objective/decoder change.",
+  "external_eval_subdir": "ss_contact_joint_hegtc/next/dora",
+  "gradient_accumulation_steps": 4,
+  "gradient_checkpointing": true,
+  "logging_v2": {
+    "enabled": true,
+    "metrics_version": "followup_current_code_paired",
+    "write_run_manifest": true
+  },
+  "lora": {
+    "alpha": 16,
+    "dropout": 0.05,
+    "enabled": true,
+    "peft_method": "dora",
+    "r": 8,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "use_dora": true
+  },
+  "loss": {
+    "class_weight": "sqrt_inverse",
+    "crf_aux_loss_weight": 0.2,
+    "focal_gamma": 0.5,
+    "label_smoothing": 0.03,
+    "type": "focal"
+  },
+  "model": {
+    "dropout": 0.15,
+    "esm_model_name": "esm2_t33_650M_UR50D",
+    "head_hidden_dim": 512,
+    "max_length": 1024,
+    "num_classes": 5,
+    "smoother_kernel_size": 0,
+    "smoother_type": "conv",
+    "ss_head_gvp_dropout": 0.08,
+    "ss_head_gvp_kernel_size": 5,
+    "ss_head_gvp_vector_channels": 8,
+    "ss_head_lstm_hidden": 128,
+    "ss_head_lstm_layers": 1,
+    "ss_head_mlp_hidden_dim": 256,
+    "ss_head_type": "bilstm_gvp",
+    "ss_head_use_gvp": true,
+    "use_crf": false
+  },
+  "multi_task": {
+    "contact_enabled": false,
+    "contact_loss_weight": 0.0,
+    "ss_enabled": true,
+    "ss_loss_weight": 1.0
+  },
+  "optimizer": {
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "classifier_lr": 0.0002,
+    "crf_lr": 0.0005,
+    "lr": 5e-06,
+    "ss_head_lr": 0.0002,
+    "type": "AdamW",
+    "weight_decay": 0.01
+  },
+  "output_dir": "<PROJECT_ROOT>/status/submission_followup_20261119/20261119T114803/training_attempt002/ss_no_crf_seed123",
+  "scheduler": {
+    "min_lr_ratio": 0.02,
+    "type": "cosine_warmup",
+    "warmup_ratio": 0.05
+  },
+  "selection_metric": {
+    "accuracy_weight": 0.5,
+    "class_recall_labels": [
+      "G",
+      "T"
+    ],
+    "class_recall_weight": 0.1,
+    "macro_f1_weight": 0.4
+  },
+  "swa": {
+    "enabled": false
+  },
+  "use_fp16": true
+}

@@ -1,0 +1,5 @@
+source_row	data_status	cohort	token	score_kind	n_targets	ISM_UC30	ESM2_L33	ISM_minus_ESM2	paired_seed_count
+2	source_record	pdb_timesplit_2025_02_nr25	TS4_ISM_SS5	fixed_label_pooled_SS5_macro_F1	369	0.7276444394884894	0.6703967014371849	0.057247738051304564	1
+3	source_record	pdb_timesplit_2025_02_nr25	TS4_ISM_LAP	archived_long_range_AP	369	0.162243453064245	0.07605255222769461	0.0861909008365504	1
+4	source_record	cameo_timesplit_2025_02_nr25	TS4_ISM_SS5	fixed_label_pooled_SS5_macro_F1	2869	0.696163344932524	0.6441909670816794	0.05197237785084452	1
+5	source_record	cameo_timesplit_2025_02_nr25	TS4_ISM_LAP	archived_long_range_AP	2869	0.16498335064246475	0.07731854972958804	0.0876648009128767	1

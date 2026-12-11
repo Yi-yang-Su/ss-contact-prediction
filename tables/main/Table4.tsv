@@ -1,0 +1,9 @@
+Cohort	Targets (Orig → Filt)	D01 Q3 (Orig → Filt)	ΔQ3 (pp)	I02 Long P@L (Orig → Filt)	ΔP@L (pp)	I02 > E11 & Ext.¹
+Frozen PDB	SS 376 → 371 / pair 369 → 364	0.8605 → 0.8599	−0.06 pp	0.5487 → 0.5479	−0.08 pp	Yes
+Frozen CAMEO	SS 3,050 → 3,024 / pair 2,869 → 2,844	0.8365 → 0.8363	−0.02 pp	0.4678 → 0.4667	−0.11 pp	Yes
+CASP13 full	SS 83 → 69 / pair 80 → 66	0.8297 → 0.8228	−0.69 pp	0.4724 → 0.4385	−3.39 pp	Yes
+CASP14 full	SS 71 → 64 / pair 68 → 61	0.7747 → 0.7651	−0.96 pp	0.3718 → 0.3480	−2.39 pp	Yes
+CASP15	45 → 37	0.8320 → 0.8211	−1.09 pp	0.4518 → 0.4036	−4.82 pp	Yes
+CASP16	SS 23 → 23 / pair 22 → 22	0.8003 → 0.8003	+0.00 pp	0.4476 → 0.4476	+0.00 pp	Yes
+CB513	SS 393 → 123 / pair 390 → 120	0.8668 → 0.8671	+0.03 pp	0.5722 → 0.5642	−0.80 pp	Yes
+TS115	82 → 53	0.8363 → 0.8226	−1.37 pp	0.4712 → 0.3887	−8.25 pp	Yes

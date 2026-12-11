@@ -1,0 +1,3 @@
+source_row	data_status	comparison	structures	four_residue_windows	dssp4_symbol_mismatches	primary_label_mismatches	prior_unknown_now_labeled	directional_label_changes	interpretation
+2	source_record	candidate_vs_existing_PDB	250	36693	750	21	NA	20 candidate non-turn / PDB positive; 1 candidate positive / PDB non-turn	All 21 attributed to middle_DSSP_exclusion_only; maximum absolute CA1-CA4 distance difference 0.000277 A; both paired distances remain below 7.0 A
+3	source_record	candidate_vs_prior_mmCIF	250	36693	0	0	26	23 non-turn; 3 positive	DSSP4 symbols match across all windows; candidate resolves prior unknown labels; no biological adjudication

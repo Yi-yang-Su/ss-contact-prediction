@@ -1,0 +1,33 @@
+{
+  "creators": [
+    {
+      "affiliation": "Tsinghua University",
+      "name": "Yiyang Su",
+      "orcid": "0009-0002-5660-2126"
+    }
+  ],
+  "description": "Formal v1.0.0 frozen archival release (2026-12-11) for Secondary-structure and contact prediction across training routes, residue classes and contact ranges. Original code is MIT; original processed tables, manifests and 50 trained model checkpoints (9 P1 + 41 declared refits) are CC BY 4.0.",
+  "keywords": [
+    "protein language model",
+    "secondary structure",
+    "contact prediction",
+    "benchmark",
+    "homology filtering"
+  ],
+  "license": "CC-BY-4.0",
+  "notes": "Frozen data lock (2026-12-11, full_4p0). Version-specific archival DOI: https://doi.org/10.5281/zenodo.25076951. The 50 declared checkpoint binaries (9 P1 + 41 refits, 2.01 GB) are attached identically to GitHub Release v1.0.0 and Zenodo and indexed in manifests/checkpoints.tsv. Cite immutable tag v1.0.0 and DOI 10.5281/zenodo.25076951. Original code MIT; original processed tables/manifests CC BY 4.0; upstream terms remain applicable.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Yi-yang-Su/ss-contact-prediction/tree/v1.0.0",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.24857099",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "title": "Secondary-structure and contact prediction across training routes, residue classes and contact ranges",
+  "upload_type": "dataset"
+}

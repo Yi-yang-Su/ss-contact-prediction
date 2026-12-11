@@ -1,0 +1,234 @@
+{
+  "anti_forgetting": {
+    "enabled": true,
+    "method": "distill_kl",
+    "teacher_checkpoint": "ss_prediction/checkpoints/ss_contact_joint_hegtc/next_p1_d01_ss_seed3407/best_ss_model.pt",
+    "teacher_model": {
+      "dropout": 0.15,
+      "ss_head_gvp_dropout": 0.08,
+      "ss_head_gvp_kernel_size": 5,
+      "ss_head_gvp_vector_channels": 8,
+      "ss_head_lstm_hidden": 128,
+      "ss_head_lstm_layers": 1,
+      "ss_head_mlp_hidden_dim": 256,
+      "ss_head_type": "bilstm_gvp",
+      "ss_head_use_gvp": true,
+      "use_crf": true
+    },
+    "temperature": 2.0,
+    "weight": 0.03
+  },
+  "attention_contact": {
+    "contact_threshold_angstrom": 8.0,
+    "detach_contact_features": true,
+    "enabled": true,
+    "feedback_dropout": 0.05,
+    "feedback_min_seq_sep": 6,
+    "feedback_topk_ratio": "L/10",
+    "feedback_use_pair_state": true,
+    "fusion_channels": 128,
+    "fusion_mode": "pair_to_node",
+    "fusion_to_ss": true,
+    "include_relative_separation": true,
+    "long_range_min_seq_sep": 24,
+    "min_seq_sep": 6,
+    "pair_embed_dim": 64,
+    "pair_head": {
+      "channels": 64,
+      "dropout": 0.05,
+      "num_blocks": 4,
+      "type": "res2d_triangle"
+    },
+    "require_nonzero_structure": true,
+    "source": "embedding_pair",
+    "structure_source": "structures_padded"
+  },
+  "contact_eval_v2": {
+    "enabled": true,
+    "probability_thresholds": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "selection_uses_buckets": [
+      "medium",
+      "long"
+    ],
+    "topk_ratios": [
+      "L",
+      "L/2",
+      "L/5",
+      "L/10"
+    ]
+  },
+  "data": {
+    "batch_size": 2,
+    "contact_pair_batch_budget": 1000000,
+    "contact_pair_max_batch_size": 4,
+    "data_dir": "<PROJECT_ROOT>/hdf5_dataset/cath35_pdb_mapping_dssp_hdf5",
+    "external_test_dir": "ss_prediction/hdf5_dataset/cameo_ligand_hdf5",
+    "external_test_sets": [
+      {
+        "data_dir": "ss_prediction/hdf5_dataset/cameo_ligand_hdf5",
+        "display_name": "CAMEO Ligand",
+        "group": "auxiliary",
+        "name": "cameo"
+      },
+      {
+        "data_dir": "ss_prediction/hdf5_dataset/upper_limit_cb513_hdf5",
+        "display_name": "CB513",
+        "group": "legacy",
+        "name": "cb513"
+      },
+      {
+        "data_dir": "ss_prediction/hdf5_dataset/upper_limit_ts115_hdf5",
+        "display_name": "TS115",
+        "group": "legacy",
+        "name": "ts115"
+      },
+      {
+        "data_dir": "ss_prediction/hdf5_dataset/upper_limit_casp13_full_hdf5",
+        "display_name": "CASP13 Full",
+        "group": "legacy",
+        "name": "casp13_full"
+      },
+      {
+        "data_dir": "ss_prediction/hdf5_dataset/upper_limit_casp14_full_hdf5",
+        "display_name": "CASP14 Full",
+        "group": "main",
+        "name": "casp14_full"
+      },
+      {
+        "data_dir": "ss_prediction/hdf5_dataset/upper_limit_casp15_hdf5",
+        "display_name": "CASP15",
+        "group": "main",
+        "name": "casp15"
+      },
+      {
+        "data_dir": "ss_prediction/hdf5_dataset/upper_limit_casp16_hdf5",
+        "display_name": "CASP16",
+        "group": "main",
+        "name": "casp16"
+      },
+      {
+        "data_dir": "ss_prediction/hdf5_dataset/pdb_timesplit_nr25_hdf5",
+        "display_name": "PDB Time-Split NR25",
+        "group": "main",
+        "name": "pdb_timesplit_nr25"
+      }
+    ],
+    "min_length": 30,
+    "num_workers": 0,
+    "seed": 3407,
+    "ss5_mapping": "hegtc",
+    "test_ratio": 0.05,
+    "val_ratio": 0.05
+  },
+  "early_stop_patience": 4,
+  "epochs": 8,
+  "experiment_batch": "P4",
+  "experiment_note": "P4 minimal causal ablation; frozen P1 architecture and split",
+  "external_eval_subdir": "ss_contact_joint_hegtc/next/pcgrad_dora",
+  "gradient_accumulation_steps": 2,
+  "gradient_checkpointing": true,
+  "gradient_strategy": {
+    "eps": 1e-12,
+    "log_conflict_stats": true,
+    "projection_scope": "dora_shared",
+    "type": "pcgrad"
+  },
+  "lambda_schedule": {
+    "by": "epoch",
+    "enabled": true,
+    "end": 0.05,
+    "end_epoch": 1,
+    "start": 0.0,
+    "start_epoch": 0,
+    "type": "linear"
+  },
+  "lora": {
+    "alpha": 16,
+    "dropout": 0.05,
+    "enabled": true,
+    "peft_method": "dora",
+    "r": 8,
+    "target_modules": [
+      "q_proj",
+      "v_proj"
+    ],
+    "use_dora": true
+  },
+  "loss": {
+    "class_weight": "sqrt_inverse",
+    "crf_aux_loss_weight": 0.2,
+    "focal_gamma": 0.5,
+    "label_smoothing": 0.03,
+    "type": "focal"
+  },
+  "model": {
+    "dropout": 0.15,
+    "esm_model_name": "esm2_t33_650M_UR50D",
+    "head_hidden_dim": 512,
+    "max_length": 768,
+    "num_classes": 5,
+    "smoother_kernel_size": 0,
+    "smoother_type": "conv",
+    "ss_head_gvp_dropout": 0.08,
+    "ss_head_gvp_kernel_size": 5,
+    "ss_head_gvp_vector_channels": 8,
+    "ss_head_lstm_hidden": 128,
+    "ss_head_lstm_layers": 1,
+    "ss_head_mlp_hidden_dim": 256,
+    "ss_head_type": "bilstm_gvp",
+    "ss_head_use_gvp": true,
+    "use_crf": true
+  },
+  "multi_task": {
+    "contact_enabled": true,
+    "contact_loss_weight": 0.05,
+    "focal_gamma": 2.0,
+    "loss_type": "bce_focal",
+    "positive_class_reweight": true,
+    "ss_enabled": true,
+    "ss_loss_weight": 1.0
+  },
+  "optimizer": {
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "classifier_lr": 5e-05,
+    "contact_head_lr": 0.0003,
+    "crf_lr": 0.0001,
+    "lr": 3e-06,
+    "ss_head_lr": 5e-05,
+    "type": "AdamW",
+    "weight_decay": 0.01
+  },
+  "output_dir": "<PROJECT_ROOT>/checkpoints/ss_contact_joint_hegtc/next_p4_e_sparse_l10_seed3407",
+  "pretrained_checkpoint": "ss_prediction/checkpoints/ss_contact_joint_hegtc/next_p1_d01_ss_seed3407/best_ss_model.pt",
+  "scheduler": {
+    "min_lr_ratio": 0.02,
+    "type": "cosine_warmup",
+    "warmup_ratio": 0.08
+  },
+  "selection_metric": {
+    "accuracy_weight": 0.5,
+    "class_recall_labels": [
+      "G",
+      "T"
+    ],
+    "class_recall_weight": 0.1,
+    "macro_f1_weight": 0.4
+  },
+  "selection_metric_v2": {
+    "contact_score_mode": "ranking_v1",
+    "contact_weight": 0.1,
+    "enabled": true,
+    "ss_weight": 0.9
+  },
+  "swa": {
+    "enabled": false
+  },
+  "use_fp16": true
+}

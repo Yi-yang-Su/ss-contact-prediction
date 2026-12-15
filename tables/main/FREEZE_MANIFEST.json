@@ -1,0 +1,40 @@
+{
+  "inputs": [
+    {
+      "path": "tables/main/external_matched_frozen_and_public.tsv",
+      "sha256": "2af1ef28b9e6bde1ea316c3ed24820a0a51ab82f4de8e83ecc3e2666653479fe"
+    },
+    {
+      "path": "tables/main/main_contact_matched_summary.tsv",
+      "sha256": "ce07ca4143c2913cd7b25d999da5b23bb83d747d6f3a2715726080a9eb8e8e8a"
+    },
+    {
+      "path": "tables/main/main_ss_matched_summary.tsv",
+      "sha256": "02f92619c633a1c0e212dca0f424cdf37f0168eec541a25657ffcae6b7692275"
+    },
+    {
+      "path": "tables/main/main_ss_per_class_and_confusion.tsv",
+      "sha256": "91cf2ea149a04f23565372a644b461e33f77c71c8c40c1b46b0f58d4995c7f3e"
+    },
+    {
+      "path": "tables/main/mechanistic_decoupling_i01_i02_and_a4.tsv",
+      "sha256": "19a83b21693b898a3bc5176e1096c155ab582465a070a4953cafd90cf67ffb81"
+    },
+    {
+      "path": "tables/main/per_protein_contact_delta_i02_e11.tsv.gz",
+      "sha256": "ecde46a6dd4da3e95272f788f342ff10399fe916303e20f5418130b55155abc4"
+    },
+    {
+      "path": "tables/main/quarterly_contact_delta_by_seed.tsv",
+      "sha256": "341c91e490e3bdf6bae98687014b6c8d54f7680b7793c062dbc7cee2b0ef0716"
+    },
+    {
+      "path": "tables/main/sac3_8u8d_contact_overlay.tsv",
+      "sha256": "4e736f04e0d75848246937889aba8b6223abdae230c0651d63a66c67fe4a75db"
+    },
+    {
+      "path": "tables/supplementary/S6_block05_Tier2_TableS6_common_metrics.tsv",
+      "sha256": "c47be0c2040de0a8a9a2b57f3c9b307877500ae99fa86220c71b9723eaefd68a"
+    }
+  ]
+}

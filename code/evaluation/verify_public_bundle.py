@@ -2,6 +2,7 @@
 from pathlib import Path
 import argparse,csv,gzip,hashlib,json,re,zipfile
 ap=argparse.ArgumentParser();ap.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[2]);args=ap.parse_args()
+if not __debug__: raise RuntimeError('Run without -O')
 root=args.root.resolve();sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 payload=[p for p in root.rglob('*') if p.is_file() and not any(x in p.parts for x in ['.git','__pycache__','.pytest_cache'])]
 checksums={}
@@ -29,4 +30,18 @@ for p in payload:
  elif p.suffix=='.gz':text=gzip.decompress(p.read_bytes()).decode()
  else:text=p.read_text()
  assert bad.search(text) is None,p
+ assert not re.search(r'GPU-' + r'[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-',text),p
+ assert not p.is_symlink(),p
+for sheet,blocks in json.loads((root/'tables/supplementary/table_sources.json').read_text()).items():
+ for item in blocks:
+  assert sha(root/item['path'])==item['sha256']
+  assert sha(root/'tables/supplementary/Additional_file_2_Supplementary_Tables.xlsx')==item['workbook_sha256']
+for item in json.loads((root/'build/approved_supplementary_figure_replay.json').read_text()).values():
+ for field in ('script','source_receipt'):
+  p=(root/item[field]).resolve()
+  assert p.is_relative_to(root) and sha(p)==item[field+'_sha256']
+ for subset in json.loads(p.read_text()).values():
+  for binding in subset:
+   q=(root/binding['path']).resolve()
+   assert q.is_relative_to(root) and sha(q)==binding['sha256']
 print(json.dumps(dict(status='PASS',files=len(payload),bytes=sum(p.stat().st_size for p in payload),P1_configs=len(p1),refit_configs=len(configs)-9,hashes_verified=len(checksums),network_used=False),indent=2))

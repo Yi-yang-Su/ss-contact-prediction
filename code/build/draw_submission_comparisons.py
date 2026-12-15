@@ -1,6 +1,5 @@
 """Rebuild submission panels directly from the indexed, full-precision figure data."""
 from pathlib import Path
-from zipfile import ZipFile
 import csv
 import io
 import json
@@ -10,10 +9,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
-ROOT = Path(__file__).resolve().parents[1]
-CORE = ROOT.parent / "data/ss_prediction/ss_prediction_core_data.zip"
-if not CORE.is_file():
-    CORE = ROOT / "data_deposit" / "ss_prediction_core_data.zip"
+ROOT = Path(__file__).resolve().parents[2]
 OUTPUT = ROOT / "figures/publication"
 import os as _os
 import sys as _sys
@@ -35,9 +31,10 @@ plt.rcParams.update({"font.size": 8.5, "axes.spines.top": False, "axes.spines.ri
                      "axes.labelcolor": "#213545", "axes.titleweight": "bold",
                      "pdf.fonttype": 42, "font.family": "DejaVu Sans"})
 
+BASE_STYLE = dict(plt.rcParams)
+
 def records(code, raw=False):
-    with ZipFile(CORE) as archive:
-        payload = archive.read(f"figures/publication/{code}_values.tsv").decode("utf-8-sig")
+    payload = (ROOT/'figures/values'/(code+'_values.tsv')).read_text(encoding='utf-8-sig')
     rows = list(csv.DictReader(io.StringIO(payload), delimiter="\t"))
     if raw:
         return [json.loads(r["original_row_json"]) for r in rows]
@@ -94,6 +91,9 @@ def write(fig, name, check=False):
         audit(fig, name)
     fig.savefig(OUTPUT / (name + ".pdf"), metadata={"CreationDate": None, "ModDate": None})
     fig.savefig(OUTPUT / (name + ".png"), dpi=240, facecolor="white")
+    if name in ("PSFixedAtlas","PSEventAtlas"):
+        with plt.rc_context({"svg.hashsalt":"ss-prediction-r17-s6-s9"}):
+            fig.savefig(OUTPUT / (name+".svg"), metadata={"Date":None})
     plt.close(fig)
 
 def seed_panel():
@@ -172,7 +172,8 @@ def interval(ax, point, low, high, y, color, symbol="o"):
         ax.hlines(y, float(low), float(high), color=color, linewidth=1.3)
     ax.plot(float(point), y, marker=symbol, ms=4, color=color, ls="none")
 
-def fixed_checkpoints(current_seed_intervals=None):
+def fixed_checkpoints(current_seed_intervals):
+    if current_seed_intervals is None: raise ValueError("S6 requires paired per-protein intervals")
     current_by_cohort = None
     if current_seed_intervals is not None:
         names = ("pdb_timesplit_2025_02_nr25", "cameo_timesplit_2025_02_nr25")
@@ -199,16 +200,14 @@ def fixed_checkpoints(current_seed_intervals=None):
                     panel.append(dict(endpoint_or_stratum=contrast, series="Seed " + seed, estimate=point,
                                       lower_display=low, upper_display=high))
             current_by_cohort[cohort] = panel
-    fig,axes=plt.subplots(2,2,figsize=(7.2,5.0),layout="constrained")
+    fig,axes=plt.subplots(2,2,figsize=(7.05 if current_by_cohort is not None else 7.2,5.0),layout="constrained")
     for i,cohort in enumerate(COHORTS):
         left,right=axes[i]
         cluster=[r for r in records("PS5") if r["panel"].startswith(cohort)]
         for y,r in enumerate(cluster):
             interval(left,r["estimate"],r["lower_display"],r["upper_display"],y,COLORS[0])
         left.set_yticks(range(3),[r["endpoint_or_stratum"].replace("-"," − ") for r in cluster])
-        seed_rows=[r for r in records("PS7") if r["panel"]==cohort+" / SS3 fixed-label macro-F1"]
-        if current_by_cohort is not None:
-            seed_rows=current_by_cohort[cohort]
+        seed_rows=current_by_cohort[cohort]
         contrasts=list(dict.fromkeys(r["endpoint_or_stratum"] for r in seed_rows))
         for r in seed_rows:
             k=["Seed 123","Seed 2024","Seed 3407"].index(r["series"])
@@ -263,14 +262,9 @@ def components():
         sparse_x(ax)
     write(fig,"PSComponentAtlas",check=True)
 
-def turn_events(absolute=None, paired=None):
-    current=absolute is not None
-    if current != (paired is not None):
-        raise ValueError("The current event points and intervals must be supplied together")
-    if not current:
-        absolute=records("PS42",raw=True)
-        paired=records("PS43",raw=True)
-    fig,axes=plt.subplots(2,2,figsize=(7.2,5.1),layout="constrained")
+def turn_events(absolute, paired):
+    current=True
+    fig,axes=plt.subplots(2,2,figsize=(7.05 if current else 7.2,5.1),layout="constrained")
     for i,cohort in enumerate(COHORTS):
         left,right=axes[i]
         for r in absolute:
@@ -448,68 +442,20 @@ def reviewer_figures():
     with pymupdf.open(OUTPUT / "PSExternalSS.pdf") as base:
         rect = base[0].rect
         out = pymupdf.open()
-        page = out.new_page(width=rect.width, height=rect.height+100)
+        page = out.new_page(width=rect.width, height=rect.height+70)
         page.show_pdf_page(rect, base, 0)
-        page.insert_text((12, rect.height+16), "Porter 6 output-channel sensitivity: pooled residue accuracy", fontsize=11, fontname="hebo")
+        page.insert_text((12, rect.height+13), "Porter 6 output-channel sensitivity: pooled residue accuracy", fontsize=11, fontname="hebo")
         for i, cohort in enumerate(COHORTS):
             for j, task in enumerate(("q3", "q5")):
                 vals={r["channel_order"]:r for r in records("PS45",True) if r["cohort"]==cohort.lower() and r["task"]==task}
                 old, corrected = vals["old"], vals["corrected"]
                 label=f"{cohort}  {task.upper()}    {float(old['accuracy']):.4f}  to  {float(corrected['accuracy']):.4f}    ({int(corrected['valid_residues']):,} residues)"
-                page.insert_text((12, rect.height+34+(2*i+j)*15), label, fontsize=9)
+                page.insert_text((12, rect.height+27+(2*i+j)*12.6), label, fontsize=9)
         out.save(OUTPUT/"PSReadout.pdf",garbage=4,deflate=True,no_new_id=True)
         page.get_pixmap(dpi=220).save(OUTPUT/"PSReadout.png")
         out.close()
 
-    calibration_and_errors()
-    quarter_sensitivity()
-    compact_ranks()
 
-
-def quarter_sensitivity():
-    """Supplementary Figure S11 (stable ID PSQuarterSensitivity); 2026-11-29: panel letters,
-    legends moved below the panels (no longer over y-axis ticks), legend text >= 7.5 pt, sparse ticks."""
-    fig, axes=plt.subplots(2,3,figsize=(8.0,5.6),layout="constrained")
-    comparisons=records("PS31",True)
-    for i,cohort in enumerate(COHORTS):
-        rows=[r for r in records("PS30",True) if r["dataset"].startswith(cohort.lower())]
-        ids=[r["dataset"] for r in rows]
-        labels=[d.split("_")[2].upper()[2:] for d in ids]
-        ax=axes[i,0]
-        for j,(key,label) in enumerate((("candidate_rows","Candidates"),("cluster_representatives","Representatives"),("exported_targets","Exported"))):
-            ax.plot(range(6),[int(r[key]) for r in rows],marker=SHAPES[j],ms=3,color=COLORS[j],label=label)
-        ax.set_yscale("log");ax.set_ylabel("Targets (log scale)");ax.set_title(f"{chr(65+3*i)}   {cohort} · attrition",loc="left")
-        for j,metric in enumerate(("ss5_macro_f1","contact_long_ap"),1):
-            ax=axes[i,j]
-            for k,member in enumerate(("all shared",'sequence absent from both frozen references')):
-                subset=[r for r in comparisons if r["metric"]==metric and r["reference_membership"]==member and r["matched_seed"]=="123"]
-                chosen=[next(r for r in subset if r["dataset"]==d) for d in ids]
-                ax.plot(range(6),[float(r["mean_paired_difference"]) for r in chosen],marker=SHAPES[k],ms=3,color=COLORS[k],ls=["-","--"][k],label=member)
-            ax.axhline(0,color="0.5",lw=.7);ax.set_ylabel("Paired difference (seed 123)")
-            ax.yaxis.set_major_locator(MaxNLocator(nbins=5));ax.yaxis.set_major_formatter(FuncFormatter(_tick_label))
-            ax.set_title(f"{chr(65+3*i+j)}   "+("SS5 F1 · E11 − D01","Long AP · I02 − E11")[j-1],loc="left",fontsize=9)
-        for ax in axes[i]:ax.set_xticks(range(6),labels,rotation=45)
-    attrition=[Line2D([],[],color=COLORS[j],marker=SHAPES[j],ms=4) for j in range(3)]
-    member=[Line2D([],[],color=COLORS[k],marker=SHAPES[k],ms=4,ls=["-","--"][k]) for k in range(2)]
-    fig.legend(attrition+member,["Candidates","Representatives","Exported",
-               "all shared targets","sequence absent from both frozen cohorts"],
-               ncol=5,frameon=False,loc="outside lower center",fontsize=7.5,handletextpad=.3,columnspacing=1.0)
-    write(fig,"PSQuarterSensitivity",check=True)
-
-
-def compact_ranks():
-    fig,axes=plt.subplots(1,2,figsize=(7.2,3.8),layout="constrained")
-    for ax,cohort in zip(axes,COHORTS):
-        rows=sorted((r for r in records("P5") if r["panel"]==cohort+" distribution"),key=lambda r:float(r["x"]))
-        ax.step([float(r["x"]) for r in rows],[float(r["y"]) for r in rows],where="post",color=COLORS[0])
-        ax.axvline(0,color="0.6",ls=":");ax.set_title(f"{cohort} · {len(rows):,} proteins",loc="left")
-        ax.set(xlabel="I02 − D01 accuracy (percentage points)",ylabel="Fraction of proteins")
-        for j,rank in enumerate(("10","50","90")):
-            target=next(r["target"] for r in records("PS9") if r["cohort"].startswith(cohort.lower()) and r["rank_percent"]==rank)
-            r=next(r for r in rows if r["target_id"]==target)
-            ax.plot(float(r["x"]),float(r["y"]),marker=SHAPES[j],color=COLORS[j],ls="none",label=f"{rank}%  {target}   {float(r['x']):+.2f} pp")
-        ax.legend(fontsize=7,loc="lower right",frameon=True)
-    write(fig,"PSCompactRanks")
 
 def _replay_approved_figure(name):
     """Rebuild the exact reviewed asset set before writing any requested output."""
@@ -525,8 +471,10 @@ def _replay_approved_figure(name):
     manifest_path = ROOT / "build/approved_supplementary_figure_replay.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
     spec = manifest[name]
-    script = ROOT / spec["script"]
-    receipt = Path(spec["source_receipt"])
+    script = (ROOT / spec["script"]).resolve()
+    receipt = (ROOT / spec["source_receipt"]).resolve()
+    if not all(p.is_relative_to(ROOT) for p in (script,receipt)):
+        raise ValueError("Unsafe manifest path")
     for path, expected in ((script, spec["script_sha256"]),
                            (receipt, spec["source_receipt_sha256"])):
         if digest(path) != expected:
@@ -574,31 +522,117 @@ def sac3_ss_track():
     _replay_approved_figure("FigS12_sac3_ss_track")
 
 
-ONLY = {"PSFixedAtlas": "fixed_checkpoints", "PSComponentAtlas": "components", "PSEventAtlas": "turn_events",
-        "PSQuarterSensitivity": "quarter_sensitivity", "PSCalibrationErrors": "calibration_and_errors"}
 
-ONLY.update({
-    "FigS4_candidate_ranks": "candidate_ranks",
-    "FigS5_seed_dataset_heatmap": "seed_dataset_heatmap",
-    "FigS10_full_distributions": "full_distributions",
-    "FigS12_sac3_ss_track": "sac3_ss_track",
-})
+import hashlib, math
+import numpy as np
+CURRENT = ['FigureS6_BD_current_fixed_SS3_checkpoints_per_seed.tsv', 'FigureS8_current_P1_D01_seed123_reliability.tsv', 'FigureS8_current_P1_D01_seed123_Viterbi_confusion.tsv', 'FigureS9_current_absolute_T_event_F1.tsv', 'FigureS9_current_paired_T_event_F1_intervals.tsv']
+INPUT_HASHES = {'FigureS6_BD_current_fixed_SS3_checkpoints_per_seed.tsv': 'dceeec4ba2a28fc047a051e20c171244a17c72565aa3c06d9047fe95adcfe6c0', 'FigureS9_current_absolute_T_event_F1.tsv': 'bbc2e128f3465e9bc8066a20a79984ab9bd2d95631b22cec7399c3a86adbfc61', 'FigureS9_current_paired_T_event_F1_intervals.tsv': '2113c1a666b481a2f315e11d96f476b4007b3aa2c479054052728a8784c952e9'}
+def read_current(i):
+    if CURRENT[i] in INPUT_HASHES and hashlib.sha256((ROOT/"figures/inputs"/CURRENT[i]).read_bytes()).hexdigest()!=INPUT_HASHES[CURRENT[i]]:
+        raise ValueError("Input digest mismatch: "+CURRENT[i])
+    with (ROOT/'figures/inputs'/CURRENT[i]).open(encoding='utf-8') as fp:
+        return list(csv.DictReader(fp,delimiter='\t'))
 
-if __name__ == "__main__" and "--only" in _sys.argv:
-    # Redraw selected collision-fixed figures only (2026-11-29); the full run below is unchanged.
-    for _name in _sys.argv[_sys.argv.index("--only") + 1:]:
-        globals()[ONLY[_name]]()
-    _sys.exit(0)
+def current_events():
+    a=read_current(3)
+    b=read_current(4)
+    names={"D01":"d01_ss","E11":"e11_joint","I02":"i02_contact"}
+    absolute=[]
+    paired=[]
+    for r in a:
+        truth,called,matched=(int(r[x]) for x in ("truth_events","called_events","matched_events"))
+        f1=2*matched/(truth+called)
+        assert 0<=matched<=min(truth,called) and abs(f1-float(r["F1"]))<=1e-12
+        absolute.append(dict(dataset=r["cohort"],run="next_p1_"+names[r["route"]]+"_seed"+r["seed"],
+                             mask=r["mask"],endpoint_tolerance=int(r["tolerance"]),F1=f1))
+    for r in b:
+        if r["resampling_unit"]!="PDB_entry_accession" or r["estimand"]!="seed_pooled":continue
+        point,lo,hi=[float(r[x]) for x in ("paired_F1_difference","ci95_low","ci95_high")]
+        assert lo<=point<=hi and all(math.isfinite(v) for v in (point,lo,hi))
+        assert r["sampled_draws"]=="5000"
+        paired.append(dict(dataset=r["cohort"],route_a="next_p1_"+names[r["route_a"]],route_b="next_p1_"+names[r["route_b"]],
+                           tolerance=int(r["tolerance"]),point_delta_F1_seed_pooled=point,ci95_low=lo,ci95_high=hi))
+    assert len(absolute)==len({(r["dataset"],r["run"],r["mask"],r["endpoint_tolerance"]) for r in absolute})==108
+    assert len(paired)==len({(r["dataset"],r["route_a"],r["route_b"],r["tolerance"]) for r in paired})==18
+    turn_events(absolute,paired)
 
-if __name__ == "__main__":
-    seed_panel()
-    matched_probes()
-    porter_channels()
+def write_values(output,name,rows):
+ keys=sorted(set().union(*(r.keys() for r in rows)))
+ p=output/(name+'_values.tsv')
+ with p.open('x',newline='') as f:
+  w=csv.DictWriter(f,keys,delimiter='\t',lineterminator='\n');w.writeheader();w.writerows(rows)
+ return p
+def write_figure(fig,name,output,audit,minimum):
+ audit(fig,name,minimum=minimum)
+ fig.savefig(output/(name+'.pdf'),metadata={'CreationDate':None,'ModDate':None})
+ fig.savefig(output/(name+'.png'),dpi=240,facecolor='white')
+ plt.close(fig)
+def quarters(output,root,audit):
+ ref={'path':'tables/main/quarterly_contact_delta_by_seed.tsv'}
+ ref['sha256']=hashlib.sha256((root/ref['path']).read_bytes()).hexdigest()
+ with (root/ref['path']).open() as fp:rows=list(csv.DictReader(fp,delimiter='\t'))
+ seeds=('123','2024','3407')
+ selected=[r for r in rows if r['seed'] in seeds and r['metric']=='AP_grouped' and r['range']=='Long' and r['subset'] in ('original','strict_non_overlapping')]
+ lookup={(r['cohort'],r['seed'],r['subset']):r for r in selected}
+ assert len(selected)==len(lookup)==72
+ from draw_main_figures import SEED_COLOR as colors, SEED_MARK as marks
+ fig,axes=plt.subplots(2,2,figsize=(7.05,5.2),layout='constrained')
+ fig.get_layout_engine().set(h_pad=.055,w_pad=.06,hspace=.12,wspace=.10)
+ accounting=[]
+ for col,prefix in enumerate(('pdb','cameo')):
+  cohorts=sorted({r['cohort'] for r in selected if r['cohort'].startswith(prefix+'_')})
+  assert len(cohorts)==6
+  labels=[c.split('_')[2].upper()[2:] for c in cohorts]
+  for seed in seeds:
+   for route,field,style in (('E11','e11','-'),('I02','i02','--')):
+    chosen=[lookup[c,seed,'original'] for c in cohorts]
+    vals=[float(r[field]) for r in chosen]
+    line,=axes[0,col].plot(range(6),vals,color=colors[seed],marker=marks[seed],ls=style,lw=1.05,ms=3.6,mfc='white' if route=='E11' else colors[seed])
+    np.testing.assert_array_equal(line.get_ydata(),vals)
+    for i,(c,r,v) in enumerate(zip(cohorts,chosen,vals)):
+     accounting.append(dict(panel=chr(65+col),kind='absolute_Long_AP',cohort=c,seed=seed,subset='original',route=route,source_field=field,x=i,plotted_value=repr(v),n_targets=r['n_targets'],metric='AP_grouped',range='Long',source_path=ref['path'],source_sha256=ref['sha256'],source_selector=json.dumps({'cohort':c,'seed':seed,'subset':'original','metric':'AP_grouped','range':'Long'},sort_keys=True)))
+   for subset,style in (('original','-'),('strict_non_overlapping','--')):
+    chosen=[lookup[c,seed,subset] for c in cohorts]
+    vals=[100*float(r['delta_i02_minus_e11']) for r in chosen]
+    for r in chosen:assert abs(float(r['i02'])-float(r['e11'])-float(r['delta_i02_minus_e11']))<1e-12
+    line,=axes[1,col].plot(range(6),vals,color=colors[seed],marker=marks[seed],ls=style,lw=1.05,ms=3.6,mfc=colors[seed] if subset=='original' else 'white')
+    np.testing.assert_array_equal(line.get_ydata(),vals)
+    for i,(c,r,v) in enumerate(zip(cohorts,chosen,vals)):
+     accounting.append(dict(panel=chr(67+col),kind='overlap_sensitivity_Long_AP_delta',cohort=c,seed=seed,subset=subset,route='I02 - E11',source_field='delta_i02_minus_e11',x=i,plotted_value=repr(v),n_targets=r['n_targets'],metric='AP_grouped',range='Long',source_path=ref['path'],source_sha256=ref['sha256'],source_selector=json.dumps({'cohort':c,'seed':seed,'subset':subset,'metric':'AP_grouped','range':'Long'},sort_keys=True)))
+  for ri in range(2):
+   ax=axes[ri,col];ax.set_xticks(range(6),labels,rotation=45)
+   ax.tick_params(labelsize=8);ax.yaxis.set_major_locator(MaxNLocator(nbins=4));ax.yaxis.set_major_formatter(FuncFormatter(lambda x,pos:format(x,'.3f').rstrip('0').rstrip('.')))
+   ax.set_title(chr(65+col+2*ri)+'  '+prefix.upper()+(' absolute Long AP' if ri==0 else ' overlap sensitivity'),loc='left',fontsize=8.5)
+   ax.set_ylabel('Mean per-protein Long AP' if ri==0 else 'I02 - E11 Long AP (pp)',fontsize=8)
+   if ri==1:ax.axhline(0,color='.5',lw=.7)
+ handles=[Line2D([],[],ls='',color=colors[s],marker=marks[s],ms=4,label='seed '+s) for s in seeds]
+ fig.legend(handles=handles,loc='outside upper center',ncols=3,frameon=False,fontsize=8)
+ handles=[Line2D([],[],color='#3b4652',ls=st,label=label) for st,label in (('-','A/B: E11'),('--','A/B: I02'),('-','C/D: common'),('--','C/D: strict non-overlapping'))]
+ fig.legend(handles=handles,loc='outside lower center',ncols=2,frameon=False,fontsize=8)
+ assert len(accounting)==144 and {r['seed'] for r in accounting}==set(seeds)
+ write_figure(fig,'PSQuarterSensitivity',output,audit,7.5)
+ write_values(output,'PSQuarterSensitivity',accounting)
 
-    fixed_checkpoints()
-    distance_weights()
-    components()
-    turn_events()
-    quarter_overlap()
-    rank_examples()
-    reviewer_figures()
+HANDLERS = {
+    'PSReadout':reviewer_figures,
+    'PSFixedAtlas':lambda:fixed_checkpoints(read_current(0)),
+    'PSComponentAtlas':components,
+    'PSCalibrationErrors':lambda:calibration_and_errors(read_current(1),read_current(2)),
+    'PSEventAtlas':current_events,
+    'PSQuarterSensitivity':lambda:quarters(OUTPUT, ROOT, audit),
+    'FigS4_candidate_ranks':candidate_ranks,
+    'FigS5_seed_dataset_heatmap':seed_dataset_heatmap,
+    'FigS10_full_distributions':full_distributions,
+    'FigS12_sac3_ss_track':sac3_ss_track,
+}
+if __name__ == '__main__':
+    import argparse
+    ap=argparse.ArgumentParser()
+    ap.add_argument('--only',choices=list(HANDLERS),nargs='+')
+    ap.add_argument('--output',type=Path,required=True)
+    args=ap.parse_args()
+    OUTPUT=args.output.resolve()
+    OUTPUT.mkdir(parents=True,exist_ok=True)
+    for name in (args.only or HANDLERS):
+        plt.rcParams.update(BASE_STYLE)
+        HANDLERS[name]()

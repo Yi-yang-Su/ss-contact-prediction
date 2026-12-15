@@ -1,0 +1,16 @@
+{
+  "outputs": [
+    {
+      "path": "figures/inputs/FigureS10_AB_current_contact_AP_full_axis.tsv",
+      "sha256": "915c1095d13605f07c01d3ec0ec194ddee21e29e17be53b1dea9fe1224fe2e9e"
+    },
+    {
+      "path": "figures/inputs/FigureS10_CD_current_SS5_accuracy_steps.tsv",
+      "sha256": "fd5c48de8d2ce315714d1b6b3e7da3601684bf8b82be5e755b8d527d371d3b91"
+    },
+    {
+      "path": "figures/inputs/FigureS10_CD_current_SS5_percentile_candidates.tsv",
+      "sha256": "a979d8cfe4cdb3f2dfac4be7f7125bbddb0ce5fa3baad06e987b7ee2dc75e13a"
+    }
+  ]
+}

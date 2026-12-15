@@ -1,7 +1,8 @@
 """Queue all 33 authorized pair fits; each launch requires train/eval memory receipts."""
 from pathlib import Path
 import os,sys,csv,json,hashlib,datetime,subprocess,time,traceback,copy
-RUN=Path(__file__).resolve().parents[1];D=RUN/'prepared/training_design_attempt002';OUT=RUN/'outputs/pair_training_queue_attempt001';PY='<DATA_ROOT>/miniconda3/envs/max_ent_distogram/bin/python';UUID='GPU-1aa54b95-f9d4-dcc0-e5b8-67acf185f67f'
+from runtime_device import device_id, interpreter
+RUN=Path(__file__).resolve().parents[1];D=RUN/'prepared/training_design_attempt002';OUT=RUN/'outputs/pair_training_queue_attempt001';PY=interpreter();UUID=device_id()
 def now():return datetime.datetime.now().astimezone().isoformat()
 def sha(p):
  h=hashlib.sha256()
@@ -63,13 +64,14 @@ def main():
    eval_terminal=RUN/'outputs/pair_evaluation_resource_probe_attempt001/receipt.json'
    if eval_terminal.exists() and gate is None:write(OUT/'state.json',dict(at=now(),status='gate_failed_requires_review',job=job,pid=os.getpid(),resource=resource));return
    write(OUT/'state.json',dict(at=now(),status='waiting_for_passed_resource_gates_and_exclusive_L40',job=job,pid=os.getpid(),resource=resource,completed=len(results)));time.sleep(30)
-  env=dict(os.environ,CUDA_VISIBLE_DEVICES=UUID,PYTHONDONTWRITEBYTECODE='1',OMP_NUM_THREADS='8',MKL_NUM_THREADS='8',OPENBLAS_NUM_THREADS='8',TORCH_HOME='<PROJECT_ROOT>/literature_baselines/cache/torch',TMPDIR=str(RUN/'tmp'),XDG_CACHE_HOME=str(RUN/'cache'));start=now()
+  env=dict(os.environ,CUDA_VISIBLE_DEVICES=UUID,PYTHONDONTWRITEBYTECODE='1',OMP_NUM_THREADS='8',MKL_NUM_THREADS='8',OPENBLAS_NUM_THREADS='8',TORCH_HOME=os.environ.get('TORCH_HOME',str(Path.home()/'.cache'/'torch')),TMPDIR=str(RUN/'tmp'),XDG_CACHE_HOME=str(RUN/'cache'));start=now()
   with (OUT/(job+'.log')).open('w') as log:
    p=subprocess.Popen([PY,'-u',str(Path(__file__).resolve()),'--child',job],env=env,stdout=log,stderr=subprocess.STDOUT)
    while p.poll() is None:write(OUT/'state.json',dict(at=now(),status='training',job=job,pid=os.getpid(),child_pid=p.pid,completed=len(results),total=33,launch_resource=resource));time.sleep(30)
   result=dict(job=job,start=start,end=now(),exit_code=p.returncode);results.append(result);write(OUT/'progress.json',results)
   if p.returncode:write(OUT/'state.json',dict(at=now(),status='failed_requires_review',job=job,pid=os.getpid()));return
  write(OUT/'receipt.json',dict(at=now(),status='thirty_three_pair_fits_complete_pending_scientific_audit',runs=results))
+if __name__=='__main__' and not UUID: raise SystemExit('Set CUDA_VISIBLE_DEVICES to one assigned GPU before running')
 if __name__=='__main__':
  try:
   if len(sys.argv)>1:child(sys.argv[2])

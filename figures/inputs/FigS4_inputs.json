@@ -1,0 +1,16 @@
+{
+  "inputs": [
+    {
+      "path": "figures/inputs/Figure_S4_complete_and_memory_limited_panel_rank_sources.tsv",
+      "sha256": "9f7257165aca1e0cea6ebe12b574f9aa5e726f2c7c6cd785cfaf2cef2f0364b0"
+    },
+    {
+      "path": "figures/inputs/FigureS4_rank_correlations_independent_current_source.tsv",
+      "sha256": "73f58889e862de2f56804758c4b271de59d58368ddba881d0065a4c2a6f9fbee"
+    },
+    {
+      "path": "figures/inputs/FigS4_counts.json",
+      "sha256": "32419b001b441be8df08734876b65a47cc4e2338e85e63b3be7d6b299273b9f6"
+    }
+  ]
+}

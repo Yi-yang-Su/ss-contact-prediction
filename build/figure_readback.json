@@ -1,0 +1,97 @@
+{
+  "as_printed/Fig1_architecture.pdf": [
+    1016,
+    670,
+    "dd3e8462a92d9400ced986a51e3c2f43f3cc5075d9d10b36df5ef3aa1fa776c6"
+  ],
+  "as_printed/Fig2_matched_ss.pdf": [
+    1016,
+    555,
+    "99fa842b735c9367ed7e00181f612a57bf98a90dfbd672d77c9d98bd1cf9f242"
+  ],
+  "as_printed/Fig3_class_confusion_contact.pdf": [
+    1016,
+    677,
+    "a929a2836205d3bdef1545966d5a0845d38c2a83757e3b3d70198c6ce3f747a4"
+  ],
+  "as_printed/Fig4_ecdf_matrix.pdf": [
+    1016,
+    605,
+    "62834bfd8105e3a3c21594bbb83c4f2c497a123d5786d298f962458efcfd1d39"
+  ],
+  "as_printed/Fig5_mechanism_sac3.pdf": [
+    1016,
+    562,
+    "5bd7a8406eb75109e474b3699c0d07c0401bda4300f4a013972bc33ae7ec8181"
+  ],
+  "as_printed/Fig6_quarterly_trends.pdf": [
+    1016,
+    461,
+    "a3dca15a8308b58800ab5339006dbb1c219ecfa4681ad81ac8764dde6c7f8d77"
+  ],
+  "as_printed/FigS10_full_distributions.pdf": [
+    1016,
+    692,
+    "fa88406606ed38e4a1336d1bbf53cc06bb62091f0659452d07a4999e16048163"
+  ],
+  "as_printed/FigS12_sac3_ss_track.pdf": [
+    1016,
+    864,
+    "953d4fff5bda3b336fa08845f5a65ba2dd0b39a64115db0caaa59869239d9e1f"
+  ],
+  "as_printed/FigS13_9nh1a_contact_case.pdf": [
+    1016,
+    605,
+    "68a764b594ef1fa081a206b222ceed1f1235c89587093ca935a540cc236ac676"
+  ],
+  "as_printed/FigS4_candidate_ranks.pdf": [
+    1016,
+    843,
+    "03328edba41b5e2578caa97506f2822f9ff5380466dcd663d296617be02052dd"
+  ],
+  "as_printed/FigS5_seed_dataset_heatmap.pdf": [
+    1016,
+    814,
+    "a963aac926d8bb0b488431a89336ba255b1eadd81e368ea903f3d1b48bfcdf91"
+  ],
+  "as_printed/PS11.pdf": [
+    1023,
+    1010,
+    "e6bf97cd5cfb84b7e21aeed7900cb005cd8a6ec81b57d5862ab0cd10352e992b"
+  ],
+  "as_printed/PSCalibrationErrors.pdf": [
+    1023,
+    764,
+    "e5ad4449526e227947f0b36e6e7c0e7f9d4eec475877764ee4db8cb2deab4012"
+  ],
+  "as_printed/PSComponentAtlas.pdf": [
+    1037,
+    706,
+    "fbd27d156822464e3372f271b1ef3e1e00c53ded66d181a48a2236cb48e5ab58"
+  ],
+  "as_printed/PSEventAtlas.pdf": [
+    1016,
+    735,
+    "111b37c84aa70dc9736c8261a9cf71fd2bd497a891688a9e034bdfdaf05a9bec"
+  ],
+  "as_printed/PSExternalContact.pdf": [
+    925,
+    598,
+    "ca169b1b961650c76ae5e135edf3ba2f6ab14e5e523c2612090db7de689499da"
+  ],
+  "as_printed/PSFixedAtlas.pdf": [
+    1016,
+    720,
+    "f6179023672bbf8b26f998bf28e2a2ca0b13d9cb2d4ec6b7a925bcaedec5c709"
+  ],
+  "as_printed/PSQuarterSensitivity.pdf": [
+    1016,
+    749,
+    "6e760e6c9b774906b16fda101880ea7208c33111f4d9d1c5535a5e03cebdbe9a"
+  ],
+  "as_printed/PSReadout.pdf": [
+    925,
+    613,
+    "44083bf58a92019dbf819237684d585d8d6e2737e09fc8d5b7c872c96629e47b"
+  ]
+}

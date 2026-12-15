@@ -2,54 +2,44 @@
 
 Secondary-structure and contact prediction across training routes, residue classes and contact ranges
 
-**Release v1.0.0 — Frozen data lock (2026-12-11).** Scientific tables, the ten-sheet supplementary workbook, and the 50-checkpoint manifest are frozen for immutable `v1.0.0` release and Zenodo archiving. See `docs/PHASE_B_STATUS.json` for lock provenance.
+[Version 1.0.1 source](https://github.com/Yi-yang-Su/ss-contact-prediction/tree/v1.0.1) · [Release files](https://github.com/Yi-yang-Su/ss-contact-prediction/releases/tag/v1.0.1) · [Changes](CHANGELOG.md) · [Citation](CITATION.cff)
 
-- **GitHub repository (immutable tag `v1.0.0`)**: https://github.com/Yi-yang-Su/ss-contact-prediction
-- **Zenodo archival record & DOI (version `1.0.0`)**: https://doi.org/10.5281/zenodo.25076951
-- **Companion study (`ss_upper_limit`)**: bioRxiv `BIORXIV/2026/772497` (CC BY 4.0); GitHub https://github.com/Yi-yang-Su/ss-contact-upper; Zenodo https://doi.org/10.5281/zenodo.24857099
+## What this version covers
 
-## Contents and scope
+The 11 December 2026 study freeze includes the original nine P1 checkpoints and 55 other fitted models. The 64 checkpoints cover all 46 configurations included in supplementary Table S6. The full PDB and CAMEO cohorts contain 376 and 3,050 proteins. The common sets contain 369 and 2,869. See [study scope](docs/SCOPE.md) for the comparisons.
 
-- `code/models`, `code/data`, `code/training` and `code/evaluation` preserve modelling and evaluation source.
-- `code/build` contains captured figure/workbook producers; rendered figures are excluded.
-- `configs/p1` contains nine D01/E11/I02 configurations with seeds 123, 2024 and 3407.
-- `configs/refits` contains the 41 declared historical/control/refit configurations (including all 4 P0 3-seed mechanistic refits).
-- `manifests` contains checkpoint identities, external-container hashes and ID-only cohort lists.
-- `tables` and `figures/values` retain frozen `v1.0.0` processed tables and numerical figure records.
+The [figure index](docs/DISPLAY_INDEX.tsv) maps the current figure numbers to the display data or diagram scripts. The processed inputs reproduce the 10-sheet workbook and 19 figures without training or inference. Follow the [tested rebuild procedure](code/REPRODUCE.md) in a clean checkout. Model evaluation requires separate data and the matching ESM-2 backbone. The [data guide](manifests/DATA_SOURCES.md) explains how to retrieve source material, match the frozen cohorts and check the expected hashes. It also explains the limits of independent reconstruction.
 
-Release `v1.0.0` freezes all scientific tables, the ten-sheet workbook (`tables/supplementary/Additional_file_2_Supplementary_Tables.xlsx`) and the 50-checkpoint manifest from the unified clean re-evaluation lock (`full_4p0`).
-Compilation, contracts and hashes do not prove full replay, scientific acceptance or biological validation.
-Paired main supports are 369 PDB / 2,869 CAMEO; full SS rosters are 376 / 3,050.
-Registered quarterly nonoverlap is not a new claim of no training exposure.
+## Files and verification
 
-## Weight distribution: two external channels, no binaries in Git
+Use the versioned code ZIP or a checkout of the tag. The ZIP and the checkout have the same tracked files. From the directory containing the downloaded assets, check their integrity before extraction.
 
-Git stores only `manifests/checkpoints.tsv`. The 9 P1 and 41 declared refit checkpoint files (50 weights total, 2.01 GB) are distributed outside the Git worktree via two mirrored external channels:
+~~~sh
+sha256sum -c SHA256SUMS_v1.0.1.txt
+mkdir -p resources
+tar -xf weights_v1.0.1_part01-of-02.tar -C resources
+tar -xf weights_v1.0.1_part02-of-02.tar -C resources
+tar -xf initialization_v1.0.1.tar -C resources
+unzip ss-contact-prediction-v1.0.1.zip
+cd ss-contact-prediction-v1.0.1
+sha256sum -c SHA256SUMS
+python3 -B code/evaluation/verify_public_bundle.py --root .
+python3 -B code/evaluation/verify_weight_inputs.py --weights ../resources/weights --teachers ../resources/teacher_inputs
+~~~
 
-- **GitHub Release `v1.0.0`**: https://github.com/Yi-yang-Su/ss-contact-prediction/releases/tag/v1.0.0
-- **Zenodo record `25076951`**: https://doi.org/10.5281/zenodo.25076951 (`weights_50_v1.0.0.tar`)
+The TARs are independent archives. Each study run is in exactly one of the two weight files. Four model-only initialization inputs are stored separately for 37 dependent runs. The [checkpoint manifest](manifests/checkpoints.tsv) gives the archive name, member path, run, seed, configuration, source and distribution digests. The [initialization manifest](manifests/teacher_dependencies.tsv) links each dependency to its distinct model-only export. A final D01 checkpoint at the same seed cannot replace it. The original hashes in Table S1 identify training outputs. Verify distributed bytes against the distribution columns.
 
-Every row in `manifests/checkpoints.tsv` provides filename, bytes, `n_params`, SHA-256 and both `release_asset` / `zenodo_asset` markers. Verify downloads from either channel against `manifests/checkpoints.tsv`, including after extracting `weights_50_v1.0.0.tar`.
+## Example configuration check
 
-`n_params` counts serialized model-parameter tensor elements excluding running-statistic buffers.
-Frozen backbone parameters absent from a checkpoint are excluded; this does not assert the current
-trainability of every stored tensor. Native checkpoint selections are preserved.
-Obtain omitted pretrained backbones under their upstream terms.
+From the source directory, the following example checks local binaries and writes a new configuration outside the repository. Use a fresh runtime filename. The inference-only flag skips the training-directory check. This command does not run the model.
 
-## Licences, reproduction and provenance
+~~~sh
+mkdir -p ../runtime
+python3 -B code/evaluation/resolve_checkpoint.py reference_i02_contact_seed123 --weights ../resources/weights --teachers ../resources/teacher_inputs --data ../resources/data --output ../runtime --write ../runtime/runtime.json --inference-only
+~~~
 
-Start with `code/REPRODUCE.md`. Original code is MIT (`LICENSE`); original processed tables and manifests
-are CC BY 4.0 (`tables/LICENSE` and `manifests/LICENSE`). Upstream data, pretrained backbones,
-third-party methods and weights retain their own terms; see `manifests/DATA_SOURCES.md` and `docs/SCOPE.md`.
+The [environment record](docs/ENVIRONMENT.md) separates display replay from model evaluation. Legacy queue drivers and archived file names document historical procedures. They depend on their original runtime manifests. Do not use a historical driver as a general-purpose benchmark entry point.
 
-The archived `code/build/build_supplementary_tables.py` retains its historical source annotation (`Target 2026-12-05 20:00`) verbatim; the formal frozen data lock date is `2026-12-11` (`full_4p0`), as recorded in `docs/PHASE_B_STATUS.json` and `docs/SOURCE_PROVENANCE.tsv`.
+## Terms
 
-## Integrity verification
-
-Run the offline integrity verifier on a clean clone (`git clone -c core.autocrlf=false https://github.com/Yi-yang-Su/ss-contact-prediction.git`):
-
-```bash
-python3 code/evaluation/verify_public_bundle.py
-```
-
-All tracked file checksums are locked in `SHA256SUMS` (LF line endings). Do not move or overwrite tag `v1.0.0`; any subsequent post-release update uses a new immutable tag (for example, `v1.0.1`).
+Original code is licensed under [MIT](LICENSE). Original processed tables, metadata and checkpoint contributions, including the four initialization exports, are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party inputs and pretrained components retain their own terms. No rights to third-party inputs are granted by the file lists. The original HDF5 files, sequences, structure archives and ESM backbone are excluded.

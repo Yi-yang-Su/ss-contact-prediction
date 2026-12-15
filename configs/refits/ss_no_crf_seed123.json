@@ -4,7 +4,7 @@
   },
   "data": {
     "batch_size": 2,
-    "data_dir": "<PROJECT_ROOT>/status/submission_followup_20261119/20261119T114803/inputs/frozen_hdf5_attempt002/CATH",
+    "data_dir": "<DATA_ROOT>/CATH",
     "external_test_dir": null,
     "external_test_sets": [],
     "min_length": 30,
@@ -81,7 +81,7 @@
     "type": "AdamW",
     "weight_decay": 0.01
   },
-  "output_dir": "<PROJECT_ROOT>/status/submission_followup_20261119/20261119T114803/training_attempt002/ss_no_crf_seed123",
+  "output_dir": "<OUTPUT_ROOT>/ss_no_crf_seed123",
   "scheduler": {
     "min_lr_ratio": 0.02,
     "type": "cosine_warmup",

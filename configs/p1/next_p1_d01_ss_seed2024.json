@@ -4,53 +4,53 @@
   },
   "data": {
     "batch_size": 2,
-    "data_dir": "<PROJECT_ROOT>/hdf5_dataset/cath35_pdb_mapping_dssp_hdf5",
-    "external_test_dir": "ss_prediction/hdf5_dataset/cameo_ligand_hdf5",
+    "data_dir": "<DATA_ROOT>/cath35_pdb_mapping_dssp_hdf5",
+    "external_test_dir": "<DATA_ROOT>/cameo_ligand_hdf5",
     "external_test_sets": [
       {
-        "data_dir": "ss_prediction/hdf5_dataset/cameo_ligand_hdf5",
+        "data_dir": "<DATA_ROOT>/cameo_ligand_hdf5",
         "display_name": "CAMEO Ligand",
         "group": "auxiliary",
         "name": "cameo"
       },
       {
-        "data_dir": "ss_prediction/hdf5_dataset/upper_limit_cb513_hdf5",
+        "data_dir": "<DATA_ROOT>/upper_limit_cb513_hdf5",
         "display_name": "CB513",
         "group": "legacy",
         "name": "cb513"
       },
       {
-        "data_dir": "ss_prediction/hdf5_dataset/upper_limit_ts115_hdf5",
+        "data_dir": "<DATA_ROOT>/upper_limit_ts115_hdf5",
         "display_name": "TS115",
         "group": "legacy",
         "name": "ts115"
       },
       {
-        "data_dir": "ss_prediction/hdf5_dataset/upper_limit_casp13_full_hdf5",
+        "data_dir": "<DATA_ROOT>/upper_limit_casp13_full_hdf5",
         "display_name": "CASP13 Full",
         "group": "legacy",
         "name": "casp13_full"
       },
       {
-        "data_dir": "ss_prediction/hdf5_dataset/upper_limit_casp14_full_hdf5",
+        "data_dir": "<DATA_ROOT>/upper_limit_casp14_full_hdf5",
         "display_name": "CASP14 Full",
         "group": "main",
         "name": "casp14_full"
       },
       {
-        "data_dir": "ss_prediction/hdf5_dataset/upper_limit_casp15_hdf5",
+        "data_dir": "<DATA_ROOT>/upper_limit_casp15_hdf5",
         "display_name": "CASP15",
         "group": "main",
         "name": "casp15"
       },
       {
-        "data_dir": "ss_prediction/hdf5_dataset/upper_limit_casp16_hdf5",
+        "data_dir": "<DATA_ROOT>/upper_limit_casp16_hdf5",
         "display_name": "CASP16",
         "group": "main",
         "name": "casp16"
       },
       {
-        "data_dir": "ss_prediction/hdf5_dataset/pdb_timesplit_nr25_hdf5",
+        "data_dir": "<DATA_ROOT>/pdb_timesplit_nr25_hdf5",
         "display_name": "PDB Time-Split NR25",
         "group": "main",
         "name": "pdb_timesplit_nr25"
@@ -125,7 +125,7 @@
     "type": "AdamW",
     "weight_decay": 0.01
   },
-  "output_dir": "<PROJECT_ROOT>/checkpoints/ss_contact_joint_hegtc/next_p1_d01_ss_seed2024",
+  "output_dir": "<OUTPUT_ROOT>/next_p1_d01_ss_seed2024",
   "scheduler": {
     "min_lr_ratio": 0.02,
     "type": "cosine_warmup",

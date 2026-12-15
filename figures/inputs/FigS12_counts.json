@@ -1,0 +1,16 @@
+{
+  "SS5_correct": {
+    "next_p1_d01_ss_seed123": 349,
+    "next_p1_d01_ss_seed2024": 367,
+    "next_p1_d01_ss_seed3407": 372,
+    "next_p1_e11_joint_seed123": 328,
+    "next_p1_e11_joint_seed2024": 372,
+    "next_p1_e11_joint_seed3407": 372,
+    "next_p1_i02_contact_seed123": 325,
+    "next_p1_i02_contact_seed2024": 360,
+    "next_p1_i02_contact_seed3407": 372,
+    "ss_no_crf_seed123": 362,
+    "ss_no_crf_seed2024": 369,
+    "ss_no_crf_seed3407": 373
+  }
+}

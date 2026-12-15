@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this code, processed tables or checkpoints, please cite version 1.0.0 and the accompanying Zenodo archival DOI."
+message: "Please cite this software version and the associated data record when using the processed data or checkpoints."
 title: "Secondary-structure and contact prediction across training routes, residue classes and contact ranges"
 type: software
 authors:
@@ -9,6 +9,5 @@ authors:
     orcid: "https://orcid.org/0009-0002-5660-2126"
 license: MIT
 repository-code: "https://github.com/Yi-yang-Su/ss-contact-prediction"
-doi: "10.5281/zenodo.25076951"
-version: "1.0.0"
-date-released: "2026-12-11"
+url: "https://github.com/Yi-yang-Su/ss-contact-prediction/tree/v1.0.1"
+version: "1.0.1"

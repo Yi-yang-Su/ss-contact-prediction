@@ -1,7 +1,8 @@
 """Queue all 33 authorized pair fits; each launch requires train/eval memory receipts."""
 from pathlib import Path
 import os,sys,csv,json,hashlib,datetime,subprocess,time,traceback,copy
-RUN=Path(__file__).resolve().parents[1];D=RUN/'prepared/training_design_attempt002';OUT=RUN/'outputs/pair_training_queue_attempt001';PY='<DATA_ROOT>/miniconda3/envs/max_ent_distogram/bin/python';UUID='GPU-1aa54b95-f9d4-dcc0-e5b8-67acf185f67f'
+from runtime_device import device_id, interpreter
+RUN=Path(__file__).resolve().parents[1];D=RUN/'prepared/training_design_attempt002';OUT=RUN/'outputs/pair_training_queue_attempt001';PY=interpreter();UUID=device_id()
 def now():return datetime.datetime.now().astimezone().isoformat()
 def sha(p):
  h=hashlib.sha256()
@@ -110,5 +111,6 @@ def retry_main():
     return run.returncode
 
 
+if __name__=='__main__' and not UUID: raise SystemExit('Set CUDA_VISIBLE_DEVICES to one assigned GPU before running')
 if __name__=='__main__':
     raise SystemExit(retry_main())

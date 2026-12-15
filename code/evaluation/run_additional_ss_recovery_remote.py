@@ -2,7 +2,8 @@
 from pathlib import Path
 import os,sys,json,csv,hashlib,datetime,subprocess,time,traceback,importlib.util
 sys.dont_write_bytecode=True
-RUN=Path(__file__).resolve().parents[1];D=RUN/'prepared/training_design_attempt002';OUT=RUN/'outputs/additional_ss_training_queue_attempt002';DEST=RUN/'training_additional_ss_attempt002';OLD=RUN/'training_additional_ss_attempt001';PY='<DATA_ROOT>/miniconda3/envs/max_ent_distogram/bin/python';UUID='GPU-c1016987-885e-2827-db31-e930c1f1fd9d'
+from runtime_device import device_id, interpreter
+RUN=Path(__file__).resolve().parents[1];D=RUN/'prepared/training_design_attempt002';OUT=RUN/'outputs/additional_ss_training_queue_attempt002';DEST=RUN/'training_additional_ss_attempt002';OLD=RUN/'training_additional_ss_attempt001';PY=interpreter();UUID=device_id()
 def now():return datetime.datetime.now().astimezone().isoformat()
 def sha(p):
  h=hashlib.sha256()
@@ -12,7 +13,7 @@ def sha(p):
 def write(p,x):
  q=p.with_suffix(p.suffix+'.tmp');q.write_text(json.dumps(x,indent=2,default=str)+'\n');q.replace(p)
 def base_module():
- p=RUN/'scripts/run_additional_ss_training_remote.py';assert sha(p)=='506d4223a98b7ec7eae88bff8c182f4c3fc5f7d98e34a8f1e2c5fac94871c2ad';spec=importlib.util.spec_from_file_location('original_queue',p);base=importlib.util.module_from_spec(spec);spec.loader.exec_module(base);return base
+ p=RUN/'scripts/run_additional_ss_training_remote.py';assert sha(p)=='506d4223a98b7ec7eae88bff8c182f4c3fc5f7d98e34a8f1e2c5fac94871c2ad';spec=importlib.util.spec_from_file_location('original_queue',p);base=importlib.util.module_from_spec(spec);spec.loader.exec_module(base);base.UUID=UUID;base.PY=PY;return base
 def controls():
  p=RUN/'outputs/training_rng_control_attempt001/receipt.json';c=json.loads(p.read_text());assert c['status']=='pass_CPU_epoch_boundary_rng_sidecar_control' and c['toy_epoch_boundary_exact_replay'];assert sha(RUN/'scripts/training_rng_receipt.py')==c['helper_sha256'];return sha(p)
 def ready(base):
@@ -55,7 +56,7 @@ def main():
    ok,resource=ready(base)
    if ok:break
    write(OUT/'state.json',dict(at=now(),status='waiting_for_exclusive_A6000_after_OOM_review',job=job,pid=os.getpid(),resource=resource,completed=len(results),total=len(all_jobs)));time.sleep(30)
-  env=os.environ.copy();env.update(CUDA_VISIBLE_DEVICES=UUID,PYTHONDONTWRITEBYTECODE='1',TORCH_HOME='<PROJECT_ROOT>/literature_baselines/cache/torch',XDG_CACHE_HOME=str(RUN/'cache'),TMPDIR=str(RUN/'tmp'))
+  env=os.environ.copy();env.update(CUDA_VISIBLE_DEVICES=UUID,PYTHONDONTWRITEBYTECODE='1',TORCH_HOME=os.environ.get('TORCH_HOME',str(Path.home()/'.cache'/'torch')),XDG_CACHE_HOME=str(RUN/'cache'),TMPDIR=str(RUN/'tmp'))
   for k in ['OMP_NUM_THREADS','MKL_NUM_THREADS','OPENBLAS_NUM_THREADS','NUMEXPR_NUM_THREADS']:env[k]='8'
   start=now();command=[PY,'-u',str(Path(__file__).resolve()),'--child',job]
   with (OUT/(job+'.log')).open('w') as log:
@@ -64,6 +65,7 @@ def main():
   results.append(dict(job=job,start=start,end=now(),exit_code=p.returncode,command=command));write(OUT/'progress.json',results)
   if p.returncode:write(OUT/'state.json',dict(at=now(),status='failed_requires_review',job=job,pid=os.getpid()));return
  write(OUT/'receipt.json',dict(at=now(),status='eighteen_training_jobs_completed_pending_scientific_audit',runs=results));write(OUT/'state.json',dict(at=now(),status='eighteen_training_jobs_completed_pending_scientific_audit',pid=os.getpid()))
+if __name__=='__main__' and not UUID: raise SystemExit('Set CUDA_VISIBLE_DEVICES to one assigned GPU before running')
 if __name__=='__main__':
  try:
   if len(sys.argv)>1:child(sys.argv[2])

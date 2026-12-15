@@ -1,20 +1,4 @@
-"""Draw main Figures 2-6 from the clean re-evaluation tables (TSV contract v1, 2026-11-27).
-
-Source tables live in S/supplementary/data/clean_reeval_20261205/ (OUT). Their names and columns follow
-Codex's assemble_clean_deterministic_reeval_20261205_v2.py (files 1-6 of task-order section 2.4) plus two
-C3 deliverables whose schema is ASSUMED here until Codex delivers them (external_matched_frozen_and_public.tsv,
-sac3_8u8d_contact_overlay.tsv); the assumed columns are listed in CONTRACT and must be confirmed.
-
-Modes
-  --check               validate files, columns and required keys only; draws nothing
-  --synthetic DIR       write a random SYNTHETIC fixture to DIR/fixture and render watermarked test figures
-                        to DIR (layout testing only; never copy these numbers anywhere)
-  --preview DIR     render watermarked figures from OUT tables in the candidate directory into DIR
-  (no option)           final mode: requires OUT/FREEZE_MANIFEST.json whose SHA-256 entries match every table
-                        used, then writes figures/publication/Fig2..Fig6 (.png, .pdf, _values.tsv)
-No number is written by hand: every plotted value, interval and n is read from a table and logged in the
-figure's _values.tsv with its source file, selector and source SHA-256.
-"""
+"""Rebuild Figures 2–6 from the r17 inputs. --check validates only. --preview and --synthetic watermark outputs."""
 import argparse
 import csv
 import gzip
@@ -33,16 +17,15 @@ from matplotlib.lines import Line2D
 from matplotlib.ticker import MaxNLocator
 from matplotlib.text import Text
 
-ROOT = Path(os.environ.get('SUBMISSION_ROOT') or Path(__file__).resolve().parents[2])
-sys.path.insert(0, str(ROOT / 'code/build'))
+ROOT = Path(__file__).resolve().parents[2]
 from publication_style import prepare_figure, ROUTES as ROUTE_COLOR, INK, EDGE, GRID  # noqa: E402
 
 OUT = ROOT / 'tables/main'
-PUB = ROOT / 'figures/generated'
+PUB = ROOT / 'figures/publication'
 WIDTH = 7.05
 PAGES = {'A4': 11.69, 'Letter': 11.0}
 MAX_PAGE_FRACTION = 0.43
-MIN_PT = 7.0
+MIN_PT = 7.75
 T975_DF2 = 4.302652729696142   # identical to compute_track_20261127_C2_paired_statistics.T_975_DF2
 
 MAIN = ('pdb_timesplit_2025_02_nr25', 'cameo_timesplit_2025_02_nr25')
@@ -64,10 +47,11 @@ RANGE_SHORT = {'Short': 'short 6–11', 'Medium': 'medium 12–23', 'Long': 'lon
 signed = lambda x, d=3: ('{:+.%df}' % d).format(x).replace('-', '−')
 CONTRASTS = (('E11_minus_D01', 'E11 − D01'), ('I02_minus_D01', 'I02 − D01'), ('I02_minus_E11', 'I02 − E11'))
 EXTERNAL = (('ESM-2 native', 'd'), ('SPOT-Contact-LM', 'x'), ('PCP-GC-LM', '*'))
-MECH = (('next_i02_contact_esm_attention_res2d_triangle_c64_b4', 'next_i01_contact_embedding_pair_res2d_triangle_c64_b4',
-         'I02 − I01'),
-        ('dora_i02_all33_seed123', 'reference_i02_contact_seed123', 'All-33 − I02'),
-        ('i02_plus_rel_dist_seed123', 'reference_i02_contact_seed123', '+rel. dist. − I02'))
+HISTORICAL = ('next_i02_contact_esm_attention_res2d_triangle_c64_b4',
+              'next_i01_contact_embedding_pair_res2d_triangle_c64_b4', 'I02 − I01\n(seed 42)')
+MECH_FULL_4P0 = (HISTORICAL,
+                 ('dora_i02_all33_seed', P1['I02'], 'All-33 − I02\n(3 seeds)'),
+                 ('i02_plus_rel_dist_seed', P1['I02'], '+rel. dist. − I02\n(3 seeds)'))
 NOCRF, D01REF = 'ss_no_crf_seed', 'reference_d01_ss_seed'
 CONFUSION_ROUTE = 'E11'   # Fig 3C route; mean of per-seed row-normalized matrices (no pooling of counts)
 
@@ -87,9 +71,9 @@ CONTRACT = {
         'model', 'cohort', 'subset', 'task', 'distance_range', 'endpoint', 'value')),
     'quarterly_contact_delta_by_seed.tsv': dict(status='codex_assemble_v2', columns=(
         'cohort', 'subset', 'seed', 'range', 'metric', 'delta_i02_minus_e11', 'n_targets', 'mean')),
-    'external_matched_frozen_and_public.tsv': dict(status='ASSUMED_PENDING_C3', columns=(
+    'external_matched_frozen_and_public.tsv': dict(status='r17_verified', columns=(
         'method', 'cohort', 'subset', 'distance_range', 'metric', 'value')),
-    'sac3_8u8d_contact_overlay.tsv': dict(status='ASSUMED_PENDING_C3', columns=(
+    'sac3_8u8d_contact_overlay.tsv': dict(status='r17_verified', columns=(
         'target_id', 'length', 'residue_i', 'residue_j', 'layer', 'seed')),
 }
 FIG_FILES = {
@@ -97,7 +81,7 @@ FIG_FILES = {
     'Fig3_class_confusion_contact': ('main_ss_per_class_and_confusion.tsv', 'main_contact_matched_summary.tsv',
                                      'external_matched_frozen_and_public.tsv'),
     'Fig4_ecdf_matrix': ('per_protein_contact_delta_i02_e11.tsv.gz',),
-    'Fig5_mechanism_sac3': ('mechanistic_decoupling_i01_i02_and_a4.tsv', 'main_ss_per_class_and_confusion.tsv',
+    'Fig5_mechanism_sac3': ('main_contact_matched_summary.tsv', 'mechanistic_decoupling_i01_i02_and_a4.tsv', 'main_ss_per_class_and_confusion.tsv',
                             'main_ss_matched_summary.tsv', 'sac3_8u8d_contact_overlay.tsv'),
     'Fig6_quarterly_trends': ('quarterly_contact_delta_by_seed.tsv',),
 }
@@ -121,7 +105,7 @@ class Source:
 
     def rows(self, name):
         if name not in self.cache:
-            path = self.folder / name
+            path = self.tier2 if name == self.tier2.name else self.folder / name
             opener = gzip.open if name.endswith('.gz') else open
             with opener(path, 'rt', encoding='utf-8', newline='') as f:
                 self.cache[name] = list(csv.DictReader(f, delimiter='\t'))
@@ -263,10 +247,15 @@ def finish(fig, stem, outdir, log, watermark=None):
                  color='#d0d0d0', alpha=0.55, weight='bold', zorder=100)
     min_font, n = audit(fig, stem)
     outdir.mkdir(parents=True, exist_ok=True)
-    fig.savefig(outdir / (stem + '.png'), dpi=300)
+    fig.savefig(outdir / (stem + '.png'), dpi=600)
+    plt.rcParams['svg.hashsalt'] = stem
+    fig.savefig(outdir / (stem + '.svg'), metadata={'Date': None})
     fig.savefig(outdir / (stem + '.pdf'), metadata={'CreationDate': None, 'ModDate': None})
     plt.close(fig)
-    log.write(outdir / (stem + '_values.tsv'))
+    values_path = outdir / (stem + '_values.tsv')
+    log.write(values_path)
+    if stem == 'Fig5_mechanism_sac3':
+        assert all(prefix+seed in values_path.read_text() for prefix, _, _ in MECH_FULL_4P0[1:] for seed in SEEDS)
     print('{}: {:.2f} x {:.2f} in (A4 {:.1%}, Letter {:.1%}); min font {} pt over {} labels; {} value rows'.format(
         stem, WIDTH, h, h / PAGES['A4'], h / PAGES['Letter'], min_font, n, len(log.rows)))
 
@@ -460,7 +449,7 @@ def fig3(src, outdir, watermark):
     ax.set_ylim(edges[-1], edges[0])
     for i in range(5):
         for j in range(5):
-            ax.text(j, i, '{:.0f}'.format(100 * mat[i, j]), ha='center', va='center', fontsize=7,
+            ax.text(j, i, '{:.0f}'.format(100 * mat[i, j]), ha='center', va='center', fontsize=MIN_PT,
                     color='white' if mat[i, j] > 0.55 else INK)
     ax.set_xticks(range(5))
     ax.set_xticklabels(CLASSES)
@@ -570,9 +559,9 @@ def fig4(src, outdir, watermark):
             n = len(data[(cohort, rng, SEEDS[0])])
             title(ax, letters[3 * c_i + k], '{} · {}'.format(COHORT_LABEL[cohort], RANGE_SHORT[rng]))
             ax.text(0.03, 0.97, 'median, I02 > E11\n' + '\n'.join(lines), transform=ax.transAxes, ha='left', va='top',
-                    fontsize=7, color=INK, linespacing=1.15, zorder=5,
+                    fontsize=MIN_PT, color=INK, linespacing=1.15, zorder=5,
                     bbox=dict(boxstyle='square,pad=0.15', facecolor='white', edgecolor='none', alpha=0.85))
-            ax.text(0.97, 0.04, 'n = {:,}'.format(n), transform=ax.transAxes, ha='right', va='bottom', fontsize=7,
+            ax.text(0.97, 0.04, 'n = {:,}'.format(n), transform=ax.transAxes, ha='right', va='bottom', fontsize=MIN_PT,
                     color=INK)
     handles = [Line2D([], [], color=SEED_COLOR[s], ls=SEED_LINE[s], marker=SEED_MARK[s], mfc='white', ms=4, lw=1.1,
                       label='seed ' + s + ' (marker: median)') for s in SEEDS]
@@ -588,36 +577,63 @@ def fig5(src, outdir, watermark):
                       'main_ss_matched_summary.tsv', 'sac3_8u8d_contact_overlay.tsv')
     log = Log('Fig5', src)
     fig = new_figure(stem)
-    # A: single-factor contact contrasts
-    ax = axes_in(fig, 1.12, 0.75, 1.55, 2.70)
+    # Panel A uses the historical pair once and contemporaneous paired refits for each ablation.
+    ax = axes_in(fig, 1.29, 0.75, 1.38, 2.70)
     vals, labels = [], []
-    rows = [(m, ref, lab, rng) for m, ref, lab in MECH for rng in RANGES]
-    for k, (model, ref, lab, rng) in enumerate(rows):
-        y = len(rows) - 1 - k
-        for c_i, cohort in enumerate(MAIN):
-            sel_a = dict(model=model, cohort=cohort, subset=COMMON, task='Contact', distance_range=rng, endpoint='AP_grouped')
-            sel_b = dict(sel_a, model=ref)
-            a, _ = src.one(FM, 'value', **sel_a)
-            b, _ = src.one(FM, 'value', **sel_b)
-            d = a - b
-            vals.append(d)
-            ax.plot(d, y + (0.13 if c_i == 0 else -0.13), 'o', ms=4.2, color=INK,
-                    mfc=INK if c_i == 0 else 'white', mew=0.9, zorder=3)
-            log.add('A', lab, '{} {} ΔAP'.format(COHORT_LABEL[cohort], rng), d, FM, dict(minuend=sel_a, subtrahend=sel_b))
-        labels.append(rng[0])
-    for g in range(1, len(MECH)):
-        ax.axhline(len(rows) - 0.5 - 3 * g, color=GRID, lw=0.7)
-    for g, (_, _, lab) in enumerate(MECH):
-        ax.text(-0.13, 1 - (len(rows) - 2 - 3 * g) / len(rows) - 0.5 / len(rows), lab, transform=ax.transAxes,
-                ha='right', va='center', fontsize=7.5, color=INK)
-    ax.axvline(0, color=EDGE, lw=0.8)
-    ax.set_ylim(-0.6, len(rows) - 0.4)
-    ax.set_yticks(range(len(rows)))
-    ax.set_yticklabels(list(reversed(labels)))
-    ax.tick_params(axis='y', length=0)
+    for group, (model_prefix, reference, label) in enumerate(MECH_FULL_4P0):
+        seeds = ('42',) if group == 0 else SEEDS
+        for distance_index, distance in enumerate(RANGES):
+            y = 8 - 3 * group - distance_index
+            labels.append(distance[0])
+            for j, cohort in enumerate(MAIN):
+                differences, bindings = [], []
+                for seed in seeds:
+                    model = model_prefix if group == 0 else model_prefix + seed
+                    common = dict(cohort=cohort, subset=COMMON, distance_range=distance)
+                    left = dict(common, model=model, task='Contact', endpoint='AP_grouped')
+                    if group == 0:
+                        right = dict(left, model=reference)
+                        ref_file, ref_field = FM, 'value'
+                    else:
+                        right = dict(common, model=reference+seed, batch_size='1',
+                                     seed_or_agg=seed, result_kind='checkpoint_score')
+                        ref_file, ref_field = 'main_contact_matched_summary.tsv', 'AP_grouped'
+                    left_file, field = FM, 'value'
+                    if group and seed != '123':
+                        left_file = src.tier2.name
+                        field = distance + '_AP_grouped'
+                        left = dict(job=model, seed=seed, cohort=cohort, targets='369' if cohort==MAIN[0] else '2869')
+                    a, _ = src.one(left_file, field, **left)
+                    b, _ = src.one(ref_file, ref_field, **right)
+                    binding = dict(seed=seed, minuend=dict(table=Path(left_file).name, sha256=src.sha[left_file], selector=left, field=field),
+                                   subtrahend=dict(table=ref_file, sha256=src.sha[ref_file], selector=right, field=ref_field))
+                    source_label = Path(left_file).name
+                    src.sha[source_label] = src.sha[left_file]
+                    delta = a - b
+                    differences.append(delta)
+                    bindings.append(binding)
+                    key = f'{COHORT_LABEL[cohort]} {distance}'
+                    log.add('A', label.replace('\n',' '), f'{key} seed {seed}', delta, source_label, binding, n=1)
+                yy = y + (.14 if j == 0 else -.14)
+                mean = differences[0]
+                if group:
+                    mean, _, lo, hi = seed_stats(differences)
+                    ax.plot([lo,hi], [yy,yy], color=INK, lw=1)
+                    vals.extend([lo,hi])
+                    log.add('A', label.replace('\n',' '), f'{key} mean', mean, FM, dict(pairs=bindings), lo, hi, 3)
+                vals.append(mean)
+                ax.plot(mean, yy, 'o', ms=4.1, color=INK, mfc=INK if j == 0 else 'white', mew=.9)
+        ax.text(-.18, 7-3*group, label, transform=ax.get_yaxis_transform(),
+                ha='right', va='center', fontsize=MIN_PT, color=INK)
+        if group < 2:
+            ax.axhline(5.5-3*group,color=GRID,lw=.7)
+    ax.axvline(0,color=EDGE,lw=.8)
+    ax.set_ylim(-.6,8.6)
+    ax.set_yticks(range(9),list(reversed(labels)))
+    ax.tick_params(axis='y',length=0)
     nice_xlim(ax, vals, include=0.0)
-    ax.set_xlabel('Δ contact AP (one fit each)')
-    title(ax, 'A', 'Single-factor ΔAP')
+    ax.set_xlabel('Δ grouped AP')
+    title(ax, 'A', 'Contact ΔAP')
     # B: No-CRF minus D01 per-class F1 (three seeds) and ECE
     bx = axes_in(fig, 3.17, 1.50, 1.45, 1.95)
     vals = []
@@ -689,7 +705,7 @@ def fig5(src, outdir, watermark):
         log.add('C', route, 'Sac3 top-L precision (seed 123, all ranges ≥6)', precision[route], FO,
                 dict(layer=layer, seed='123'), n=len(pred))
     cx.text(0.5, -0.32, 'Top-L precision, seed 123:\nE11 (upper) {:.2f} · I02 (lower) {:.2f}'.format(
-        precision['E11'], precision['I02']), transform=cx.transAxes, ha='center', va='top', fontsize=7, color=INK)
+        precision['E11'], precision['I02']), transform=cx.transAxes, ha='center', va='top', fontsize=MIN_PT, color=INK)
     log.add('C', 'native', 'Sac3 native contacts drawn', len(native), FO, dict(layer='native'))
     cx.set_xlim(0.5, length + 0.5)
     cx.set_ylim(length + 0.5, 0.5)
@@ -717,7 +733,7 @@ def fig6(src, outdir, watermark):
     fig = new_figure(stem)
     axes, vals = [], []
     for c_i, kind in enumerate(('pdb', 'cameo')):
-        ax = axes_in(fig, 0.72 + c_i * 3.25, 1.10, 2.95, 1.70)
+        ax = axes_in(fig, 0.72 + c_i * 3.39, 1.10, 2.83, 1.70)
         ax.grid(axis='y', color=GRID, linewidth=0.55)
         ax.grid(axis='x', visible=False)
         axes.append(ax)
@@ -752,15 +768,15 @@ def fig6(src, outdir, watermark):
         nrange = '; '.join('{}: n = {:,}–{:,}'.format('all' if k == 'original' else 'non-overlapping', min(v), max(v))
                            for k, v in ns.items())
         title(ax, 'AB'[c_i], '{} quarterly cohorts'.format(kind.upper() if kind == 'pdb' else 'CAMEO'))
-        ax.text(0.0, -0.30, nrange, transform=ax.transAxes, ha='left', va='top', fontsize=7, color=INK)
+        ax.text(0.0, -0.30, nrange, transform=ax.transAxes, ha='left', va='top', fontsize=MIN_PT, color=INK)
     lo, hi = min(vals), max(vals)
     pad = 0.24 * (hi - lo)
     for ax in axes:
         ax.set_ylim(min(lo, 0) - pad, max(hi, 0) + pad)
         ax.yaxis.set_major_locator(MaxNLocator(nbins=5))
-        ax.text(0.99, 0.97, 'long ≥24 (above zero)', transform=ax.transAxes, ha='right', va='top',
-                fontsize=7, color=INK)
-        ax.text(0.99, 0.03, 'short 6–11 (below zero)', transform=ax.transAxes, ha='right', va='bottom', fontsize=7,
+        ax.text(0.95, 0.97, 'long ≥24 (above zero)', transform=ax.transAxes, ha='right', va='top',
+                fontsize=MIN_PT, color=INK)
+        ax.text(0.95, 0.03, 'short 6–11 (below zero)', transform=ax.transAxes, ha='right', va='bottom', fontsize=MIN_PT,
                 color=INK)
     handles = [Line2D([], [], ls='', marker=SEED_MARK[s], color=SEED_COLOR[s], ms=4, label='seed ' + s) for s in SEEDS]
     handles += [Line2D([], [], ls='', marker='o', mfc='white', mec=INK, ms=4, label='open: strict non-overlapping'),
@@ -824,13 +840,13 @@ def synthetic_fixture(folder, seed=20261127):
             for s in SEEDS:
                 for rr, (a, b) in zip(RANGES, ((.70, .76), (.60, .66), (.44, .52))):
                     ct.append(dict(model=P1[route] + s, cohort=cohort, subset=COMMON, distance_range=rr,
-                                   seed_or_agg=s, result_kind='checkpoint_score', AP_grouped=u(a, b), n_valid_proteins=n))
+                                   batch_size='1', seed_or_agg=s, result_kind='checkpoint_score', AP_grouped=u(a, b), n_valid_proteins=n))
         for rr in RANGES:
             m, sd, lo, hi = seed_stats([u(-0.03, 0.07) for _ in SEEDS])
             ct.append(dict(model='I02_minus_E11', cohort=cohort, subset=COMMON, distance_range=rr,
                            seed_or_agg='across_3_seeds', result_kind='paired_seed_t', metric='AP_grouped', mean=m,
                            t_ci95_low=lo, t_ci95_high=hi))
-        for m in {x for t in MECH for x in t[:2]}:
+        for m in [*HISTORICAL[:2], *(prefix+s for prefix, _, _ in MECH_FULL_4P0[1:] for s in SEEDS)]:
             for rr in RANGES:
                 mech.append(dict(model=m, cohort=cohort, subset=COMMON, task='Contact', distance_range=rr,
                                  endpoint='AP_grouped', value=u(0.45, 0.75)))
@@ -879,63 +895,62 @@ def synthetic_fixture(folder, seed=20261127):
                        ('mechanistic_decoupling_i01_i02_and_a4.tsv', mech), ('quarterly_contact_delta_by_seed.tsv', quart),
                        ('external_matched_frozen_and_public.tsv', ext), ('sac3_8u8d_contact_overlay.tsv', sac)):
         write(name, rows)
+    write(TIER, [dict(job=pref+seed, seed=seed, cohort=cohort, targets=str(n),
+                      **{d+'_AP_grouped':u(.3,.6) for d in RANGES})
+                 for pref,_,_ in MECH_FULL_4P0[1:] for seed in SEEDS[1:]
+                 for cohort,n in zip(MAIN,(369,2869))])
     (folder / 'SYNTHETIC_TEST_DATA_NOT_RESULTS.txt').write_text('Random layout fixture generated by draw_main_figures.py.\n')
 
 
-def freeze_hashes(folder):
-    manifest = folder / 'FREEZE_MANIFEST.json'
-    assert manifest.exists(), 'final mode requires {} (Task-C4)'.format(manifest)
-    found = {}
 
-    def walk(x):
-        if isinstance(x, dict):
-            if 'path' in x and 'sha256' in x:
-                found[Path(x['path']).name] = x['sha256']
-            for v in x.values():
-                walk(v)
-        elif isinstance(x, list):
-            for v in x:
-                walk(v)
-    walk(json.loads(manifest.read_text(encoding='utf-8')))
-    return found
+TIER = 'S6_block05_Tier2_TableS6_common_metrics.tsv'
 
+def verify_inputs(root):
+    files = json.loads((root/'tables/main/FREEZE_MANIFEST.json').read_text())['inputs']
+    required = {'tables/main/'+k for k in CONTRACT} | {'tables/supplementary/'+TIER}
+    assert {item['path'] for item in files} == required and len(files) == len(required)
+    for item in files:
+        path = (root/item['path']).resolve()
+        assert path.is_relative_to(root) and sha256(path) == item['sha256'], item['path']
 
 def main():
-    global ROOT, OUT, PUB
-    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('--root', type=Path, default=ROOT, help='Repository root')
+    if not __debug__:
+        raise RuntimeError('Use Python without -O')
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('--root', type=Path, default=ROOT)
+    ap.add_argument('--only',nargs='+',choices=list(DRAW))
+    ap.add_argument('--output',type=Path)
     g = ap.add_mutually_exclusive_group()
-    g.add_argument('--check', action='store_true')
-    g.add_argument('--synthetic', type=Path)
-    g.add_argument('--preview', type=Path)
-    ap.add_argument('--only', nargs='*', choices=sorted(DRAW))
+    g.add_argument('--check',action='store_true')
+    g.add_argument('--synthetic',type=Path)
+    g.add_argument('--preview',type=Path)
     args = ap.parse_args()
-    ROOT = args.root.resolve()
-    OUT, PUB = ROOT / 'tables/main', ROOT / 'figures/generated'
-    stems = args.only or list(DRAW)
-    if args.check:
-        ok, report = check_contract(OUT)
-        for row in report:
-            print('\t'.join(row))
-        sys.exit(0 if ok else 2)
+    root = args.root.resolve()
+    out = (args.synthetic or args.preview or args.output or root/'figures/generated').resolve()
     if args.synthetic:
-        fixture = args.synthetic / 'fixture'
-        synthetic_fixture(fixture)
-        src, outdir, mark = Source(fixture), args.synthetic, 'SYNTHETIC TEST DATA — NOT RESULTS'
-    elif args.preview:
-        src, outdir, mark = Source(OUT), args.preview, 'OFFLINE PREVIEW'
-        assert not args.preview.resolve().is_relative_to(PUB.resolve())
+        folder = out/'fixture'
+        synthetic_fixture(folder)
+        tier = folder/TIER
+        mark = 'SYNTHETIC TEST DATA — NOT RESULTS'
     else:
-        hashes = freeze_hashes(OUT)
-        for stem in stems:
-            for name in FIG_FILES[stem]:
-                assert hashes.get(name) == sha256(OUT / name), ('not frozen or hash mismatch', name)
-        src, outdir, mark = Source(OUT), PUB, None
-    ok, report = check_contract(src.folder, sorted({n for s in stems for n in FIG_FILES[s]}))
+        folder = root/'tables/main'
+        tier = root/'tables/supplementary'/TIER
+        verify_inputs(root)
+        mark = 'OFFLINE PREVIEW' if args.preview else None
+    ok, report = check_contract(folder)
     assert ok, report
-    for stem in stems:
-        DRAW[stem](src, outdir, mark)
-
+    src = Source(folder)
+    src.tier2 = tier
+    for pref, _, _ in MECH_FULL_4P0[1:]:
+        for seed in SEEDS[1:]:
+            for cohort,n in zip(MAIN, ('369','2869')):
+                for dist in RANGES:
+                    src.one(TIER,dist+'_AP_grouped',job=pref+seed,seed=seed,cohort=cohort,targets=n)
+    if args.check:
+        print('Verified eight main tables and the S6 block 5 input. No figures drawn.')
+        return
+    for stem in (args.only or DRAW):
+        DRAW[stem](src,out,mark)
 
 if __name__ == '__main__':
     main()

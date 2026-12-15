@@ -2,7 +2,7 @@
   "anti_forgetting": {
     "enabled": true,
     "method": "distill_kl",
-    "teacher_checkpoint": "<PROJECT_ROOT>/status/submission_followup_20261119/20261119T114803/inputs/frozen_teacher_checkpoints/seed123/best_ss_model.pt",
+    "teacher_checkpoint": "<TEACHER_ROOT>/seed123_a9d1ab70d08e2829/best_ss_model.pt",
     "teacher_lora": {
       "target_modules": [
         "q_proj",
@@ -75,7 +75,7 @@
     "batch_size": 2,
     "contact_pair_batch_budget": 1000000,
     "contact_pair_max_batch_size": 4,
-    "data_dir": "<PROJECT_ROOT>/status/submission_followup_20261119/20261119T114803/inputs/frozen_hdf5_attempt002/CATH",
+    "data_dir": "<DATA_ROOT>/CATH",
     "external_test_dir": null,
     "external_test_sets": [],
     "min_length": 30,
@@ -178,8 +178,8 @@
     "type": "AdamW",
     "weight_decay": 0.01
   },
-  "output_dir": "<PROJECT_ROOT>/status/submission_followup_20261119/20261119T114803/training_pair_dora_retry_attempt001/dora_i02_all33_seed123",
-  "pretrained_checkpoint": "<PROJECT_ROOT>/status/submission_followup_20261119/20261119T114803/inputs/frozen_teacher_checkpoints/seed123/best_ss_model.pt",
+  "output_dir": "<OUTPUT_ROOT>/dora_i02_all33_seed123",
+  "pretrained_checkpoint": "<TEACHER_ROOT>/seed123_a9d1ab70d08e2829/best_ss_model.pt",
   "scheduler": {
     "min_lr_ratio": 0.02,
     "type": "cosine_warmup",

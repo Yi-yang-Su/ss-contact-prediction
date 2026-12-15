@@ -1,17 +1,23 @@
-# Data sources
+# Data sources, permitted access and reconstruction limits
 
-The official links below were not accessed during this offline preparation.
-No original coordinates, DSSP assignments, sequences or model weights are distributed here.
+The study freeze is 11 December 2026 (full_4p0). Access notes checked on 14 December 2026. The identifiers and retained subsets in frozen_cohorts are the reference membership for this release. File hashes in data_files.tsv describe the original frozen HDF5 bytes, not PDB coordinate downloads. Only the identifiers, derived metrics and hashes are distributed here. Do not infer that the project license covers source datasets.
 
-| Source | Official acquisition route | Exported binding |
+| Input | Access and terms | Reconstruction role |
 | --- | --- | --- |
-| PDB | https://www.rcsb.org/ ; https://files.wwpdb.org/ | Target IDs and registered frozen-container hashes |
-| CAMEO | https://www.cameo3d.org/ | Target IDs and full/common cohort membership |
-| CATH | https://www.cathdb.info/ | CATH-filter flags and cohort IDs |
-| AlphaFold DB | https://alphafold.ebi.ac.uk/ | AFDB/union filter flags |
-| Weights | https://doi.org/10.5281/zenodo.25076951 (and GitHub Release v1.0.0) | SHA-256, bytes and stored-parameter counts |
+| PDB | [wwPDB archive](https://files.wwpdb.org/) and [RCSB usage policy](https://www.rcsb.org/pages/usage-policy). PDB archive data are CC0. Cite the entries and primary papers. | Retrieve the recorded structure version and chain. Keep release dates, residue mapping and missing-coordinate masks. |
+| CAMEO | [Archive](https://archive.cameo3d.org/) and [terms](https://archive.cameo3d.org/terms). CAMEO-provided data are subject to CC BY-SA 4.0. Distinguish archive target selection from PDB coordinate terms. | Use archived target IDs and the six 2025 Q2 to 2026 Q3 windows. No third-party prediction models are bundled. |
+| CATH v4.4 S35 | [CATH releases](https://www.cathdb.info/wiki/doku/?id=start). The database is CC BY 4.0. Credit CATH and preserve release numbers. | Development data and historical exclusion flags. The 21 benchmark datasets do not contain the training set. |
+| AlphaFold DB | [Official archive](https://alphafold.ebi.ac.uk/) and [data license](https://alphafold.ebi.ac.uk/assets/License-Disclaimer.pdf). CC BY 4.0 with attribution. | Use recorded historical filtering flags. An updated database is not the historical search corpus. |
+| CASP13–16 | [Prediction Center](https://predictioncenter.org/download_area/) and [example target archive](https://predictioncenter.org/download_area/CASP16/targets/). Check per-round terms and access conditions. | Match target, domain and experimental reference IDs to the frozen list. No blanket permission to redistribute benchmark source files has been established here. |
+| CB513 and TS115 | Follow the frozen target IDs and original study citations. [NetSurfP datasets](https://services.healthtech.dtu.dk/services/NetSurfP-3.0/) are a reference for benchmark provenance only. | Use the recorded reference mappings and PDB chains. This does not identify a separately licensed byte-identical legacy download. Third-party redistribution permission remains unverified. |
+| DSSP and ESM-2 | [DSSP](https://github.com/PDB-REDO/dssp) and [fair-esm](https://github.com/facebookresearch/esm). Review the exact versions and terms. Software licenses are separate from input data and pretrained parameters. | Apply the frozen secondary-structure mapping. Use the matching esm2_t33_650M_UR50D backbone and contact regression parameters. |
 
-Follow each source's current terms, attribution and version history when obtaining it.
-data_files.tsv records hashes of frozen HDF5 containers, not of individual original PDB coordinate files.
-An accession or filename alone is not a byte-identity check. All inputs are bound to the formal 2026-12-11 v1.0.0 frozen data lock (`full_4p0`).
-No access to author-only workspaces is implied by this manifest.
+## Reconstruct and check
+
+1. Start with public_and_quarterly_memberships.tsv. Its 10,411 cohort and target pairs span 21 cohorts. One PDB roster is a historical reference in addition to the two main cohorts, six public benchmarks and twelve quarterly sets. Preserve cohort names and chain IDs. Do not merge identical IDs across cohorts.
+2. For the main PDB and CAMEO cohorts, first release dates ran from 1 February 2025 to 12 September 2026. The study used NR25 clustering and at least 80% DSSP and coordinate coverage. Recover the original residue ordering, chain selections, labels and missing-position masks. Use the archived membership flags to select 369 of 376 PDB and 2,869 of 3,050 CAMEO chains. The pair routes accept up to 768 residues and the full SS route up to 1,024.
+3. Retain exactly the frozen CATH, historical AFDB and joint no-hit sets. Their counts are 10,110, 10,326 and 10,051. The joint set is the intersection of the two retained sets. For CAMEO quarters the strict set excludes overlaps by identifier or exact sequence and has 2,873 records before pair eligibility. Do not infer no model exposure from these criteria.
+4. For a local frozen copy, put the five registered files in each directory DATA/cohort/. Run python -B code/evaluation/verify_weight_inputs.py --data DATA to check all 105 hashes and sizes. The training configuration expects either DATA/CATH or DATA/cath35_pdb_mapping_dssp_hdf5 according to the specific run. Only supply the matching original training inputs. Do not substitute the benchmark rosters for training data.
+5. To reconstruct compatible files, use the official archives, the cohort and chain selections, the DSSP mapping in code/data/ss_mapping.py and the loader schema in code/data/ss_dataset.py. Preserve target IDs, sequences, per-residue assignments, coordinates and validity masks. Check lengths, membership and usable coordinate pairs before scoring. Revised upstream entries, different DSSP builds, filtering snapshots or HDF5 serialization can change the bytes. The public ID lists alone cannot reconstruct byte-identical original files. Report differences and request the exact historical reference from the authors where access is permitted.
+
+The historical manifests and S1 preserve provenance names. They are not links to private machines. Original code, original data products, third-party reference data and pretrained model parameters have separate terms. Any redistribution of restricted or share-alike source content requires a separate rights review.

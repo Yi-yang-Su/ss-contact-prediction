@@ -2,7 +2,7 @@
   "anti_forgetting": {
     "enabled": false,
     "method": "distill_kl",
-    "teacher_checkpoint": "ss_prediction/checkpoints/ss_contact_joint_hegtc/next_p1_d01_ss_seed2024/best_ss_model.pt",
+    "teacher_checkpoint": "<TEACHER_ROOT>/seed2024_6090edb10919eda3/best_ss_model.pt",
     "teacher_model": {
       "dropout": 0.15,
       "ss_head_gvp_dropout": 0.08,
@@ -63,53 +63,53 @@
     "batch_size": 2,
     "contact_pair_batch_budget": 1000000,
     "contact_pair_max_batch_size": 4,
-    "data_dir": "<PROJECT_ROOT>/hdf5_dataset/cath35_pdb_mapping_dssp_hdf5",
-    "external_test_dir": "ss_prediction/hdf5_dataset/cameo_ligand_hdf5",
+    "data_dir": "<DATA_ROOT>/cath35_pdb_mapping_dssp_hdf5",
+    "external_test_dir": "<DATA_ROOT>/cameo_ligand_hdf5",
     "external_test_sets": [
       {
-        "data_dir": "ss_prediction/hdf5_dataset/cameo_ligand_hdf5",
+        "data_dir": "<DATA_ROOT>/cameo_ligand_hdf5",
         "display_name": "CAMEO Ligand",
         "group": "auxiliary",
         "name": "cameo"
       },
       {
-        "data_dir": "ss_prediction/hdf5_dataset/upper_limit_cb513_hdf5",
+        "data_dir": "<DATA_ROOT>/upper_limit_cb513_hdf5",
         "display_name": "CB513",
         "group": "legacy",
         "name": "cb513"
       },
       {
-        "data_dir": "ss_prediction/hdf5_dataset/upper_limit_ts115_hdf5",
+        "data_dir": "<DATA_ROOT>/upper_limit_ts115_hdf5",
         "display_name": "TS115",
         "group": "legacy",
         "name": "ts115"
       },
       {
-        "data_dir": "ss_prediction/hdf5_dataset/upper_limit_casp13_full_hdf5",
+        "data_dir": "<DATA_ROOT>/upper_limit_casp13_full_hdf5",
         "display_name": "CASP13 Full",
         "group": "legacy",
         "name": "casp13_full"
       },
       {
-        "data_dir": "ss_prediction/hdf5_dataset/upper_limit_casp14_full_hdf5",
+        "data_dir": "<DATA_ROOT>/upper_limit_casp14_full_hdf5",
         "display_name": "CASP14 Full",
         "group": "main",
         "name": "casp14_full"
       },
       {
-        "data_dir": "ss_prediction/hdf5_dataset/upper_limit_casp15_hdf5",
+        "data_dir": "<DATA_ROOT>/upper_limit_casp15_hdf5",
         "display_name": "CASP15",
         "group": "main",
         "name": "casp15"
       },
       {
-        "data_dir": "ss_prediction/hdf5_dataset/upper_limit_casp16_hdf5",
+        "data_dir": "<DATA_ROOT>/upper_limit_casp16_hdf5",
         "display_name": "CASP16",
         "group": "main",
         "name": "casp16"
       },
       {
-        "data_dir": "ss_prediction/hdf5_dataset/pdb_timesplit_nr25_hdf5",
+        "data_dir": "<DATA_ROOT>/pdb_timesplit_nr25_hdf5",
         "display_name": "PDB Time-Split NR25",
         "group": "main",
         "name": "pdb_timesplit_nr25"
@@ -203,8 +203,8 @@
     "type": "AdamW",
     "weight_decay": 0.01
   },
-  "output_dir": "<PROJECT_ROOT>/checkpoints/ss_contact_joint_hegtc/next_p4_c_pcgrad_seed2024",
-  "pretrained_checkpoint": "ss_prediction/checkpoints/ss_contact_joint_hegtc/next_p1_d01_ss_seed2024/best_ss_model.pt",
+  "output_dir": "<OUTPUT_ROOT>/next_p4_c_pcgrad_seed2024",
+  "pretrained_checkpoint": "<TEACHER_ROOT>/seed2024_6090edb10919eda3/best_ss_model.pt",
   "scheduler": {
     "min_lr_ratio": 0.02,
     "type": "cosine_warmup",

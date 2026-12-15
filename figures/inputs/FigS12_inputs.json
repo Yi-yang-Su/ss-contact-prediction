@@ -1,0 +1,16 @@
+{
+  "inputs": [
+    {
+      "path": "figures/inputs/Sac3_FigS12_current_12_track_coverage.tsv",
+      "sha256": "0d71cf22dd6b76fc9ea9fbc8064d9f58ab21c6be1768b08a76c4e473113fb7c7"
+    },
+    {
+      "path": "figures/inputs/sac3_8u8d_ss_track.tsv",
+      "sha256": "e7329ceea85ff83f6fe7965142c46dd68ca3d168ea191d79a3bb9636abe86667"
+    },
+    {
+      "path": "figures/inputs/FigS12_counts.json",
+      "sha256": "ce1f12233617d5f23989ce0e40a7d026fde47c9f696f7252bc3e8ee24f93138b"
+    }
+  ]
+}

@@ -18,7 +18,8 @@ from replay_current_goal_with_A3_archived_common_support_remote import O, R, che
 TRACK = 'current_authorized_compute_track_20261127'
 PREFLIGHT = 'current_A4_compute_track_tier1_successor_CPU_preflight_verified'
 WORK = O/'ComputeTrack_20261127_tier1_dispatch_attempt001'
-PYTHON = '<DATA_ROOT>/miniconda3/envs/max_ent_distogram/bin/python'
+from runtime_device import device_id, interpreter
+PYTHON = interpreter()
 LANES = {
     'A6000': ('ss_no_aux_focal_seed123', 'training_additional_ss_attempt002', ss.UUID),
     'L40': ('contact_triangle_lite_seed123', 'training_pair_after_blocks6_peer_OOM_attempt002', pair.baseline.UUID),

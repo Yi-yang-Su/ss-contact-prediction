@@ -1,0 +1,8 @@
+cohort	percentile	interpolated_delta_exact	interpolated_delta	lower_order_1based	upper_order_1based	nearest_observed_candidates	target_id	candidate_delta	candidate_delta_exact	absolute_difference_from_quantile	selected_for_display
+pdb_timesplit_2025_02_nr25	10	-599/48790	-0.012277105964336954	37	38	1	9W2O_A	-0.012195121951219513	-1/82	8.19840131174421e-05	False
+pdb_timesplit_2025_02_nr25	50	-1/990	-0.00101010101010101	185	185	1	9GOJ_A	-0.00101010101010101	-1/990	0.0	False
+pdb_timesplit_2025_02_nr25	90	14072/1425555	0.009871243129868718	332	333	1	9BSM_A	0.009845288326300985	7/711	2.5954803567733268e-05	False
+cameo_timesplit_2025_02_nr25	10	-1802/112005	-0.01608856747466631	287	288	1	23KS_A	-0.01608187134502924	-11/684	6.6961296370697735e-06	False
+cameo_timesplit_2025_02_nr25	50	-2/1245	-0.001606425702811245	1435	1435	1	9H5R_B	-0.001606425702811245	-2/1245	0.0	False
+cameo_timesplit_2025_02_nr25	90	1/100	0.01	2582	2583	2	9MU3_C	0.01	1/100	0.0	False
+cameo_timesplit_2025_02_nr25	90	1/100	0.01	2582	2583	2	9YBG_C	0.01	1/100	0.0	False

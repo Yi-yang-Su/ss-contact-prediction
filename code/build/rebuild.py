@@ -26,6 +26,7 @@ def render(out):
     run('draw_external_comparisons')
     run('draw_submission_comparisons','--output',figures)
     run('draw_figs13_9nh1a_case_20261206','--outdir',figures)
+    run('draw_figs14_contact_head_schedule_3seed','--outdir',figures)
     results={}
     for p in sorted(out.rglob('*')):
         if p.is_file() and 'cache' not in p.relative_to(out).parts:

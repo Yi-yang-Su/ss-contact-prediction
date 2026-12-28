@@ -46,7 +46,7 @@ def main():
     args = ap.parse_args()
     groups = json.loads((ROOT/'tables/supplementary/table_sources.json').read_text())
     assert list(groups) == ['S'+str(i) for i in range(1,11)]
-    assert sum(map(len,groups.values())) == 44
+    assert sum(map(len,groups.values())) == 47
     parts = json.loads((LAYOUT/'parts.json').read_text())
     args.output.parent.mkdir(parents=True,exist_ok=True)
     with zipfile.ZipFile(args.output,'x') as archive:

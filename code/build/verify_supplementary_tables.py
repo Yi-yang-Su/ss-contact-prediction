@@ -52,7 +52,7 @@ def check(path):
                     assert idx==meta['rows']
                     records+=idx
             assert not cells, list(cells)[:3]
-    assert (blocks,records,count)==(44,24831,439041)
+    assert (blocks,records,count)==(47,24961,442411)
     print(json.dumps(dict(sheets=10,blocks=blocks,records=records,cells=count,placeholders=0,sha256=sha(path.read_bytes()))))
 
 if __name__=='__main__':

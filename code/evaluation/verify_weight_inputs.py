@@ -35,7 +35,7 @@ def main():
     if a.weights:
         rows=table(m/'checkpoints.tsv')
         for field in ('source_sha256','sha256','run','filename','config_path'):
-            require(len({r[field] for r in rows})==len(rows)==64,'checkpoint key '+field)
+            require(len({r[field] for r in rows})==len(rows)==80,'checkpoint key '+field)
         require(sum(int(r['s6_included']) for r in rows)==46,'S6 count')
         for r in rows:
             f=checked(a.weights/r['filename'],r['sha256'])
@@ -43,6 +43,6 @@ def main():
             checked(root/r['config_path'],r['config_sha256'])
             if r['teacher_id']:
                 require(any(v['teacher_id']==r['teacher_id'] and v['seed']==r['seed'] for v in refs),r['run'])
-        print('64 checkpoint files and configuration links verified')
+        print('80 checkpoint files and configuration links verified')
 if __name__=='__main__':
     main()

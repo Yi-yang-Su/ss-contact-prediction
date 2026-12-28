@@ -7,7 +7,7 @@
       "orcid": "0009-0002-5660-2126"
     }
   ],
-  "version": "1.0.1",
+  "version": "1.1.0",
   "upload_type": "dataset",
   "license": "cc-by-4.0",
   "keywords": [
@@ -17,14 +17,20 @@
     "benchmark",
     "homology filtering"
   ],
-  "description": "This dataset accompanies the matched-cohort comparison of protein secondary structure and contact prediction. The 11 December 2026 study freeze covers 369 PDB and 2,869 CAMEO common targets. The archive contains source code, processed figure and table inputs, the ten-sheet supplement, 64 study checkpoints and four distinct model-only initialization inputs. Original code is MIT. Original processed data and model contributions are CC BY 4.0. Third-party materials retain their upstream terms. Benchmark HDF5 files and the pretrained ESM-2 backbone are not included.",
-  "notes": "Version 1.0.1 replaces the withdrawn checkpoint distribution, adds 14 frozen checkpoints, completes 64 configuration bindings and corrects table indexing and plotting. Figure S6 uses paired per-protein SS3 differences in panels B and D. Figure S9 measures merged DSSP T/S events. No new training outcomes were added. See CHANGELOG.md for scope, dependencies and reconstruction limits.",
+  "description": "This dataset accompanies the matched-cohort comparison of protein secondary structure and contact prediction. The frozen external cohorts cover 369 PDB and 2,869 CAMEO common targets (376 and 3,050 full chains). Version 1.1.0 contains source code, processed figure and table inputs for 20 figures and the ten-sheet supplement, all 80 study checkpoints (covering 62/62 Supplementary Table S6 configurations and 124/124 common-cohort evaluation cells) and four distinct model-only initialization inputs. Original code is MIT. Original processed data and model contributions are CC BY 4.0. Third-party materials retain their upstream terms.",
+  "notes": "Version 1.1.0 adds weights_v1.1.0_d18_part03.tar (16 post-freeze Tier-2 three-seed checkpoints), updates Additional_file_2_Supplementary_Tables.xlsx to full 62/62 Table S6 coverage, adds Supplementary Figure S14, and expands DATA_SOURCES.md with full official repository names and permanent direct web links, while keeping weights_v1.0.1_part01-of-02.tar, weights_v1.0.1_part02-of-02.tar and initialization_v1.0.1.tar byte-identical to v1.0.1 (10.5281/zenodo.25225248).",
   "related_identifiers": [
     {
-      "identifier": "https://github.com/Yi-yang-Su/ss-contact-prediction/tree/v1.0.1",
+      "identifier": "https://github.com/Yi-yang-Su/ss-contact-prediction/tree/v1.1.0",
       "relation": "isSupplementedBy",
       "resource_type": "software",
       "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25225248",
+      "relation": "isNewVersionOf",
+      "resource_type": "dataset",
+      "scheme": "doi"
     }
   ]
 }
